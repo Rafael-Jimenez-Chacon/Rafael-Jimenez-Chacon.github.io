@@ -7,10 +7,10 @@ export const LANGS = ['en', 'es'];
 const T = (v, lang) => (v && typeof v === 'object' && !Array.isArray(v) && ('en' in v || 'es' in v) ? v[lang] : v);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Variante: 'a' es la web publicada; 'b' es la versión de prueba, que vive bajo /b/
-let VARIANT = 'a';
+let VARIANT = 'b';
 export function setVariant(v) { VARIANT = v; }
 const isB = () => VARIANT === 'b';
-const base = (lang) => (isB() ? '/b' : '') + (lang === 'es' ? '/es/' : '/');
+const base = (lang) => (lang === 'es' ? '/es/' : '/');
 
 export function pageUrl(id, lang) {
   const p = pages.find((x) => x.id === id);
@@ -62,11 +62,14 @@ const ICON = {
 const PHOTO_SIZE = {
   'talk-agenda': [5166, 3690], 'talk-closeup': [3624, 5073], 'talk-degree': [3701, 5182], 'talk-stage-bw': [5824, 4160],
   'talk-prototypes': [4160, 5824], 'portrait-bw': [5824, 4160], 'talk-gesture': [5204, 3717], 'talk-hall': [4160, 5824],
+  'talk-roundtable': [667, 1000], 'talk-panel': [1000, 667], 'talk-interview': [1280, 720],
 };
 function photo(name, alt, { sizes = '100vw', eager = false, cls = '' } = {}) {
   const [w, h] = PHOTO_SIZE[name];
-  const set = [640, 1100, 1800].map((x) => `/assets/photos/${name}-${x}.webp ${x}w`).join(', ');
-  return `<img class="${cls}" src="/assets/photos/${name}-1100.webp" srcset="${set}" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+  const ws = [640, 1100, 1800].filter((x) => x <= w * 0.9).concat(Math.min(w, 1800));
+  const set = ws.map((x) => `/assets/photos/${name}-${x}.webp ${x}w`).join(', ');
+  const main = ws.filter((x) => x <= 1100).pop() || ws[0];
+  return `<img class="${cls}" src="/assets/photos/${name}-${main}.webp" srcset="${set}" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
 function video(v, lang, { small = false } = {}) {
@@ -172,7 +175,7 @@ function layout({ lang, pageId, title, description, body, path, altPath, bodyCla
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="${esc(site.name)}">
-<link rel="canonical" href="${site.url}${isB() ? path.replace(/^\/b/, '') : path}">${isB() ? '\n<meta name="robots" content="noindex">' : ''}
+<link rel="canonical" href="${site.url}${path}">
 <link rel="alternate" hreflang="${lang}" href="${site.url}${path}">
 <link rel="alternate" hreflang="${other}" href="${site.url}${altPath}">
 <link rel="alternate" hreflang="x-default" href="${site.url}${lang === 'en' ? path : altPath}">
@@ -188,7 +191,7 @@ function layout({ lang, pageId, title, description, body, path, altPath, bodyCla
 <meta name="theme-color" content="#0E1422" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/${isB() ? 'b/' : ''}styles.css?v=${isB() ? assets.cssB : assets.css}">
+<link rel="stylesheet" href="/assets/styles.css?v=${assets.css}">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.dataset.theme=t}catch(e){d.dataset.theme='light'}})();</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
@@ -224,7 +227,7 @@ ${body}
   </div>
 </footer>
 <div class="toast" role="status" aria-live="polite" data-cheat="${esc(T(ui.cheat, lang))}" hidden></div>
-<script src="/assets/app.js?v=${assets.js}" defer></script>${isB() ? `\n<script src="/assets/b/app.js?v=${assets.jsB}" defer></script>\n<p class="chip"><strong>${esc(T(ui.variantB, lang))}</strong><a href="${path.replace(/^\/b/, '')}">${esc(T(ui.variantSeeA, lang))}</a></p>` : ''}
+<script src="/assets/app.js?v=${assets.js}" defer></script>
 </body>
 </html>
 `;
@@ -529,7 +532,7 @@ function projectsBody(lang) {
   const nK = String(projects.list.length + 2).padStart(2, '0');
   const press = K.press.map((l) => `<li><a class="go go--small" href="${l.href}" target="_blank" rel="noopener">${esc(l.label)}${ICON.out}</a></li>`).join('');
   const topics = K.topics[lang].map((t) => `<li>${esc(t)}</li>`).join('');
-  const kPhotos = K.photos.map((ph) => `<figure class="talk-photo talk-photo--${ph.name}">${photo(ph.name, T(ph.alt, lang), { sizes: '(min-width: 900px) 32vw, 90vw' })}</figure>`).join('');
+  const kPhotos = K.photos.map((ph) => `<figure class="talk-photo talk-photo--${ph.name}">${photo(ph.name, T(ph.alt, lang), { sizes: '(min-width: 900px) 40vw, 80vw' })}<figcaption>${esc(T(ph.cap, lang))}</figcaption></figure>`).join('');
 
   return `<section class="page-head wrap">
   <div>
@@ -565,11 +568,12 @@ ${list}
   <div class="project-grid">
     <div class="project-main">
       <p class="project-summary">${esc(T(K.summary, lang))}</p>
-      <div class="featured">
-        <p class="featured-when">${esc(T(K.featured.when, lang))}</p>
-        <p class="featured-name">${esc(T(K.featured.name, lang))}</p>
-        <p class="featured-where">${esc(T(K.featured.where, lang))}</p>
-      </div>
+      <ol class="events">${K.events.map((e) => `<li class="featured">
+        <p class="featured-when">${esc(T(e.when, lang))}</p>
+        <p class="featured-name">${esc(T(e.name, lang))}</p>
+        <p class="featured-where">${esc(T(e.where, lang))}</p>${e.link ? `
+        <p><a class="go go--small" href="${e.link.href}" target="_blank" rel="noopener">${esc(T(e.link.label, lang))}${ICON.out}</a></p>` : ''}
+      </li>`).join('')}</ol>
       <h3 class="project-h">${esc(T(K.topicsLabel, lang))}</h3>
       <ul class="ticks">${topics}</ul>
     </div>
@@ -579,7 +583,7 @@ ${list}
     </div>
   </div>
   <div class="talk-photos">${kPhotos}</div>
-  <p class="credit">${esc(T(ui.photos, lang))}: ${esc(site.photoCredit)}</p>
+  <p class="credit">${esc(T(K.credits, lang))}</p>
 </article>
 </div>`;
 }

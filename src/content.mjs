@@ -95,7 +95,7 @@ export const timeline = {
     { id: 'sticky', role: { en: 'Producer & Project Manager', es: 'Producer y Project Manager' }, lane: 'games', from: '2022-09', to: '2025-08', ch: 'histera', label: { en: 'StickyLock · Histera', es: 'StickyLock · Histera' } },
     { id: 'speaking', role: { en: 'Speaker', es: 'Ponente' }, lane: 'talks', from: '2018-01', to: '2022-05', ch: 'university', label: { en: 'Talks, workshops, round tables', es: 'Charlas, talleres y mesas redondas' } },
     { id: 'raona', role: { en: 'IT Project Manager & Scrum Master', es: 'IT Project Manager y Scrum Master' }, lane: 'delivery', from: '2025-09', to: 'now', ch: 'delivery', label: { en: 'Raona · Linde', es: 'Raona · Linde' } },
-    { id: 'elkio', role: { en: 'Product Owner', es: 'Product Owner' }, lane: 'product', from: '2026-11', to: 'now', ch: 'product', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
+    { id: 'elkio', role: { en: 'Product Owner, design and management', es: 'Product Owner, diseño y gestión' }, lane: 'product', from: '2026-11', to: 'now', ch: 'product', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
   ],
   milestones: [
     { id: 'm-activate', lane: 'edu', at: '2016-11', ch: 'jump', label: { en: 'Google Actívate', es: 'Google Actívate' } },
@@ -126,12 +126,12 @@ export const home = {
     es: 'IT Project Manager y Scrum Master con base en producción de videojuegos. Planifico, coordino y saco adelante software y videojuegos, y uso IA en el día a día de la gestión.',
   },
   statement: {
-    en: 'I get software and games shipped. I plan the work, make dependencies visible and keep decisions moving when scope or priorities change.',
-    es: 'Hago que el software y los videojuegos salgan. Planifico el trabajo, saco a la luz las dependencias y mantengo las decisiones en marcha cuando cambian el alcance o las prioridades.',
+    en: 'I make sure software and games actually get shipped. I plan the work, make dependencies visible and keep decisions moving when scope or priorities change.',
+    es: 'Me dedico a que los proyectos de software y de videojuegos lleguen a publicarse. Planifico el trabajo, hago visibles las dependencias y consigo que las decisiones sigan avanzando cuando cambian el alcance o las prioridades.',
   },
   facts: [
     { k: { en: 'Now', es: 'Hoy' }, v: { en: 'IT Project Manager & Scrum Master at Raona. Main client: Linde, digital products for home healthcare.', es: 'IT Project Manager y Scrum Master en Raona. Cliente principal: Linde, productos digitales de atención sanitaria a domicilio.' } },
-    { k: { en: 'Also', es: 'Además' }, v: { en: 'Product Owner at Elkio Studio.', es: 'Product Owner en Elkio Studio.' } },
+    { k: { en: 'Also', es: 'Además' }, v: { en: 'Product Owner, design and project management at Elkio Studio.', es: 'Product Owner, diseño y gestión del proyecto en Elkio Studio.' } },
     { k: { en: 'Before', es: 'Antes' }, v: { en: 'Producer & Project Manager on Histera (PC, PS5, Xbox) at StickyLock.', es: 'Producer y Project Manager de Histera (PC, PS5, Xbox) en StickyLock.' } },
     { k: { en: 'Based', es: 'Base' }, v: { en: 'Madrid, Spain. Working remotely, in Spanish and English.', es: 'Madrid, España. Trabajo en remoto, en español y en inglés.' } },
   ],
@@ -149,7 +149,7 @@ export const home = {
     es: 'Rafael en el escenario delante de una diapositiva con el índice de su charla: intro, experiencia, proyectos, roles y preguntas.',
   },
   scrub: {
-    hint: { en: 'Drag the handle or move over the chart. Every date shows what I was doing.', es: 'Arrastra el mando o pasa por el gráfico. Cada fecha enseña en qué andaba.' },
+    hint: { en: 'Drag the handle or move the mouse over the chart: at every date you will see what I was doing.', es: 'Arrastra el mando o pasa el ratón por el gráfico: en cada fecha verás qué estaba haciendo.' },
     aria: { en: 'Move through the years', es: 'Recorrer los años' },
     between: { en: 'Between chapters', es: 'Entre capítulos' },
     where: { en: 'Where', es: 'Dónde' },
@@ -163,7 +163,7 @@ export const home = {
     title: { en: 'Fifteen years on one chart', es: 'Quince años en un solo gráfico' },
     text: {
       en: 'I read my own career the way I read a project: lanes that run in parallel, a few milestones and a line that marks today. Every bar opens its chapter.',
-      es: 'Leo mi carrera como leo un proyecto: carriles que avanzan en paralelo, unos cuantos hitos y una línea que marca el día de hoy. Cada barra abre su capítulo.',
+      es: 'Leo mi carrera igual que leo un proyecto: con carriles que avanzan en paralelo, unos cuantos hitos y una línea que marca el día de hoy. Cada barra abre su capítulo.',
     },
     link: { en: 'Open the full story', es: 'Abrir la historia completa' },
   },
@@ -174,8 +174,8 @@ export const home = {
       {
         name: { en: 'Delivery', es: 'Entrega' },
         text: {
-          en: 'I turn priorities into sprint plans and keep scope, risk, dependencies and capacity where everyone can see them. When something changes, the people who decide know what it costs before they decide.',
-          es: 'Convierto prioridades en planes de sprint y dejo a la vista el alcance, los riesgos, las dependencias y la capacidad. Cuando algo cambia, quien decide sabe lo que cuesta antes de decidir.',
+          en: 'I turn priorities into sprint plans and keep scope, risks, dependencies and team capacity where everyone can see them. That way, when something changes, the people who have to decide know what each option costs before they choose.',
+          es: 'Convierto las prioridades en planes de sprint y dejo a la vista el alcance, los riesgos, las dependencias y la capacidad del equipo. Así, cuando algo cambia, quien tiene que decidir sabe lo que cuesta cada opción antes de elegir.',
         },
         tags: ['Scrum', 'Kanban', 'Azure DevOps', 'Jira'],
         proof: { to: 'projects#raona', label: { en: 'Raona · Linde', es: 'Raona · Linde' } },
@@ -183,8 +183,8 @@ export const home = {
       {
         name: { en: 'Production', es: 'Producción' },
         text: {
-          en: 'I take a game from pre-production to release with programmers, designers, artists and QA pulling the same way. Roadmaps, milestones and the conversations that keep a team together under pressure.',
-          es: 'Llevo un juego de la preproducción a la publicación con programación, diseño, arte y QA tirando hacia el mismo sitio. Roadmaps, hitos y las conversaciones que mantienen unido a un equipo bajo presión.',
+          en: 'I take a game from pre-production to release, with programming, design, art and QA working in the same direction. I look after the roadmaps and the milestones, and also the conversations that keep a team together when the pressure is on.',
+          es: 'Llevo un juego desde la preproducción hasta su publicación, con programación, diseño, arte y QA trabajando en la misma dirección. Me ocupo de los roadmaps y de los hitos, y también de las conversaciones que mantienen unido a un equipo cuando hay presión.',
         },
         tags: ['Roadmaps', 'Milestones', 'Risk', 'Unity · Unreal'],
         proof: { to: 'projects#histera', label: { en: 'Histera', es: 'Histera' } },
@@ -192,8 +192,8 @@ export const home = {
       {
         name: { en: 'Product', es: 'Producto' },
         text: {
-          en: 'I own direction and scope: vision, MVP, backlog and acceptance criteria. I trained as a game designer, so I stay close to what the person on the other side of the screen will feel.',
-          es: 'Llevo la dirección y el alcance: visión, MVP, backlog y criterios de aceptación. Me formé como diseñador de videojuegos, así que no pierdo de vista lo que va a sentir quien esté al otro lado de la pantalla.',
+          en: 'I look after the direction and the scope of the product: the vision, the MVP, the backlog and the acceptance criteria. Because I trained as a game designer, I never lose sight of what the person using it is going to feel.',
+          es: 'Me ocupo de la dirección y del alcance del producto: la visión, el MVP, el backlog y los criterios de aceptación. Como me formé como diseñador de videojuegos, no pierdo de vista lo que va a sentir la persona que lo use.',
         },
         tags: ['Discovery', 'MVP', 'Backlog', 'UX'],
         proof: { to: 'projects#elkio', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
@@ -201,8 +201,8 @@ export const home = {
       {
         name: { en: 'AI in management', es: 'IA en la gestión' },
         text: {
-          en: 'I put AI on the recurring work: sprint reviews, documentation, analysis. I brief it like a team, in small batches, and I check the figures before anyone else sees them.',
-          es: 'Pongo la IA en el trabajo que se repite: sprint reviews, documentación, análisis. Le doy instrucciones como a un equipo, en lotes pequeños, y compruebo las cifras antes de que las vea nadie más.',
+          en: 'I use AI for the work that repeats itself, such as sprint reviews, documentation and analysis. I brief it the way I would brief a team, in small batches, and I check the figures before anyone else sees them.',
+          es: 'Uso la IA para el trabajo que se repite, como las sprint reviews, la documentación o los análisis. Le doy instrucciones igual que a un equipo, en lotes pequeños, y compruebo las cifras antes de que las vea nadie más.',
         },
         tags: ['Claude', 'Workflows', 'Validation'],
         proof: { to: 'projects#alter-ego', label: { en: 'Alter Ego', es: 'Alter Ego' } },
@@ -215,7 +215,7 @@ export const home = {
     experienceTitle: { en: 'Experience', es: 'Experiencia' },
     experience: [
       { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026.' } },
-      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner', es: 'Product Owner' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' } },
+      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' } },
       { when: { en: 'Sep 2022 — Aug 2025', es: 'Sep 2022 — Ago 2025' }, role: { en: 'Producer / Project Manager', es: 'Producer / Project Manager' }, org: { en: 'StickyLock · Palma de Mallorca', es: 'StickyLock · Palma de Mallorca' }, note: { en: 'Histera, free-to-play FPS for PC, PS5 and Xbox.', es: 'Histera, FPS gratuito para PC, PS5 y Xbox.' } },
       { when: { en: 'Nov 2021 — Mar 2022', es: 'Nov 2021 — Mar 2022' }, role: { en: 'Production Assistant', es: 'Production Assistant' }, org: { en: 'Atalaya Games · Madrid', es: 'Atalaya Games · Madrid' } },
       { when: { en: 'Jan 2018 — May 2022', es: 'Ene 2018 — May 2022' }, role: { en: 'Speaker on game production and design', es: 'Ponente sobre producción y diseño de videojuegos' }, org: { en: 'Independent · Madrid', es: 'Independiente · Madrid' } },
@@ -263,8 +263,8 @@ export const bio = {
   },
   heading: { en: 'From engines to games to shipping software', es: 'De los motores a los videojuegos, y de ahí a entregar software' },
   lead: {
-    en: 'You can take the person out of the city, but never the city out of the person. Mine is Córdoba. Everything below happened somewhere else and still leads back there.',
-    es: 'Puedes sacar a la persona de la ciudad, pero nunca a la ciudad de la persona. La mía es Córdoba. Todo lo de abajo pasó en otros sitios y aun así acaba volviendo allí.',
+    en: 'After living in several cities I have come to understand that you can take the person out of the city, but never the city out of the person. Mine is Córdoba, and however far away I am, I always find a home there.',
+    es: 'Después de vivir en varias ciudades he entendido que puedes sacar a la persona de la ciudad, pero nunca a la ciudad de la persona. La mía es Córdoba y, por lejos que esté, siempre encuentro allí mi casa.',
   },
   portraitAlt: { en: 'Black and white portrait of Rafael speaking on stage.', es: 'Retrato en blanco y negro de Rafael hablando en un escenario.' },
   timelineHint: { en: 'Scroll: the playhead follows the story', es: 'Baja: el cabezal sigue la historia' },
@@ -276,12 +276,12 @@ export const bio = {
       title: { en: 'A controller in my hands', es: 'Con un mando en las manos' },
       body: {
         en: [
-          'I grew up in the shadow of the first PlayStation, with Crash Bandicoot and Gran Turismo. Then came a Super Nintendo with Super Mario World and A Link to the Past, and a Game Boy that went everywhere with me: Tetris, Pac-Man, Pokémon.',
-          'Making video games was the kind of plan a kid has when he says “astronaut”. Real, but for another life.',
+          'Video games have pulled at me for as long as I can remember. I grew up in the shadow of the first PlayStation, with classics like Crash Bandicoot and Gran Turismo. I spent countless hours exploring the worlds of the Super Nintendo with Super Mario World and The Legend of Zelda: A Link to the Past, and the Game Boy came with me everywhere, loaded with Tetris, Pac-Man and Pokémon.',
+          'Those games did more than entertain me: they made me want to create them. Making video games was the plan I had as a child, like the kid who says he wants to be an astronaut when he grows up: something that could happen, but that I never imagined would happen in my own life.',
         ],
         es: [
-          'Crecí a la sombra de la primera PlayStation, con Crash Bandicoot y Gran Turismo. Después llegó una Super Nintendo con Super Mario World y A Link to the Past, y una Game Boy que venía conmigo a todas partes: Tetris, Pac-Man, Pokémon.',
-          'Hacer videojuegos era el plan que tiene un niño cuando dice «astronauta». Real, pero para otra vida.',
+          'Los videojuegos me han atraído desde que tengo memoria. Crecí a la sombra de la primera PlayStation, con clásicos como Crash Bandicoot y Gran Turismo. Pasé horas incontables explorando los mundos de la Super Nintendo con Super Mario World y The Legend of Zelda: A Link to the Past, y la Game Boy me acompañaba a todas partes con Tetris, Pac-Man y Pokémon.',
+          'Aquellos juegos no solo me entretenían: despertaron en mí las ganas de crearlos. Hacer videojuegos era el plan que tenía cuando era un niño, como el niño que dice que de mayor quiere ser astronauta: algo que podía pasar, pero que no me imaginaba que fuera a pasar en mi vida.',
         ],
       },
     },
@@ -291,12 +291,12 @@ export const bio = {
       title: { en: 'Engines first', es: 'Primero, los motores' },
       body: {
         en: [
-          'My other obsession was motor racing, so I studied vehicle electromechanics and worked as a mechanic for a while.',
-          'It was not where I wanted to stay. But a workshop teaches you to diagnose before you touch anything, and to finish what you open. I still work that way.',
+          'With that feeling that making games belonged to another life, I threw myself into my other great passion: motor racing. I studied vehicle electromechanics and then worked as a mechanic.',
+          'I came to understand that my path was not there, but the workshop gave me two things I still use every day: discipline, and the habit of diagnosing a problem before touching anything.',
         ],
         es: [
-          'Mi otra obsesión era el motor, así que estudié electromecánica de vehículos y trabajé un tiempo de mecánico.',
-          'No era donde quería quedarme. Pero un taller te enseña a diagnosticar antes de tocar nada y a terminar lo que abres. Sigo trabajando así.',
+          'Con esa sensación de que hacer videojuegos era cosa de otra vida, me volqué en mi otra gran pasión: el mundo del motor. Estudié electromecánica de vehículos y después trabajé como mecánico.',
+          'Acabé entendiendo que mi camino no iba por ahí, pero del taller me llevé dos cosas que sigo usando cada día: la disciplina y la costumbre de diagnosticar un problema antes de tocar nada.',
         ],
       },
       lesson: { en: 'Discipline and problem solving.', es: 'Disciplina y resolución de problemas.' },
@@ -307,12 +307,12 @@ export const bio = {
       title: { en: 'The jump', es: 'El salto' },
       body: {
         en: [
-          'The itch never went away. At twenty I left for Barcelona and enrolled in a double higher degree: 3D animation, games and interactive environments on one side; virtual worlds, augmented reality and gamification on the other.',
-          'Unity, 3D modelling, scripting. I tried every seat at the table, from design to programming, to find out where I fitted. It turned out to be the place where all of them meet: production.',
+          'Even so, making video games was still there, like an itch inside my head that I could not scratch and that called me every single day. At twenty I decided to take the step and turn that childhood dream into my profession.',
+          'I moved to Barcelona and enrolled in a double higher degree: 3D Animation, Games and Interactive Environments on one side, and Virtual Worlds, Augmented Reality and Gamification on the other. There I learned the fundamentals of making games in every area, and I tried one role after another, from design to programming, to find out where my talent fitted best. It turned out to be the place where all of them meet: production.',
         ],
         es: [
-          'El gusanillo no se fue nunca. Con veinte años me marché a Barcelona y me matriculé en un doble grado superior: animaciones 3D, juegos y entornos interactivos por un lado; mundos virtuales, realidad aumentada y gamificación por el otro.',
-          'Unity, modelado 3D, scripting. Probé todas las sillas de la mesa, del diseño a la programación, para saber dónde encajaba. Resultó ser el sitio donde se juntan todas: la producción.',
+          'Aun así, hacer videojuegos seguía ahí, como un picor dentro de la cabeza que no podía rascarme y que me llamaba todos los días. A los veinte años decidí dar el paso y convertir aquel sueño de niño en mi oficio.',
+          'Me fui a Barcelona y me matriculé en un doble grado superior: Animaciones 3D, Juegos y Entornos Interactivos por un lado, y Mundos Virtuales, Realidad Aumentada y Gamificación por otro. Allí aprendí los fundamentos de la creación de videojuegos en todas sus áreas y fui probando un rol tras otro, del diseño a la programación, para descubrir dónde encajaba mejor mi talento. Resultó ser el sitio donde se juntan todos: la producción.',
         ],
       },
     },
@@ -322,12 +322,12 @@ export const bio = {
       title: { en: 'First studios', es: 'Los primeros estudios' },
       body: {
         en: [
-          'My internship was at i-Real Studios, an animation studio in Madrid, coordinating deliveries on a 3D animated short and on commercials.',
-          'In parallel I joined the founding of TeoT Games in Barcelona. For The Evolution of Time, a real-time strategy game about raising a tribe through the ages, I helped find the core team, wrote the base design document and planned pre-production. I left to keep studying. The project went on and later became Ancient Cities.',
+          'My first work experience was an internship as Studio Assistant at i-Real Studios, an animation studio in Madrid. I supported the production teams and saw from the inside how a production works, what its stages are and which problems almost always turn up along the way.',
+          'During that same year I also took part in the birth of a game in Barcelona: TEOT, The Evolution of Time, a real-time strategy game in which the player grows a village through the ages. I helped find and build the core team, wrote the base design document and defined pre-production. When that stage ended I felt I needed to keep learning, so I left the project. It carried on and eventually became Ancient Cities, by Uncasual Games.',
         ],
         es: [
-          'Hice las prácticas en i-Real Studios, un estudio de animación de Madrid, coordinando entregas de un corto animado en 3D y de anuncios.',
-          'A la vez entré en el arranque de TeoT Games, en Barcelona. Para The Evolution of Time, un juego de estrategia en tiempo real sobre levantar una tribu a lo largo de las épocas, ayudé a buscar el equipo inicial, escribí el documento base de diseño y planifiqué la preproducción. Lo dejé para seguir formándome. El proyecto continuó y acabó siendo Ancient Cities.',
+          'Mi primera experiencia de trabajo fueron las prácticas como Studio Assistant en i-Real Studios, un estudio de animación de Madrid. Allí apoyé a los equipos de producción y vi desde dentro cómo funciona una producción, cuáles son sus etapas y qué problemas aparecen casi siempre por el camino.',
+          'Ese mismo año participé además en el nacimiento de un juego en Barcelona: TEOT, The Evolution of Time, un juego de estrategia en tiempo real en el que el jugador hace crecer una aldea a lo largo de las épocas. Ayudé a buscar y a formar el equipo inicial, escribí el documento base de diseño y definí la preproducción. Al terminar esa etapa sentí que necesitaba seguir aprendiendo y dejé el proyecto, que siguió adelante y acabó convirtiéndose en Ancient Cities, de Uncasual Games.',
         ],
       },
       lesson: { en: 'Starting in a small team forces you to understand everything.', es: 'Empezar en un equipo pequeño te obliga a entenderlo todo.' },
@@ -340,14 +340,15 @@ export const bio = {
       photoAlt: { en: 'Rafael pointing at a slide that shows his degree in video game design.', es: 'Rafael señalando una diapositiva con su grado en diseño de videojuegos.' },
       body: {
         en: [
-          'I wanted the specific knowledge, so I went to the Universidad Europea de Madrid for a degree in Video Game Design: design, narrative, production and user experience.',
-          'Arriving with studio experience meant I could do more than attend. I joined ChallengeUE, the university’s programme on leadership, public speaking and debate, and I started giving talks, workshops and round tables at events and schools, explaining what a producer actually does and how games get made in Spain.',
+          'I wanted to go deeper into what is specific to game production, so I joined the Universidad Europea de Madrid for a degree in Video Game Design. Arriving with experience and a solid base let me get much more out of university: I could organise my time well and, at the same time, take part in other projects.',
+          'In those years I also started giving talks, workshops and round tables at video game events and schools. I shared my view as a producer and what making games in Spain is really like. I also went through ChallengeUE, the university’s programme on leadership, public speaking and debate, which taught me to be comfortable in front of an audience.',
         ],
         es: [
-          'Quería el conocimiento específico, así que entré en la Universidad Europea de Madrid para hacer el Grado en Diseño de Videojuegos: diseño, narrativa, producción y experiencia de usuario.',
-          'Llegar con experiencia de estudio me permitió hacer algo más que ir a clase. Entré en ChallengeUE, el programa de la universidad sobre liderazgo, oratoria y debate, y empecé a dar charlas, talleres y mesas redondas en eventos y centros, explicando qué hace de verdad un productor y cómo se hacen videojuegos en España.',
+          'Quería profundizar en lo específico de la producción de videojuegos, así que entré en la Universidad Europea de Madrid para hacer el Grado en Diseño de Videojuegos. Llegar con experiencia y con una base sólida me permitió aprovechar mucho más la etapa universitaria: pude organizar bien mi tiempo y, a la vez, participar en otros proyectos.',
+          'En esos años empecé también a dar charlas, talleres y mesas redondas en eventos de videojuegos y en centros de formación. En ellas contaba mi visión como productor y cómo es de verdad hacer videojuegos en España. Pasé además por ChallengeUE, el programa de la universidad sobre liderazgo, oratoria y debate, que me enseñó a estar cómodo delante de un público.',
         ],
       },
+      more: { to: 'projects#talks', label: { en: 'The talks', es: 'Las charlas' } },
     },
     {
       id: 'atalaya', years: '2021 — 2022', at: '2022-03', bars: ['atalaya'],
@@ -355,10 +356,10 @@ export const bio = {
       title: { en: 'Atalaya Games', es: 'Atalaya Games' },
       body: {
         en: [
-          'With former colleagues and classmates I put together a team of our own: Atalaya Games, an indie studio building a mythology card game for PC and mobile. I ran production: user stories, task flow, and keeping every department talking to the others.',
+          'With former colleagues and university classmates I put together a development team of our own and we founded Atalaya Games, an indie studio focused on a mythology card game for PC and mobile. I took care of production: coordinating the departments, writing the user stories and making sure everyone’s work fitted with everyone else’s.',
         ],
         es: [
-          'Con antiguos compañeros de trabajo y de clase monté un equipo propio: Atalaya Games, un estudio indie con un juego de cartas de mitología para PC y móvil. Llevé la producción: historias de usuario, flujo de tareas y que cada departamento hablara con los demás.',
+          'Con antiguos compañeros de trabajo y de universidad formé un equipo de desarrollo propio y fundamos Atalaya Games, un estudio indie centrado en un juego de cartas de mitología para PC y móvil. Yo me ocupé de la producción: coordinar los departamentos, escribir las historias de usuario y conseguir que el trabajo de cada uno encajara con el de los demás.',
         ],
       },
       lesson: { en: 'Production is constant communication and empathy with every role.', es: 'La producción es comunicación constante y empatía con cada rol.' },
@@ -369,12 +370,12 @@ export const bio = {
       title: { en: 'Histera', es: 'Histera' },
       body: {
         en: [
-          'StickyLock hired me as Producer and Project Manager for Histera, a free-to-play multiplayer shooter for PC, PS5 and Xbox in which the map changes in the middle of the match.',
-          'I led the Mallorca studio, 25 people inside a project of around 70 split between the Netherlands and Spain, through the whole cycle: planning, milestones, quality and the daily work of keeping two countries and four disciplines aligned. The game reached Early Access. The studio closed afterwards.',
+          'At StickyLock I was Producer and Project Manager on Histera, a free-to-play multiplayer shooter for PC, PS5 and Xbox in which the map changes in the middle of the match. I led the Mallorca team, 25 people inside a project of around 70 working between the Netherlands and Spain.',
+          'It was the stage that made me grow most as a manager. I looked after the whole production cycle, from planning and defining milestones to quality control and communication between departments, and I used those years to train in agile methodologies. The game reached Early Access and, shortly afterwards, StickyLock closed. I took with me much of what I know today about managing projects and working as a team.',
         ],
         es: [
-          'StickyLock me contrató como Producer y Project Manager de Histera, un shooter multijugador gratuito para PC, PS5 y Xbox en el que el mapa cambia en mitad de la partida.',
-          'Dirigí el estudio de Mallorca, 25 personas dentro de un proyecto de unas 70 repartidas entre Países Bajos y España, durante todo el ciclo: planificación, hitos, calidad y el trabajo diario de mantener alineados dos países y cuatro disciplinas. El juego llegó a Early Access. El estudio cerró después.',
+          'En StickyLock fui Producer y Project Manager de Histera, un shooter multijugador gratuito para PC, PS5 y Xbox en el que el escenario cambia en mitad de la partida. Dirigí al equipo de Mallorca, 25 personas dentro de un proyecto en el que trabajábamos unas 70 entre Países Bajos y España.',
+          'Fue la etapa que más me hizo crecer como gestor. Me ocupé del ciclo completo de producción, desde la planificación y la definición de hitos hasta el control de calidad y la comunicación entre departamentos, y aproveché esos años para formarme en metodologías ágiles. El juego llegó a Early Access y, poco después, StickyLock cerró. De allí me llevé mucho de lo que sé hoy sobre gestionar proyectos y trabajar en equipo.',
         ],
       },
       lesson: { en: 'The key is not only planning well. It is holding people up under pressure.', es: 'La clave no es solo planificar bien, sino sostener a las personas bajo presión.' },
@@ -388,12 +389,12 @@ export const bio = {
       photoAlt: { en: 'Wide shot of the theatre: Rafael alone on stage next to the screen.', es: 'Plano general del teatro: Rafael solo en el escenario junto a la pantalla.' },
       body: {
         en: [
-          'While producing, I put names and structure to what I was already doing: Scrum Master, Product Owner and Kanban with Scrum Manager, then an advanced programme in Agile project management and a first step into cybersecurity with Cisco Networking Academy.',
-          'In May 2025 I went back to Córdoba to open the XVII Jornadas Audiovisuales at IES Ángel de Saavedra. I told the students the truth: I did not start out knowing any of this. I was sitting where they were, wondering whether making games was madness or a possible dream.',
+          'While producing Histera I wanted to put a name and a method to what I was already doing every day. I certified as Scrum Master and Product Owner with Scrum Manager, took their Kanban course and, later, an advanced programme in Agile Project Management and an introductory cybersecurity course from Cisco Networking Academy.',
+          'In May 2025 I went back to Córdoba to open the XVII Jornadas Audiovisuales at IES Ángel de Saavedra with a talk about my path and the roles in the industry. I told the students the truth: I did not start out knowing any of this. I was sitting where they were, wondering whether making video games was madness or a possible dream.',
         ],
         es: [
-          'Mientras producía, le puse nombre y estructura a lo que ya hacía: Scrum Master, Product Owner y Kanban con Scrum Manager, después un programa avanzado de Agile Project Management y un primer paso en ciberseguridad con Cisco Networking Academy.',
-          'En mayo de 2025 volví a Córdoba para abrir las XVII Jornadas Audiovisuales del IES Ángel de Saavedra. A los alumnos les conté la verdad: no empecé sabiendo todo esto. Estaba sentado donde estaban ellos, preguntándome si hacer videojuegos era una locura o un sueño posible.',
+          'Mientras producía Histera quise ponerle nombre y método a lo que ya hacía a diario. Me certifiqué como Scrum Master y Product Owner con Scrum Manager, hice su curso de Kanban y, más adelante, un programa avanzado de Agile Project Management y un curso de introducción a la ciberseguridad de Cisco Networking Academy.',
+          'En mayo de 2025 volví a Córdoba para abrir las XVII Jornadas Audiovisuales del IES Ángel de Saavedra con una charla sobre mi camino y los roles de la industria. A los alumnos les dije la verdad: yo no empecé sabiendo todo esto. Estaba sentado donde estaban ellos, preguntándome si hacer videojuegos era una locura o un sueño posible.',
         ],
       },
       more: { to: 'certificates', label: { en: 'See the certificates', es: 'Ver los certificados' } },
@@ -404,12 +405,12 @@ export const bio = {
       title: { en: 'From games to software delivery', es: 'De los videojuegos a la entrega de software' },
       body: {
         en: [
-          'At Raona I work as IT Project Manager and Scrum Master across client projects. My main assignment is Linde: an international team that builds and maintains digital products for home healthcare, from web and mobile apps to CRM and logistics tools.',
-          'Game production shaped how I run software. A studio teaches you what to do when teams with different priorities have to agree on what gets delivered, and when.',
+          'Today I work at Raona, a technology consultancy in Barcelona, as IT Project Manager and Scrum Master. My main assignment is Linde, where I support an international team that builds and maintains digital products for home healthcare: web and mobile applications, CRM and logistics tools.',
+          'The change of sector was smaller than it looks. Game production taught me to run projects in which teams with different priorities have to agree on what gets delivered and when, and that is exactly what I do now with software.',
         ],
         es: [
-          'En Raona trabajo como IT Project Manager y Scrum Master en proyectos de cliente. Mi asignación principal es Linde: un equipo internacional que construye y mantiene productos digitales de atención sanitaria a domicilio, desde aplicaciones web y móviles hasta CRM y herramientas de logística.',
-          'La producción de videojuegos marcó mi forma de llevar el software. Un estudio te enseña qué hacer cuando equipos con prioridades distintas tienen que ponerse de acuerdo en qué se entrega y cuándo.',
+          'Hoy trabajo en Raona, una consultora tecnológica de Barcelona, como IT Project Manager y Scrum Master. Mi asignación principal es Linde, donde acompaño a un equipo internacional que desarrolla y mantiene productos digitales de atención sanitaria a domicilio: aplicaciones web y móviles, CRM y herramientas de logística.',
+          'El cambio de sector fue menor de lo que parece. La producción de videojuegos me enseñó a llevar proyectos en los que equipos con prioridades distintas tienen que ponerse de acuerdo en qué se entrega y cuándo, y eso es justo lo que hago ahora con el software.',
         ],
       },
       more: { to: 'projects#raona', label: { en: 'How I work there', es: 'Cómo trabajo allí' } },
@@ -417,17 +418,17 @@ export const bio = {
     {
       id: 'product', years: '2026 →', at: '2027-01', bars: ['elkio', 'm-alter'],
       place: { en: 'Remote', es: 'En remoto' },
-      title: { en: 'Product, and AI as part of the job', es: 'Producto, y la IA como parte del oficio' },
+      title: { en: 'Product, design, and AI as part of the job', es: 'Producto, diseño y la IA como parte del oficio' },
       body: {
         en: [
-          'Since November 2026 I am also Product Owner at Elkio Studio, where I own the direction and design decisions of its first product.',
-          'And I work with AI every day. At Raona I built a workflow that prepares sprint reviews from work-item data, and I validate every figure before sharing it. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude. I treat AI the way I would treat a new team: clear rules, small batches, and review before anything ships.',
-          'Where this is heading: more ownership. Product, programme and production, with management and design in the same pair of hands.',
+          'Since November 2026 I have also been part of Elkio Studio, a small digital product studio, where I act as Product Owner, design the product and manage the project. It is where the two halves of my profile meet: management and design.',
+          'And I work with AI every day. At Raona I built a workflow that prepares sprint reviews from the sprint data, and I check every figure before sharing it. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done.',
+          'What I want from here is more responsibility: product, programme and production, with management and design in the same pair of hands.',
         ],
         es: [
-          'Desde noviembre de 2026 soy además Product Owner en Elkio Studio, donde llevo la dirección y las decisiones de diseño de su primer producto.',
-          'Y trabajo con IA todos los días. En Raona monté un flujo que prepara las sprint reviews a partir de los datos de los work items, y valido cada cifra antes de compartirla. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude. Trato a la IA como trataría a un equipo nuevo: reglas claras, lotes pequeños y revisión antes de que nada salga.',
-          'Hacia dónde va esto: más responsabilidad. Producto, programa y producción, con la gestión y el diseño en las mismas manos.',
+          'Desde noviembre de 2026 formo parte además de Elkio Studio, un estudio pequeño de productos digitales, donde hago de Product Owner, diseño el producto y gestiono el proyecto. Es donde se juntan las dos mitades de mi perfil: la gestión y el diseño.',
+          'Y trabajo con IA todos los días. En Raona monté un flujo que prepara las sprint reviews a partir de los datos del sprint, y reviso cada cifra antes de compartirla. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno.',
+          'Lo que quiero a partir de aquí es más responsabilidad: producto, programa y producción, con la gestión y el diseño en las mismas manos.',
         ],
       },
       more: { to: 'projects#alter-ego', label: { en: 'Alter Ego, explained', es: 'Alter Ego, explicado' } },
@@ -437,10 +438,10 @@ export const bio = {
     label: { en: 'Off the clock', es: 'Fuera de horario' },
     title: { en: 'The rest of the person', es: 'El resto de la persona' },
     items: [
-      { k: { en: 'Motorsport', es: 'Motor' }, v: { en: 'I still read a race like a production plan: strategy, pit windows, risk.', es: 'Sigo leyendo una carrera como un plan de producción: estrategia, ventanas de parada, riesgo.' } },
-      { k: { en: 'Games', es: 'Videojuegos' }, v: { en: 'I never stopped playing. It is research, or so I tell myself.', es: 'Nunca dejé de jugar. Es investigación, o eso me digo.' } },
-      { k: { en: 'Screen', es: 'Pantalla' }, v: { en: 'Film and anime, in that order depending on the week.', es: 'Cine y anime, en ese orden según la semana.' } },
-      { k: { en: 'Reading', es: 'Lecturas' }, v: { en: 'Psychology, philosophy, science and history. How people work is the best manual for managing them.', es: 'Psicología, filosofía, ciencia e historia. Cómo funciona la gente es el mejor manual para gestionarla.' } },
+      { k: { en: 'Motorsport', es: 'Motor' }, v: { en: 'I still follow racing, and I watch it the way I watch a production: strategy, pit windows and risk.', es: 'Sigo las carreras, y las miro como miro una producción: estrategia, ventanas de parada y riesgo.' } },
+      { k: { en: 'Games', es: 'Videojuegos' }, v: { en: 'I never stopped playing. I play almost everything, and every game teaches me something about how it was made.', es: 'Nunca he dejado de jugar. Juego a casi todo, y cada juego me enseña algo sobre cómo está hecho.' } },
+      { k: { en: 'Screen', es: 'Pantalla' }, v: { en: 'Film and anime, depending on the week.', es: 'Cine y anime, según la semana.' } },
+      { k: { en: 'Reading', es: 'Lecturas' }, v: { en: 'Psychology, philosophy, science and history. Understanding how people work is what has helped me most to work with them.', es: 'Psicología, filosofía, ciencia e historia. Entender cómo funcionan las personas es lo que más me ha ayudado a trabajar con ellas.' } },
     ],
   },
 };
@@ -456,7 +457,7 @@ export const projects = {
   heading: { en: 'Projects', es: 'Proyectos' },
   lead: {
     en: 'Games that reached players, software that reaches patients, a product in the making, and a system I built for myself. In order of scale, not of date.',
-    es: 'Juegos que llegaron a jugadores, software que llega a pacientes, un producto en marcha y un sistema que me construí yo. Ordenados por tamaño, no por fecha.',
+    es: 'Videojuegos que llegaron a sus jugadores, software que usan pacientes, un producto en marcha y un sistema que me he construido yo. Están ordenados por tamaño, no por fecha.',
   },
   didLabel: { en: 'What I did', es: 'Lo que hice' },
   doLabel: { en: 'What I do', es: 'Lo que hago' },
@@ -621,13 +622,13 @@ export const projects = {
     },
     {
       id: 'elkio', kind: { en: 'Product', es: 'Producto' }, name: 'Elkio Studio', years: { en: '2026 — Now', es: '2026 — Hoy' },
-      role: { en: 'Product Owner', es: 'Product Owner' },
+      role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' },
       summary: {
-        en: 'A small studio building digital products. I own product direction and design decisions, starting with its first product, UsTwo.',
-        es: 'Un estudio pequeño que construye productos digitales. Llevo la dirección de producto y las decisiones de diseño, empezando por su primer producto, UsTwo.',
+        en: 'A small studio building digital products. I do three jobs there at once: I own the direction of the product, I design it and I manage the project, starting with the studio’s first product, UsTwo.',
+        es: 'Un estudio pequeño que construye productos digitales. Allí hago tres trabajos a la vez: llevo la dirección del producto, lo diseño y gestiono el proyecto, empezando por el primer producto del estudio, UsTwo.',
       },
       facts: [
-        ['role', { en: 'Product Owner, part-time', es: 'Product Owner, a tiempo parcial' }],
+        ['role', { en: 'Product Owner, product design and project management. Part-time', es: 'Product Owner, diseño de producto y gestión del proyecto. A tiempo parcial' }],
         ['product', { en: 'UsTwo', es: 'UsTwo' }],
         ['period', { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }],
       ],
@@ -638,12 +639,14 @@ export const projects = {
           'Shape user journeys, interaction flows and visual direction, balancing usability, personality and what is technically feasible.',
           'Manage the backlog and decide scope and sequencing with development.',
           'Review prototypes and working features against the intended experience.',
+          'Manage the project: plan the work, track progress and keep the documentation up to date.',
         ],
         es: [
           'Defino la visión de producto, el alcance del MVP y las prioridades, y convierto ideas y necesidades de usuario en requisitos, historias de usuario y criterios de aceptación.',
           'Doy forma a los recorridos de usuario, los flujos de interacción y la dirección visual, equilibrando usabilidad, personalidad y viabilidad técnica.',
           'Gestiono el backlog y decido alcance y orden con desarrollo.',
           'Reviso prototipos y funcionalidades terminadas contra la experiencia que buscábamos.',
+          'Gestiono el proyecto: planifico el trabajo, llevo el seguimiento y mantengo la documentación al día.',
         ],
       },
     },
@@ -699,13 +702,26 @@ export const projects = {
     role: { en: 'Speaker', es: 'Ponente' },
     summary: {
       en: 'Since 2018 I have given talks, workshops and round tables at events and schools about how games are produced and designed, and about the roles nobody tells you exist. Production is the least visible job in a studio. I like making it visible.',
-      es: 'Desde 2018 doy charlas, talleres y mesas redondas en eventos y centros sobre cómo se producen y se diseñan los videojuegos, y sobre los roles que nadie te cuenta que existen. La producción es el trabajo menos visible de un estudio. Me gusta hacerlo visible.',
+      es: 'Desde 2018 doy charlas, talleres y mesas redondas en eventos y centros de formación. Hablo de cómo se producen y se diseñan los videojuegos, y de los roles que nadie te cuenta que existen. La producción es el trabajo menos visible de un estudio, y a mí me gusta hacerlo visible.',
     },
-    featured: {
-      when: { en: '13 May 2025', es: '13 de mayo de 2025' },
-      name: { en: 'My path in video games, and the roles in the industry', es: 'Mi camino en videojuegos y los roles en la industria del videojuego' },
-      where: { en: 'Opening session · XVII Jornadas Audiovisuales, IES Ángel de Saavedra, Córdoba', es: 'Sesión de apertura · XVII Jornadas Audiovisuales, IES Ángel de Saavedra, Córdoba' },
-    },
+    events: [
+      {
+        when: { en: '13 May 2025', es: '13 de mayo de 2025' },
+        name: { en: 'My path in video games, and the roles in the industry', es: 'Mi camino en videojuegos y los roles en la industria del videojuego' },
+        where: { en: 'Opening session · XVII Jornadas Audiovisuales, IES Ángel de Saavedra, Córdoba', es: 'Sesión de apertura · XVII Jornadas Audiovisuales, IES Ángel de Saavedra, Córdoba' },
+      },
+      {
+        when: { en: 'March 2020', es: 'Marzo de 2020' },
+        name: { en: 'Interview at the AULA education fair', es: 'Entrevista en la feria AULA' },
+        where: { en: 'IFEMA, Madrid · At the Universidad Europea stand, for the GacelaRT channel', es: 'IFEMA, Madrid · En el stand de la Universidad Europea, para el canal GacelaRT' },
+        link: { href: 'https://www.youtube.com/watch?v=Ms8rLih8ijk', label: { en: 'Watch on YouTube', es: 'Ver en YouTube' } },
+      },
+      {
+        when: { en: '7 March 2019', es: '7 de marzo de 2019' },
+        name: { en: 'Round table at the Universidad Europea Open Days', es: 'Mesa redonda en los Open Days de la Universidad Europea' },
+        where: { en: 'Santiago Bernabéu stadium, Madrid', es: 'Estadio Santiago Bernabéu, Madrid' },
+      },
+    ],
     pressLabel: { en: 'In the press', es: 'En prensa' },
     press: [
       { href: 'https://cordopolis.eldiario.es/mas-noticias/angel-saavedra-pone-contacto-alumnado-profesionales-jornadas-audiovisuales_1_12300312.html', label: 'Cordópolis · elDiario.es' },
@@ -719,10 +735,14 @@ export const projects = {
       es: ['Qué hace un productor y qué no hace', 'El mapa de roles de un estudio, departamento a departamento', 'Por dónde empezar si quieres hacer videojuegos', 'Mitos comunes: «el productor es el jefe de todos», «QA solo juega»'],
     },
     photos: [
-      { name: 'talk-gesture', alt: { en: 'Rafael explaining with his hands, close shot.', es: 'Rafael explicando con las manos, plano corto.' } },
-      { name: 'talk-hall', alt: { en: 'The theatre seen from the back row, with Rafael on stage.', es: 'El teatro visto desde la última fila, con Rafael en el escenario.' } },
-      { name: 'talk-prototypes', alt: { en: 'Rafael speaking next to a slide about his first prototypes.', es: 'Rafael hablando junto a una diapositiva sobre sus primeros prototipos.' } },
+      { name: 'talk-gesture', cap: { en: 'Córdoba, 2025', es: 'Córdoba, 2025' }, alt: { en: 'Rafael explaining with his hands, close shot.', es: 'Rafael explicando con las manos, plano corto.' } },
+      { name: 'talk-roundtable', cap: { en: 'Round table, Madrid, 2019', es: 'Mesa redonda, Madrid, 2019' }, alt: { en: 'Rafael on a stool at a round table, gesturing while he speaks, next to another speaker.', es: 'Rafael en un taburete en una mesa redonda, gesticulando mientras habla, junto a otra ponente.' } },
+      { name: 'talk-interview', cap: { en: 'AULA fair, Madrid, 2020', es: 'Feria AULA, Madrid, 2020' }, alt: { en: 'Rafael being interviewed with a microphone at the Universidad Europea stand.', es: 'Rafael contestando a una entrevista con micrófono en el stand de la Universidad Europea.' } },
+      { name: 'talk-hall', cap: { en: 'Córdoba, 2025', es: 'Córdoba, 2025' }, alt: { en: 'The theatre seen from the back row, with Rafael on stage.', es: 'El teatro visto desde la última fila, con Rafael en el escenario.' } },
+      { name: 'talk-panel', cap: { en: 'Round table, Madrid, 2019', es: 'Mesa redonda, Madrid, 2019' }, alt: { en: 'The whole round table on stage: five speakers on stools and a robot at one side.', es: 'La mesa redonda entera en el escenario: cinco ponentes en taburetes y un robot a un lado.' } },
+      { name: 'talk-prototypes', cap: { en: 'Córdoba, 2025', es: 'Córdoba, 2025' }, alt: { en: 'Rafael speaking next to a slide about his first prototypes.', es: 'Rafael hablando junto a una diapositiva sobre sus primeros prototipos.' } },
     ],
+    credits: { en: 'Photos: Mª Teresa Ivars (2025), Universidad Europea (2019) and GacelaRT (2020)', es: 'Fotos: Mª Teresa Ivars (2025), Universidad Europea (2019) y GacelaRT (2020)' },
   },
   diagrams: {
     sprint: {

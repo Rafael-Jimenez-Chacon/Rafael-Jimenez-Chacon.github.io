@@ -34,6 +34,18 @@ PHOTOS = {
 }
 WIDTHS = [640, 1100, 1800]
 
+# Fotos de otras charlas (2019 y 2020). Son pequeñas: se guardan a su tamaño.
+FOTOS_2019 = f"{D}/Pictures/1 - Fotos/Fotos 2019"
+EXTRA = {
+    "talk-roundtable": f"{FOTOS_2019}/FOTO_PATROCINIO_OPENDAYS_SANTIAGO_BERNABEU-131.jpg",  # mesa redonda, Open Days UE, 7 mar 2019
+    "talk-panel": f"{FOTOS_2019}/FOTO_PATROCINIO_OPENDAYS_SANTIAGO_BERNABEU-128.jpg",       # la mesa entera
+}
+INTERVIEW = (f"{D}/Videos/3 - Recuerdos/Uni/Entrevista en IFEMA ( Aula ) GacelaRT.mp4", 55)  # fotograma, segundo 55
+
+
+def widths_for(w):
+    return [x for x in WIDTHS if x <= w * 0.9] + [min(w, 1800)]
+
 VIDEOS = [
     "FixtZEOz024",  # Histera - Official Announcement Trailer (canal Histera)
     "0L5vFNC0l8M",  # Ancient Cities official release trailer (Uncasual Games)
@@ -78,6 +90,18 @@ def photos():
             r.thumbnail((w, w * 3))
             save_webp(r, os.path.join(OUT, "photos", f"{name}-{w}.webp"))
         print("foto", name, im.size)
+    import subprocess, tempfile
+    extra = dict(EXTRA)
+    tmp = os.path.join(tempfile.gettempdir(), "talk-interview.png")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(INTERVIEW[1]), "-i", INTERVIEW[0], "-frames:v", "1", tmp], check=True)
+    extra["talk-interview"] = tmp
+    for name, src in extra.items():
+        im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+        for w in widths_for(im.width):
+            r = im.copy()
+            r.thumbnail((w, w * 3))
+            save_webp(r, os.path.join(OUT, "photos", f"{name}-{w}.webp"))
+        print("foto", name, im.size, widths_for(im.width))
     # imagen para compartir (1200x630) a partir de la del índice
     im = ImageOps.exif_transpose(Image.open(os.path.join(JORNADAS, "MªTeresa Ivars_Jornadas (1).jpg"))).convert("RGB")
     og = ImageOps.fit(im, (1200, 630), centering=(0.5, 0.42))

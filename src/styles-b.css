@@ -147,15 +147,6 @@ figcaption, .credit { font-weight: 500; font-stretch: 100%; letter-spacing: 0; f
 .foot .dot { background: var(--blue); }
 .foot ::selection { background: #fff; color: #131b2c; }
 
-/* aviso de que esto es la versión de prueba */
-.chip {
-  position: fixed; left: 12px; bottom: 12px; z-index: 40; display: flex; align-items: center; gap: 10px; margin: 0;
-  padding: 7px 12px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 0.78rem; line-height: 1;
-  box-shadow: 0 6px 18px -6px rgba(7, 10, 18, 0.5);
-}
-.chip strong { font-weight: 700; font-stretch: 112%; }
-.chip a { color: inherit; opacity: 0.86; }
-
 @media (max-width: 899px) {
   .scrub-head { grid-template-columns: minmax(0, 1fr); }
   .work-row { grid-template-columns: minmax(0, 1fr); }
@@ -172,10 +163,9 @@ figcaption, .credit { font-weight: 500; font-stretch: 100%; letter-spacing: 0; f
   .scrub-rail .tl-lane-name { display: none; }
   .chapter-head { top: auto; }
 }
-@media print { .chip, .scrub-rail { display: none !important; } }
+@media print { .scrub-rail { display: none !important; } }
 
 /* ajustes tras verla */
-.foot { padding-bottom: 62px; }
 .contact-v { font-family: var(--font); font-size: 0.92rem; }
 .num { margin-right: 0.42em; }
 
@@ -188,3 +178,15 @@ a, button, .scrub-range { touch-action: manipulation; }
 .project, .cert-group, .section { scroll-margin-top: calc(var(--top-h) + 16px); }
 .top { padding-inline: max(var(--pad), env(safe-area-inset-left)) max(var(--pad), env(safe-area-inset-right)); }
 @media (max-width: 760px) { .chapter { scroll-margin-top: calc(var(--top-h) + 120px); } }
+
+/* charlas: varias citas y una tira de fotos de distintos años */
+.events { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--rule); max-width: 44rem; }
+.events .featured { margin: 0; padding: 18px 0; border-top: 0; border-bottom: 1px solid var(--rule); max-width: none; }
+.events .featured .go { margin-top: 8px; }
+.talk-photos { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+.talk-photo { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
+.talk-photo img, .talk-photo:first-child img { height: clamp(260px, 32vw, 430px); width: auto; aspect-ratio: auto; object-position: 50% 50%; }
+@media (max-width: 620px) {
+  .talk-photo { flex: 0 0 auto; }
+  .talk-photo img, .talk-photo:first-child img { height: 300px; width: auto; aspect-ratio: auto; }
+}

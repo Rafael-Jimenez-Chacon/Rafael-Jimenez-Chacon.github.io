@@ -23,15 +23,23 @@ Publicada en <https://rafael-jimenez-chacon.github.io/> (inglés) y <https://raf
 3. Verla: doble clic en `ver-en-local.cmd` (abre <http://localhost:4173>).
 4. Publicar: commit y `git push`. En un minuto está en la dirección pública.
 
-## Versión B (de prueba, 31 dic 2026)
+## La versión que quedó (31 dic 2026)
 
-Rafa pidió ver otra versión pasada por las skills de diseño de `IA\8 - Alter Ego 2.0` (impeccable y web-design-guidelines). Vive en <https://rafael-jimenez-chacon.github.io/b/>, sin indexar y sin enlace desde la A. La A no cambia ni un byte: `build.mjs` genera las dos.
+Hubo dos. Rafa eligió la segunda, la que salió de pasar la web por las skills de diseño de `IA\8 - Alter Ego 2.0` (impeccable y web-design-guidelines), y es la que está publicada. La primera queda en la etiqueta de git `version-a`.
 
-- Lo que cambia está en `src/styles-b.css` y `src/app-b.js`, y en las ramas `isB()` de `src/templates.mjs`.
-- Qué cambia: sin etiquetas encima de los títulos (el número va dentro, en un disco); monoespaciada solo para fechas; la línea de tiempo de la portada es un mando que se arrastra y dice en qué andaba en cada fecha; una sola animación (la línea de tiempo se dibuja); el contacto como único campo de color; titulares con tope de 6rem.
+- La base está en `src/styles.css` y `src/app.js`; la capa de la versión elegida, en `src/styles-b.css` y `src/app-b.js`. `build.mjs` las junta en un solo fichero de cada.
+- En `src/templates.mjs` quedan ramas `isB()` con el marcado de la primera versión: no se usan y se pueden limpiar.
+- Lo que la define: sin etiquetas encima de los títulos (el número va dentro, en un disco); monoespaciada solo para fechas; la línea de tiempo de la portada es un mando que se arrastra y dice qué hacía en cada fecha; una sola animación; el contacto como único campo de color.
 - El motor de impeccable no se ejecutó (en la sala 2.0 está marcado para preguntar antes): se siguieron sus guías a mano.
-- **Si se queda la B:** pasar a `'b'` el valor por defecto de `VARIANT`, quitar el prefijo `/b` de `base()`, juntar los estilos y borrar el bloque 4 de `build.mjs`.
-- **Si se queda la A:** borrar el bloque 4 de `build.mjs`, `src/styles-b.css`, `src/app-b.js` y las ramas `isB()`.
+
+## Textos
+
+Rafa los quiere contados, con frases completas y en su voz, no en frases cortas de titular. La biografía sigue su texto original (el de la web antigua, en `datos/17-carrera-profesional/web-personal.md` del plugin).
+
+## Pendiente, cuando haya algo que enseñar
+
+- Una imagen de Alter Ego, preparada para que la vea cualquiera, cuando exista el diseño nuevo.
+- Una imagen de Elkio Studio, cuando haya algo nuevo que enseñar.
 
 ## El hueco del currículum
 
@@ -39,7 +47,8 @@ La portada tiene el apartado «PDF version». Mientras `site.cvPdf` sea `null` e
 
 ## Imágenes
 
-- Las fotos de la charla son de Mª Teresa Ivars (XVII Jornadas Audiovisuales, mayo de 2025). Están acreditadas en el pie.
+- Las fotos de la charla son de Mª Teresa Ivars (XVII Jornadas Audiovisuales, mayo de 2025). Rafa tiene su permiso para usarlas.
+- Las de la mesa redonda de 2019 son del fotógrafo de la Universidad Europea (`Fotos 2019`, «OPENDAYS_SANTIAGO_BERNABEU») y la de la entrevista de 2020 es un fotograma del vídeo de GacelaRT. Las tres ya estaban en su web antigua. Todas van acreditadas en el pie de Charlas.
 - Los certificados se publican **como imagen, nunca como PDF**, y salen de las versiones «sin DNI». Así no queda nada debajo del recuadro negro.
 - `python tools/assets.py` las regenera todas, sin metadatos. Necesita `pillow` y `pymupdf`.
 - Los vídeos no se suben: se reproducen desde YouTube al pulsar (hasta entonces no se carga nada de YouTube).
