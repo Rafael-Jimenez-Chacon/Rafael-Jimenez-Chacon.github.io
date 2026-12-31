@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#0E1422" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=af5dd272">
+<link rel="stylesheet" href="/assets/styles.css?v=eb033602">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.dataset.theme=t}catch(e){d.dataset.theme='light'}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rafael Jiménez Chacón","url":"https://rafael-jimenez-chacon.github.io/","jobTitle":"IT Project Manager / Scrum Master","worksFor":{"@type":"Organization","name":"Raona"},"address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://www.linkedin.com/in/rafael-jimenez-chacon/","https://scrummanager.com/website/c/profile/member.php?id=45153","https://www.youtube.com/@clonalternativo5004"],"image":"https://rafael-jimenez-chacon.github.io/assets/og.jpg","knowsLanguage":["es","en"]}</script>
 </head>
@@ -109,7 +109,17 @@
   </header>
   <div class="project-grid">
     <div class="project-main">
-      <figure class="diagram"><ol class="flow"><li><span class="flow-n">1</span><strong>Work items</strong><span>Azure DevOps data from the sprint</span></li><li><span class="flow-n">2</span><strong>AI draft</strong><span>Delivered, carried over, unplanned</span></li><li class="is-key"><span class="flow-n">3</span><strong>My check</strong><span>Figures and conclusions validated</span></li><li><span class="flow-n">4</span><strong>Sprint review</strong><span>Team and stakeholders</span></li></ol><figcaption>The sprint review workflow I built. AI drafts from the work-item data. Nothing leaves without my check.</figcaption></figure>
+      <figure class="diagram"><ol class="flow"><li><span class="flow-n">1</span><strong>Work items</strong><span>Azure DevOps data from the sprint</span></li><li><span class="flow-n">2</span><strong>AI draft</strong><span>Delivered, carried over, unplanned</span></li><li class="is-key"><span class="flow-n">3</span><strong>My check</strong><span>Figures and conclusions validated</span></li><li><span class="flow-n">4</span><strong>Sprint review</strong><span>Team and stakeholders</span></li></ol>
+<div class="sprint">
+  <p class="sr-tag">Example · invented data</p>
+  <p class="sr-title">What comes out: where the sprint’s work went</p>
+  <p class="sr-sub">A two-week sprint with 40 story points in play</p>
+  <div class="sr-bar" role="img" aria-label="Delivered as planned: 26 pts, 65%. Unplanned work that came in and was delivered: 6 pts, 15%. Carried over to the next sprint: 8 pts, 20%"><span class="sr-seg" data-k="done" style="--w:26" data-tip="Delivered as planned" data-when="26 pts · 65%"></span><span class="sr-seg" data-k="unplanned" style="--w:6" data-tip="Unplanned work that came in and was delivered" data-when="6 pts · 15%"></span><span class="sr-seg" data-k="carried" style="--w:8" data-tip="Carried over to the next sprint" data-when="8 pts · 20%"></span></div>
+  <ul class="sr-rows"><li data-k="done"><i></i><span class="sr-name">Delivered as planned</span><span class="sr-n">26 pts</span><span class="sr-p">65%</span></li><li data-k="unplanned"><i></i><span class="sr-name">Unplanned work that came in and was delivered</span><span class="sr-n">6 pts</span><span class="sr-p">15%</span></li><li data-k="carried"><i></i><span class="sr-name">Carried over to the next sprint</span><span class="sr-n">8 pts</span><span class="sr-p">20%</span></li></ul>
+  <p class="sr-notes-title">What the draft flags for the review</p>
+  <ul class="ticks sr-notes"><li>Unplanned work took 15% of the sprint: two production incidents. Proposal: reserve capacity for it in the next one.</li><li>Two of the items carried over are waiting on another team’s API. To be raised in Scrum of Scrums.</li></ul>
+  <p class="sr-check"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Before anyone sees it, I check each figure against the board by hand.</p>
+</div><figcaption>The sprint review workflow I built. AI drafts from the work-item data and nothing leaves without my check. The example uses invented data, not a client’s.</figcaption></figure>
       <p class="project-summary">Raona is a technology consultancy in Barcelona. I coordinate IT projects for its clients, and most of my time goes to Linde: an international team that delivers and maintains digital products for home healthcare, including web and mobile applications, CRM and logistics tools.</p>
       <h3 class="project-h">What I do</h3><ul class="ticks"><li>Facilitate sprint planning, backlog refinement and sprint reviews, and agree with Product Owners and engineers what has to be ready before work enters a sprint.</li><li>Sit in technical refinement with architects and developers to pin down API integration requirements, dependencies across systems and what must be validated before a release.</li><li>Represent the team in Scrum of Scrums: coordinate dependencies with other teams, escalate blockers and help decide what to replan when urgent work arrives.</li><li>Maintain the Azure DevOps queries and reports for sprint progress and bug triage, and use that data to explain what was delivered and where unplanned work ate capacity.</li><li>Make trade-offs visible when scope or priorities change, so stakeholders can decide what to move, adjust or escalate.</li><li>Apply AI to the recurring work, such as preparing sprint reviews from the work-item data, and validate every figure by hand before sharing it.</li></ul>
       
@@ -287,6 +297,6 @@
   </div>
 </footer>
 <div class="toast" role="status" aria-live="polite" data-cheat="Cheat enabled: +30 lives. Deadlines still apply." hidden></div>
-<script src="/assets/app.js?v=c6df636c" defer></script>
+<script src="/assets/app.js?v=97691dc0" defer></script>
 </body>
 </html>

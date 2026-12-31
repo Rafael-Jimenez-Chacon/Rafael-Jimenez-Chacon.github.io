@@ -486,7 +486,28 @@ function diagram(kind, lang) {
   const steps = d.steps
     .map((s, i) => `<li${kind === 'sprint' && i === 2 ? ' class="is-key"' : ''}${kind === 'alter' && i === 2 ? ' class="is-key"' : ''}><span class="flow-n">${i + 1}</span><strong>${esc(T(s.k, lang))}</strong><span>${esc(T(s.v, lang))}</span></li>`)
     .join('');
-  return `<ol class="flow">${steps}</ol>`;
+  let example = '';
+  if (d.example) {
+    const E = d.example;
+    const total = E.parts.reduce((a, p) => a + p.n, 0);
+    const pct = (n) => Math.round((n / total) * 100) + (lang === 'es' ? ' %' : '%');
+    const unit = T(E.unit, lang);
+    const segs = E.parts.map((p) => `<span class="sr-seg" data-k="${p.id}" style="--w:${p.n}" data-tip="${esc(T(p.name, lang))}" data-when="${p.n} ${esc(unit)} · ${pct(p.n)}"></span>`).join('');
+    const rows = E.parts.map((p) => `<li data-k="${p.id}"><i></i><span class="sr-name">${esc(T(p.name, lang))}</span><span class="sr-n">${p.n} ${esc(unit)}</span><span class="sr-p">${pct(p.n)}</span></li>`).join('');
+    const aria = E.parts.map((p) => `${T(p.name, lang)}: ${p.n} ${unit}, ${pct(p.n)}`).join('. ');
+    example = `
+<div class="sprint">
+  <p class="sr-tag">${esc(T(E.tag, lang))}</p>
+  <p class="sr-title">${esc(T(E.title, lang))}</p>
+  <p class="sr-sub">${esc(T(E.sub, lang))}</p>
+  <div class="sr-bar" role="img" aria-label="${esc(aria)}">${segs}</div>
+  <ul class="sr-rows">${rows}</ul>
+  <p class="sr-notes-title">${esc(T(E.notesTitle, lang))}</p>
+  <ul class="ticks sr-notes">${E.notes[lang].map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
+  <p class="sr-check">${ICON.check}${esc(T(E.check, lang))}</p>
+</div>`;
+  }
+  return `<ol class="flow">${steps}</ol>${example}`;
 }
 
 function projectHtml(p, n, lang) {

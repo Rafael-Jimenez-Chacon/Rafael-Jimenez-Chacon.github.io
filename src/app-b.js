@@ -110,3 +110,41 @@
   if (reduced) go(now, false);
   else sweep();
 })();
+
+/* Ejemplo de sprint review: al pasar por un tramo o por su fila se destaca la pareja y sale su dato. */
+(function () {
+  'use strict';
+  var sr = document.querySelector('.sprint');
+  if (!sr) return;
+  var tip = document.createElement('div');
+  tip.className = 'tl-tip';
+  tip.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(tip);
+  function on(k, seg) {
+    sr.classList.add('is-hover');
+    Array.prototype.forEach.call(sr.querySelectorAll('[data-k]'), function (el) { el.classList.toggle('is-on', el.dataset.k === k); });
+    if (!seg) { tip.classList.remove('is-on'); return; }
+    tip.textContent = '';
+    var b = document.createElement('b'); b.textContent = seg.dataset.tip;
+    var s = document.createElement('span'); s.textContent = seg.dataset.when;
+    tip.appendChild(b); tip.appendChild(s);
+    tip.classList.add('is-on');
+    var r = seg.getBoundingClientRect();
+    tip.style.left = Math.min(Math.max(8, r.left + r.width / 2 - tip.offsetWidth / 2), window.innerWidth - tip.offsetWidth - 8) + 'px';
+    tip.style.top = (r.top - tip.offsetHeight - 10) + 'px';
+  }
+  function off() {
+    sr.classList.remove('is-hover');
+    tip.classList.remove('is-on');
+    Array.prototype.forEach.call(sr.querySelectorAll('.is-on'), function (el) { el.classList.remove('is-on'); });
+  }
+  Array.prototype.forEach.call(sr.querySelectorAll('.sr-seg'), function (seg) {
+    seg.addEventListener('pointerenter', function () { on(seg.dataset.k, seg); });
+    seg.addEventListener('pointerleave', off);
+  });
+  Array.prototype.forEach.call(sr.querySelectorAll('.sr-rows li'), function (li) {
+    li.addEventListener('pointerenter', function () { on(li.dataset.k, null); });
+    li.addEventListener('pointerleave', off);
+  });
+  window.addEventListener('scroll', off, { passive: true });
+})();

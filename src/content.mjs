@@ -591,8 +591,8 @@ export const projects = {
         ],
       },
       diagramCaption: {
-        en: 'The sprint review workflow I built. AI drafts from the work-item data. Nothing leaves without my check.',
-        es: 'El flujo de sprint review que monté. La IA redacta a partir de los datos de los work items. Nada sale sin que yo lo revise.',
+        en: 'The sprint review workflow I built. AI drafts from the work-item data and nothing leaves without my check. The example uses invented data, not a client’s.',
+        es: 'El flujo de sprint review que monté. La IA redacta a partir de los datos de los work items y nada sale sin que yo lo revise. El ejemplo usa datos inventados, no los de un cliente.',
       },
     },
     {
@@ -768,6 +768,30 @@ export const projects = {
         { k: { en: 'My check', es: 'Mi revisión' }, v: { en: 'Figures and conclusions validated', es: 'Cifras y conclusiones validadas' } },
         { k: { en: 'Sprint review', es: 'Sprint review' }, v: { en: 'Team and stakeholders', es: 'Equipo y stakeholders' } },
       ],
+      // Ejemplo de lo que sale. Los datos son INVENTADOS y la figura lo dice: no son de ningún cliente.
+      example: {
+        tag: { en: 'Example · invented data', es: 'Ejemplo · datos inventados' },
+        title: { en: 'What comes out: where the sprint’s work went', es: 'Lo que sale: adónde fue el trabajo del sprint' },
+        sub: { en: 'A two-week sprint with 40 story points in play', es: 'Un sprint de dos semanas con 40 puntos de historia en juego' },
+        unit: { en: 'pts', es: 'pts' },
+        parts: [
+          { id: 'done', n: 26, name: { en: 'Delivered as planned', es: 'Entregado según lo planificado' } },
+          { id: 'unplanned', n: 6, name: { en: 'Unplanned work that came in and was delivered', es: 'Trabajo no planificado que entró y se entregó' } },
+          { id: 'carried', n: 8, name: { en: 'Carried over to the next sprint', es: 'Arrastrado al sprint siguiente' } },
+        ],
+        notesTitle: { en: 'What the draft flags for the review', es: 'Lo que el borrador señala para la review' },
+        notes: {
+          en: [
+            'Unplanned work took 15% of the sprint: two production incidents. Proposal: reserve capacity for it in the next one.',
+            'Two of the items carried over are waiting on another team’s API. To be raised in Scrum of Scrums.',
+          ],
+          es: [
+            'El trabajo no planificado se llevó el 15 % del sprint: dos incidencias de producción. Propuesta: reservar capacidad para ello en el siguiente.',
+            'Dos de los elementos arrastrados esperan a la API de otro equipo. Para llevarlo al Scrum of Scrums.',
+          ],
+        },
+        check: { en: 'Before anyone sees it, I check each figure against the board by hand.', es: 'Antes de que lo vea nadie, compruebo cada cifra con el tablero, a mano.' },
+      },
     },
     alter: {
       steps: [
