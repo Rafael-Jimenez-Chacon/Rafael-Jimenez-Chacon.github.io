@@ -79,7 +79,7 @@ export const timeline = {
     { id: 'edu', label: { en: 'Education', es: 'Formación' } },
     { id: 'games', label: { en: 'Games', es: 'Videojuegos' } },
     { id: 'talks', label: { en: 'Speaking', es: 'Charlas' } },
-    { id: 'delivery', label: { en: 'Software delivery', es: 'Entrega de software' } },
+    { id: 'delivery', label: { en: 'Software delivery', es: 'Software' } },
     { id: 'product', label: { en: 'Product & AI', es: 'Producto e IA' } },
   ],
   bars: [
