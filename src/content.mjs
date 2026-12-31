@@ -19,7 +19,7 @@ export const site = {
 };
 
 export const ui = {
-  role: { en: 'IT Project Manager & Scrum Master · Game production background', es: 'IT Project Manager y Scrum Master · Productor de videojuegos' },
+  role: { en: 'IT Project Manager & Scrum Master · AI in management · Game production', es: 'IT Project Manager y Scrum Master · IA aplicada a la gestión · Producción de videojuegos' },
   roleShort: { en: 'IT Project Manager / Scrum Master · Producer', es: 'IT Project Manager / Scrum Master · Producer' },
   location: { en: 'Madrid, Spain · Remote', es: 'Madrid, España · En remoto' },
   menu: { en: 'Menu', es: 'Menú' },
@@ -122,12 +122,12 @@ export const timeline = {
 export const home = {
   title: { en: 'Rafael Jiménez Chacón · IT Project Manager, Scrum Master & Producer', es: 'Rafael Jiménez Chacón · IT Project Manager, Scrum Master y Producer' },
   description: {
-    en: 'IT Project Manager and Scrum Master with a game production background. I plan, coordinate and ship software and games, and I use AI in the day-to-day of management.',
-    es: 'IT Project Manager y Scrum Master con base en producción de videojuegos. Planifico, coordino y saco adelante software y videojuegos, y uso IA en el día a día de la gestión.',
+    en: 'IT Project Manager and Scrum Master with a game production background. I plan, coordinate and ship software and games, I work with AI at a high level and I get teams working with it.',
+    es: 'IT Project Manager y Scrum Master con base en producción de videojuegos. Planifico, coordino y saco adelante software y videojuegos, trabajo con IA a alto nivel y preparo a los equipos para usarla.',
   },
   statement: {
-    en: 'I make sure software and games actually get shipped. I plan the work, make dependencies visible and keep decisions moving when scope or priorities change.',
-    es: 'Me dedico a que los proyectos de software y de videojuegos lleguen a publicarse. Planifico el trabajo, hago visibles las dependencias y consigo que las decisiones sigan avanzando cuando cambian el alcance o las prioridades.',
+    en: 'I make sure software and games actually get shipped, and I work with AI at a high level to do it. I plan the work, make dependencies visible, keep decisions moving when priorities change, and get teams to make AI part of how they work.',
+    es: 'Me dedico a que los proyectos de software y de videojuegos lleguen a publicarse, y trabajo con IA a alto nivel para conseguirlo. Planifico el trabajo, hago visibles las dependencias, consigo que las decisiones sigan avanzando cuando cambian las prioridades y preparo a los equipos para que la IA forme parte de su manera de trabajar.',
   },
   facts: [
     { k: { en: 'Now', es: 'Hoy' }, v: { en: 'IT Project Manager & Scrum Master at Raona. Main client: Linde, digital products for home healthcare.', es: 'IT Project Manager y Scrum Master en Raona. Cliente principal: Linde, productos digitales de atención sanitaria a domicilio.' } },
@@ -172,6 +172,15 @@ export const home = {
     title: { en: 'Four kinds of work, one way of running them', es: 'Cuatro tipos de trabajo, una misma forma de llevarlos' },
     rows: [
       {
+        name: { en: 'AI in teams', es: 'IA en los equipos' },
+        text: {
+          en: 'I work with AI every day and at a high level: Claude and Claude Code, ChatGPT and Codex, Gemini, NotebookLM. I choose the right one for each job and I bring it into teams. I set the rules, train the people and follow up until it is part of their method, always with someone checking each result before it goes out.',
+          es: 'Trabajo con IA todos los días y a alto nivel: Claude y Claude Code, ChatGPT y Codex, Gemini, NotebookLM. Elijo la adecuada para cada trabajo y la llevo a los equipos. Marco las reglas, formo a las personas y hago el seguimiento hasta que forma parte de su metodología, siempre con alguien revisando cada resultado antes de que salga.',
+        },
+        tags: ['Claude Code', 'ChatGPT · Codex', 'Gemini', 'NotebookLM'],
+        proof: { to: 'projects#alter-ego', label: { en: 'Alter Ego', es: 'Alter Ego' } },
+      },
+      {
         name: { en: 'Delivery', es: 'Entrega' },
         text: {
           en: 'I turn priorities into sprint plans and keep scope, risks, dependencies and team capacity where everyone can see them. That way, when something changes, the people who have to decide know what each option costs before they choose.',
@@ -198,15 +207,6 @@ export const home = {
         tags: ['Discovery', 'MVP', 'Backlog', 'UX'],
         proof: { to: 'projects#elkio', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
       },
-      {
-        name: { en: 'AI in management', es: 'IA en la gestión' },
-        text: {
-          en: 'I use AI for the work that repeats itself, such as sprint reviews, documentation and analysis. I brief it the way I would brief a team, in small batches, and I check the figures before anyone else sees them.',
-          es: 'Uso la IA para el trabajo que se repite, como las sprint reviews, la documentación o los análisis. Le doy instrucciones igual que a un equipo, en lotes pequeños, y compruebo las cifras antes de que las vea nadie más.',
-        },
-        tags: ['Claude', 'Workflows', 'Validation'],
-        proof: { to: 'projects#alter-ego', label: { en: 'Alter Ego', es: 'Alter Ego' } },
-      },
     ],
   },
   resume: {
@@ -214,8 +214,8 @@ export const home = {
     title: { en: 'The short version', es: 'La versión corta' },
     experienceTitle: { en: 'Experience', es: 'Experiencia' },
     experience: [
-      { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026.' } },
-      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' } },
+      { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026. AI applied to the recurring work of delivery.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026. IA aplicada al trabajo recurrente de la entrega.' } },
+      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' }, note: { en: 'A product studio that works with AI from day one.', es: 'Un estudio de producto que trabaja con IA desde el primer día.' } },
       { when: { en: 'Sep 2022 — Aug 2025', es: 'Sep 2022 — Ago 2025' }, role: { en: 'Producer / Project Manager', es: 'Producer / Project Manager' }, org: { en: 'StickyLock · Palma de Mallorca', es: 'StickyLock · Palma de Mallorca' }, note: { en: 'Histera, free-to-play FPS for PC, PS5 and Xbox.', es: 'Histera, FPS gratuito para PC, PS5 y Xbox.' } },
       { when: { en: 'Nov 2021 — Mar 2022', es: 'Nov 2021 — Mar 2022' }, role: { en: 'Production Assistant', es: 'Production Assistant' }, org: { en: 'Atalaya Games · Madrid', es: 'Atalaya Games · Madrid' } },
       { when: { en: 'Jan 2018 — May 2022', es: 'Ene 2018 — May 2022' }, role: { en: 'Speaker on game production and design', es: 'Ponente sobre producción y diseño de videojuegos' }, org: { en: 'Independent · Madrid', es: 'Independiente · Madrid' } },
@@ -236,9 +236,10 @@ export const home = {
     certsLink: { en: 'All certificates', es: 'Todos los certificados' },
     toolboxTitle: { en: 'Toolbox', es: 'Herramientas' },
     toolbox: [
+      { k: { en: 'AI', es: 'IA' }, v: { en: 'Claude · Claude Code · ChatGPT · Codex · Gemini · NotebookLM', es: 'Claude · Claude Code · ChatGPT · Codex · Gemini · NotebookLM' } },
       { k: { en: 'Method', es: 'Método' }, v: { en: 'Scrum · Kanban · Lean · Roadmaps and milestones · Risk · Capacity · KPIs and OKRs', es: 'Scrum · Kanban · Lean · Roadmaps e hitos · Riesgos · Capacidad · KPI y OKR' } },
       { k: { en: 'Tools', es: 'Programas' }, v: { en: 'Azure DevOps · Jira · Confluence · Microsoft 365 · Microsoft Project · Trello · Notion · Git', es: 'Azure DevOps · Jira · Confluence · Microsoft 365 · Microsoft Project · Trello · Notion · Git' } },
-      { k: { en: 'Making', es: 'Creación' }, v: { en: 'Unity · Unreal · Game design · Prototyping · Claude', es: 'Unity · Unreal · Diseño de juego · Prototipado · Claude' } },
+      { k: { en: 'Making', es: 'Creación' }, v: { en: 'Unity · Unreal · Game design · Prototyping', es: 'Unity · Unreal · Diseño de juego · Prototipado' } },
       { k: { en: 'Languages', es: 'Idiomas' }, v: { en: 'Spanish (native) · English (fluent)', es: 'Español (nativo) · Inglés (fluido)' } },
     ],
     pdfTitle: { en: 'PDF version', es: 'Versión en PDF' },
@@ -422,12 +423,12 @@ export const bio = {
       body: {
         en: [
           'Since November 2026 I have also been part of Elkio Studio, a small digital product studio, where I act as Product Owner, design the product and manage the project. It is where the two halves of my profile meet: management and design.',
-          'And I work with AI every day. At Raona I built a workflow that prepares sprint reviews from the sprint data, and I check every figure before sharing it. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done.',
+          'And I work with AI every day. At Raona I built a workflow that prepares sprint reviews from the sprint data, and I check every figure before sharing it. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done. And I know how to get a team working this way: choosing the tools, writing the rules and following up until it sticks.',
           'What I want from here is more responsibility: product, programme and production, with management and design in the same pair of hands.',
         ],
         es: [
           'Desde noviembre de 2026 formo parte además de Elkio Studio, un estudio pequeño de productos digitales, donde hago de Product Owner, diseño el producto y gestiono el proyecto. Es donde se juntan las dos mitades de mi perfil: la gestión y el diseño.',
-          'Y trabajo con IA todos los días. En Raona monté un flujo que prepara las sprint reviews a partir de los datos del sprint, y reviso cada cifra antes de compartirla. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno.',
+          'Y trabajo con IA todos los días. En Raona monté un flujo que prepara las sprint reviews a partir de los datos del sprint, y reviso cada cifra antes de compartirla. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno. Y sé preparar a un equipo para trabajar así: elegir las herramientas, escribir las reglas y hacer el seguimiento hasta que se asienta.',
           'Lo que quiero a partir de aquí es más responsabilidad: producto, programa y producción, con la gestión y el diseño en las mismas manos.',
         ],
       },
@@ -487,6 +488,16 @@ export const projects = {
         ['tools', { en: 'Jira · Confluence · Microsoft Project · Trello · Slack', es: 'Jira · Confluence · Microsoft Project · Trello · Slack' }],
       ],
       links: [{ href: 'https://store.steampowered.com/app/1674590/Histera/', label: { en: 'Histera on Steam', es: 'Histera en Steam' } }],
+      gallery: {
+        credit: { en: 'Official screenshots · StickyLock Studios', es: 'Capturas oficiales · StickyLock Studios' },
+        shots: [
+          { name: 'histera-1', alt: { en: 'First-person view: an on-screen warning says one map is glitching into another.', es: 'Vista en primera persona: un aviso en pantalla dice que un mapa se está fundiendo con otro.' } },
+          { name: 'histera-2', alt: { en: 'A street turning red as a piece of another map breaks in.', es: 'Una calle que se vuelve roja mientras irrumpe un trozo de otro mapa.' } },
+          { name: 'histera-3', alt: { en: 'A fighter with a spear over ground glowing orange.', es: 'Un luchador con una lanza sobre un suelo que brilla en naranja.' } },
+          { name: 'histera-4', alt: { en: 'A snowy base under fire.', es: 'Una base nevada bajo fuego.' } },
+          { name: 'histera-5', alt: { en: 'A forest clearing crossed by teal glitch lines.', es: 'Un claro de bosque cruzado por líneas turquesa del fallo.' } },
+        ],
+      },
       listLabel: 'did',
       bullets: {
         en: [
@@ -568,6 +579,7 @@ export const projects = {
           'Represent the team in Scrum of Scrums: coordinate dependencies with other teams, escalate blockers and help decide what to replan when urgent work arrives.',
           'Maintain the Azure DevOps queries and reports for sprint progress and bug triage, and use that data to explain what was delivered and where unplanned work ate capacity.',
           'Make trade-offs visible when scope or priorities change, so stakeholders can decide what to move, adjust or escalate.',
+          'Apply AI to the recurring work, such as preparing sprint reviews from the work-item data, and validate every figure by hand before sharing it.',
         ],
         es: [
           'Facilito la planificación de sprint, el refinamiento del backlog y las sprint reviews, y acuerdo con Product Owners e ingeniería qué tiene que estar listo antes de que algo entre en un sprint.',
@@ -575,6 +587,7 @@ export const projects = {
           'Represento al equipo en el Scrum of Scrums: coordino dependencias con otros equipos, escalo bloqueos y ayudo a decidir qué se replanifica cuando entra trabajo urgente.',
           'Mantengo las consultas e informes de Azure DevOps para el avance del sprint y el triaje de errores, y uso esos datos para explicar qué se entregó y dónde el trabajo no planificado se comió la capacidad.',
           'Dejo a la vista lo que se gana y lo que se pierde cuando cambian el alcance o las prioridades, para que los stakeholders decidan qué mover, ajustar o escalar.',
+          'Aplico IA al trabajo que se repite, como preparar las sprint reviews a partir de los datos de los work items, y valido cada cifra a mano antes de compartirla.',
         ],
       },
       diagramCaption: {
@@ -624,17 +637,19 @@ export const projects = {
       id: 'elkio', kind: { en: 'Product', es: 'Producto' }, name: 'Elkio Studio', years: { en: '2026 — Now', es: '2026 — Hoy' },
       role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' },
       summary: {
-        en: 'A small studio building digital products. I do three jobs there at once: I own the direction of the product, I design it and I manage the project, starting with the studio’s first product, UsTwo.',
-        es: 'Un estudio pequeño que construye productos digitales. Allí hago tres trabajos a la vez: llevo la dirección del producto, lo diseño y gestiono el proyecto, empezando por el primer producto del estudio, UsTwo.',
+        en: 'A small studio building digital products. I do three jobs there at once: I own the direction of the product, I design it and I manage the project, starting with the studio’s first product, UsTwo. The studio works with AI from day one: we use it to explore ideas, document the product, prototype and build, and I decide how it is used and review what comes out.',
+        es: 'Un estudio pequeño que construye productos digitales. Allí hago tres trabajos a la vez: llevo la dirección del producto, lo diseño y gestiono el proyecto, empezando por el primer producto del estudio, UsTwo. El estudio trabaja con IA desde el primer día: la usamos para explorar ideas, documentar el producto, prototipar y construir, y yo decido cómo se usa y reviso lo que sale.',
       },
       facts: [
         ['role', { en: 'Product Owner, product design and project management. Part-time', es: 'Product Owner, diseño de producto y gestión del proyecto. A tiempo parcial' }],
         ['product', { en: 'UsTwo', es: 'UsTwo' }],
+        ['stack', { en: 'AI-assisted workflows · Claude Code · Codex', es: 'Flujos de trabajo con IA · Claude Code · Codex' }],
         ['period', { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }],
       ],
       listLabel: 'do',
       bullets: {
         en: [
+          'Set up how the studio works with AI: which tool does each job, which rules it follows and which review every result goes through.',
           'Define the product vision, the MVP scope and the priorities, and turn ideas and user needs into requirements, user stories and acceptance criteria.',
           'Shape user journeys, interaction flows and visual direction, balancing usability, personality and what is technically feasible.',
           'Manage the backlog and decide scope and sequencing with development.',
@@ -642,6 +657,7 @@ export const projects = {
           'Manage the project: plan the work, track progress and keep the documentation up to date.',
         ],
         es: [
+          'Monto la forma de trabajar con IA del estudio: qué herramienta hace cada cosa, qué reglas sigue y qué revisión pasa cada resultado.',
           'Defino la visión de producto, el alcance del MVP y las prioridades, y convierto ideas y necesidades de usuario en requisitos, historias de usuario y criterios de aceptación.',
           'Doy forma a los recorridos de usuario, los flujos de interacción y la dirección visual, equilibrando usabilidad, personalidad y viabilidad técnica.',
           'Gestiono el backlog y decido alcance y orden con desarrollo.',
@@ -776,34 +792,29 @@ export const certificates = {
   },
   heading: { en: 'Certificates', es: 'Certificados' },
   lead: {
-    en: 'Every document is here to be opened. The Scrum Manager ones can also be checked against the issuer’s public register.',
-    es: 'Cada documento está aquí para abrirlo. Los de Scrum Manager se pueden comprobar además en el registro público del emisor.',
+    en: 'The ones that matter most come first. Every document is here to be opened, and the Scrum Manager ones can also be checked against the issuer’s public register.',
+    es: 'Los que más pesan van primero. Cada documento está aquí para abrirlo, y los de Scrum Manager se pueden comprobar además en el registro público del emisor.',
   },
   groups: [
     {
-      id: 'agile', name: { en: 'Agile and project management', es: 'Agilidad y gestión de proyectos' },
+      id: 'main', main: true, name: { en: 'The main ones', es: 'Los principales' },
       items: [
         { img: 'scrum-master', name: 'Scrum Master', issuer: 'Scrum Manager · European Business Factory', date: { en: '18 Nov 2023', es: '18 nov 2023' }, kind: { en: 'Exam passed', es: 'Examen superado' }, verify: verify('655c821e396c33.34928355') },
         { img: 'product-owner', name: 'Product Owner', issuer: 'Scrum Manager · European Business Factory', date: { en: '16 Dec 2023', es: '16 dic 2023' }, kind: { en: 'Exam passed', es: 'Examen superado' }, verify: verify('65803733696a40.97431903') },
+        { img: 'agile-project-management', name: { en: 'Advanced Programme in Agile Project Management', es: 'Programa Avanzado Agile Project Management' }, issuer: { en: 'Publicly funded training (SEPE) · 90 hours', es: 'Formación financiada por el SEPE · 90 horas' }, date: { en: 'Oct 2024', es: 'oct 2024' }, kind: { en: 'Programme', es: 'Programa' } },
+        { img: 'intro-cybersecurity', name: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', date: { en: '26 Nov 2024', es: '26 nov 2024' }, kind: { en: 'Course', es: 'Curso' } },
         { img: 'kanban-essentials', name: 'Kanban Essentials', issuer: 'Scrum Manager · European Business Factory', date: { en: '23 Sep 2023', es: '23 sep 2023' }, kind: { en: 'Course', es: 'Curso' }, verify: verify('6512b097283df2.88908069') },
+      ],
+    },
+    {
+      id: 'more', name: { en: 'More training', es: 'Más formación' },
+      items: [
         { img: null, name: 'Agile Foundation', issuer: 'Scrum Manager', date: { en: '2023', es: '2023' }, kind: { en: 'Credential', es: 'Credencial' }, verify: site.scrumManager },
         { img: 'scrum-level', name: { en: 'Scrum Level course', es: 'Curso de Scrum Level' }, issuer: 'Scrum Manager · eLearning', date: { en: '3 Dec 2023', es: '3 dic 2023' }, kind: { en: 'Course', es: 'Curso' }, verify: verify('656d7452dde620.58491527') },
-        { img: 'agile-project-management', name: { en: 'Advanced Programme in Agile Project Management', es: 'Programa Avanzado Agile Project Management' }, issuer: { en: 'Publicly funded training (SEPE) · 90 hours', es: 'Formación financiada por el SEPE · 90 horas' }, date: { en: 'Oct 2024', es: 'oct 2024' }, kind: { en: 'Programme', es: 'Programa' } },
-      ],
-    },
-    {
-      id: 'tech', name: { en: 'Technology and security', es: 'Tecnología y seguridad' },
-      items: [
-        { img: 'intro-cybersecurity', name: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', date: { en: '26 Nov 2024', es: '26 nov 2024' }, kind: { en: 'Course', es: 'Curso' } },
         { img: 'generacion-digital', name: { en: 'Generación Digital · Digital transformation', es: 'Generación Digital · Transformación digital' }, issuer: 'Escuela de Organización Industrial (EOI)', date: { en: '28 Oct 2024', es: '28 oct 2024' }, kind: { en: 'MOOC', es: 'MOOC' } },
-        { img: 'activate-estrategia-digital', name: { en: 'Digital strategy workshop', es: 'Taller de estrategia digital' }, issuer: 'Google Actívate', date: { en: 'Nov 2016', es: 'nov 2016' }, kind: { en: 'Workshop', es: 'Taller' } },
-      ],
-    },
-    {
-      id: 'lead', name: { en: 'Leadership and entrepreneurship', es: 'Liderazgo y emprendimiento' },
-      items: [
         { img: 'challenge-ue', name: 'ChallengeUE', issuer: { en: 'Universidad Europea de Madrid · Think tank, public speaking and debate, personal leadership, mentoring', es: 'Universidad Europea de Madrid · Think tank, oratoria y debate, liderazgo personal, mentoría' }, date: { en: '20 May 2019', es: '20 may 2019' }, kind: { en: 'Programme', es: 'Programa' } },
         { img: 'activate-emprendimiento', name: { en: 'Entrepreneurship training', es: 'Formación en emprendimiento' }, issuer: 'Google Actívate', date: { en: 'Nov 2016', es: 'nov 2016' }, kind: { en: 'Course', es: 'Curso' } },
+        { img: 'activate-estrategia-digital', name: { en: 'Digital strategy workshop', es: 'Taller de estrategia digital' }, issuer: 'Google Actívate', date: { en: 'Nov 2016', es: 'nov 2016' }, kind: { en: 'Workshop', es: 'Taller' } },
       ],
     },
   ],

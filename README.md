@@ -36,6 +36,16 @@ Hubo dos. Rafa eligió la segunda, la que salió de pasar la web por las skills 
 
 Rafa los quiere contados, con frases completas y en su voz, no en frases cortas de titular. La biografía sigue su texto original (el de la web antigua, en `datos/17-carrera-profesional/web-personal.md` del plugin).
 
+## Enfoque de IA (Rafa, 1 ene 2027)
+
+La web, el CV y LinkedIn tienen que dejar claro que maneja la IA a alto nivel (Claude y Claude Code, ChatGPT y Codex, Gemini, NotebookLM) y que sabe preparar a un equipo para trabajar con ella y hacer el seguimiento. En la web va en la frase de portada, primero en «lo que hago», en Herramientas, en la bio y, sobre todo, en Elkio Studio. El detalle para CV y LinkedIn está en `datos/17-carrera-profesional/contexto-carrera.md` del plugin.
+
+## Fotos de Proyectos
+
+- Histera lleva cinco capturas oficiales de su ficha de Steam (`python tools/assets.py steam`), acreditadas a StickyLock Studios.
+- Raona · Linde no tiene foto: lo que hay en `Pictures\7 - Curro\Raona` son capturas de videollamadas con compañeros. Por decidir con Rafa qué poner.
+- En `Pictures\7 - Curro\Sticky` hay fotos del equipo de Mallorca y una captura de los créditos de la web de Histera. No se han usado: salen compañeros y es decisión suya.
+
 ## Pendiente, cuando haya algo que enseñar
 
 - Una imagen de Alter Ego, preparada para que la vea cualquiera, cuando exista el diseño nuevo.

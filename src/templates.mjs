@@ -63,6 +63,7 @@ const PHOTO_SIZE = {
   'talk-agenda': [5166, 3690], 'talk-closeup': [3624, 5073], 'talk-degree': [3701, 5182], 'talk-stage-bw': [5824, 4160],
   'talk-prototypes': [4160, 5824], 'portrait-bw': [5824, 4160], 'talk-gesture': [5204, 3717], 'talk-hall': [4160, 5824],
   'talk-roundtable': [667, 1000], 'talk-panel': [1000, 667], 'talk-interview': [1280, 720],
+  'histera-1': [1920, 1080], 'histera-2': [1920, 1018], 'histera-3': [1920, 1018], 'histera-4': [1920, 1018], 'histera-5': [1920, 1018],
 };
 function photo(name, alt, { sizes = '100vw', eager = false, cls = '' } = {}) {
   const [w, h] = PHOTO_SIZE[name];
@@ -516,7 +517,9 @@ function projectHtml(p, n, lang) {
       ${links}
       ${lesson}
     </div>
-  </div>
+  </div>${p.gallery ? `
+  <div class="talk-photos strip">${p.gallery.shots.map((g) => `<figure class="talk-photo">${photo(g.name, T(g.alt, lang), { sizes: '(min-width: 900px) 48vw, 86vw' })}</figure>`).join('')}</div>
+  <p class="credit">${esc(T(p.gallery.credit, lang))}</p>` : ''}
 </article>`;
 }
 
@@ -613,7 +616,7 @@ function certificatesBody(lang) {
       </li>`;
         })
         .join('');
-      return `<section class="cert-group" id="${g.id}"><h2>${esc(T(g.name, lang))}</h2><ol class="certs">${items}</ol></section>`;
+      return `<section class="cert-group${g.main ? ' cert-group--main' : ''}" id="${g.id}"><h2>${esc(T(g.name, lang))}</h2><ol class="certs">${items}</ol></section>`;
     })
     .join('\n');
   const edu = home.resume.education

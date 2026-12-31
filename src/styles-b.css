@@ -190,3 +190,17 @@ a, button, .scrub-range { touch-action: manipulation; }
   .talk-photo { flex: 0 0 auto; }
   .talk-photo img, .talk-photo:first-child img { height: 300px; width: auto; aspect-ratio: auto; }
 }
+
+/* tira de capturas dentro de un proyecto */
+.strip { margin-top: clamp(26px, 3.6vw, 44px); }
+.strip .talk-photo img { height: clamp(200px, 24vw, 330px); }
+
+/* certificados: los principales, más grandes */
+.cert-group--main .cert { grid-template-columns: 176px minmax(0, 1fr) auto; padding: 20px 0; }
+.cert-group--main .cert-thumb { width: 176px; }
+.cert-group--main .cert-main h3 { font-size: clamp(1.2rem, 1.7vw, 1.45rem); }
+@media (max-width: 620px) {
+  .cert-group--main .cert { grid-template-columns: 112px minmax(0, 1fr); }
+  .cert-group--main .cert-thumb { width: 112px; }
+  .strip .talk-photo img { height: 210px; }
+}

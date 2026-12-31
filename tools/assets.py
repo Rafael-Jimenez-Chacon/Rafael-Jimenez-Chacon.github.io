@@ -74,6 +74,25 @@ CERT_FILES = {
 }
 
 
+# Capturas oficiales de Histera (ficha pública de Steam, app 1674590). Posición en la ficha -> nombre.
+STEAM_APP = 1674590
+STEAM_SHOTS = {1: "histera-1", 10: "histera-2", 16: "histera-3", 2: "histera-4", 12: "histera-5"}
+
+
+def steam():
+    import json
+    with urllib.request.urlopen(urllib.request.Request(f"https://store.steampowered.com/api/appdetails?appids={STEAM_APP}&l=english", headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+        shots = json.load(r)[str(STEAM_APP)]["data"]["screenshots"]
+    for pos, name in STEAM_SHOTS.items():
+        with urllib.request.urlopen(shots[pos]["path_full"], timeout=30) as r:
+            im = Image.open(io.BytesIO(r.read())).convert("RGB")
+        for w in widths_for(im.width):
+            c = im.copy()
+            c.thumbnail((w, w * 3))
+            save_webp(c, os.path.join(OUT, "photos", f"{name}-{w}.webp"), 76)
+        print("steam", name, im.size, widths_for(im.width))
+
+
 def save_webp(im, path, quality=78):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     clean = Image.new(im.mode, im.size)
@@ -164,3 +183,5 @@ if __name__ == "__main__":
         videos()
     if "certs" in what:
         certs()
+    if "steam" in what:
+        steam()
