@@ -230,8 +230,8 @@ export const home = {
     ],
     certsTitle: { en: 'Certifications', es: 'Certificaciones' },
     certs: {
-      en: 'Scrum Master, Product Owner, Kanban Essentials and Agile Foundation (Scrum Manager). Advanced Programme in Agile Project Management. Introduction to Cybersecurity (Cisco Networking Academy).',
-      es: 'Scrum Master, Product Owner, Kanban Essentials y Agile Foundation (Scrum Manager). Programa Avanzado de Agile Project Management. Introduction to Cybersecurity (Cisco Networking Academy).',
+      en: 'Scrum Master, Product Owner, Kanban Essentials and Agile Foundation (Scrum Manager). Advanced Programme in Agile Project Management. Cisco Certified Support Technician (CCST) Cybersecurity. Introduction to Cybersecurity (Cisco Networking Academy).',
+      es: 'Scrum Master, Product Owner, Kanban Essentials y Agile Foundation (Scrum Manager). Programa Avanzado de Agile Project Management. Cisco Certified Support Technician (CCST) Cybersecurity. Introduction to Cybersecurity (Cisco Networking Academy).',
     },
     certsLink: { en: 'All certificates', es: 'Todos los certificados' },
     toolboxTitle: { en: 'Toolbox', es: 'Herramientas' },
@@ -390,11 +390,11 @@ export const bio = {
       photoAlt: { en: 'Wide shot of the theatre: Rafael alone on stage next to the screen.', es: 'Plano general del teatro: Rafael solo en el escenario junto a la pantalla.' },
       body: {
         en: [
-          'While producing Histera I wanted to put a name and a method to what I was already doing every day. I certified as Scrum Master and Product Owner with Scrum Manager, took their Kanban course and, later, an advanced programme in Agile Project Management and an introductory cybersecurity course from Cisco Networking Academy.',
+          'While producing Histera I wanted to put a name and a method to what I was already doing every day. I certified as Scrum Master and Product Owner with Scrum Manager, took their Kanban course and, later, an advanced programme in Agile Project Management and an introductory cybersecurity course from Cisco Networking Academy, and I passed Cisco’s CCST Cybersecurity certification.',
           'In May 2025 I went back to Córdoba to open the XVII Jornadas Audiovisuales at IES Ángel de Saavedra with a talk about my path and the roles in the industry. I told the students the truth: I did not start out knowing any of this. I was sitting where they were, wondering whether making video games was madness or a possible dream.',
         ],
         es: [
-          'Mientras producía Histera quise ponerle nombre y método a lo que ya hacía a diario. Me certifiqué como Scrum Master y Product Owner con Scrum Manager, hice su curso de Kanban y, más adelante, un programa avanzado de Agile Project Management y un curso de introducción a la ciberseguridad de Cisco Networking Academy.',
+          'Mientras producía Histera quise ponerle nombre y método a lo que ya hacía a diario. Me certifiqué como Scrum Master y Product Owner con Scrum Manager, hice su curso de Kanban y, más adelante, un programa avanzado de Agile Project Management y un curso de introducción a la ciberseguridad de Cisco Networking Academy, además de aprobar la certificación CCST Cybersecurity de Cisco.',
           'En mayo de 2025 volví a Córdoba para abrir las XVII Jornadas Audiovisuales del IES Ángel de Saavedra con una charla sobre mi camino y los roles de la industria. A los alumnos les dije la verdad: yo no empecé sabiendo todo esto. Estaba sentado donde estaban ellos, preguntándome si hacer videojuegos era una locura o un sueño posible.',
         ],
       },
@@ -826,6 +826,7 @@ export const certificates = {
         { img: 'scrum-master', name: 'Scrum Master', issuer: 'Scrum Manager · European Business Factory', date: { en: '18 Nov 2023', es: '18 nov 2023' }, kind: { en: 'Exam passed', es: 'Examen superado' }, verify: verify('655c821e396c33.34928355') },
         { img: 'product-owner', name: 'Product Owner', issuer: 'Scrum Manager · European Business Factory', date: { en: '16 Dec 2023', es: '16 dic 2023' }, kind: { en: 'Exam passed', es: 'Examen superado' }, verify: verify('65803733696a40.97431903') },
         { img: 'agile-project-management', name: { en: 'Advanced Programme in Agile Project Management', es: 'Programa Avanzado Agile Project Management' }, issuer: { en: 'Publicly funded training (SEPE) · 90 hours', es: 'Formación financiada por el SEPE · 90 horas' }, date: { en: 'Oct 2024', es: 'oct 2024' }, kind: { en: 'Programme', es: 'Programa' } },
+        { img: null, name: 'Cisco Certified Support Technician (CCST) Cybersecurity', issuer: 'Cisco', date: { en: '2024', es: '2024' }, kind: { en: 'Certification', es: 'Certificación' } },
         { img: 'intro-cybersecurity', name: 'Introduction to Cybersecurity', issuer: 'Cisco Networking Academy', date: { en: '26 Nov 2024', es: '26 nov 2024' }, kind: { en: 'Course', es: 'Curso' } },
         { img: 'kanban-essentials', name: 'Kanban Essentials', issuer: 'Scrum Manager · European Business Factory', date: { en: '23 Sep 2023', es: '23 sep 2023' }, kind: { en: 'Course', es: 'Curso' }, verify: verify('6512b097283df2.88908069') },
       ],
