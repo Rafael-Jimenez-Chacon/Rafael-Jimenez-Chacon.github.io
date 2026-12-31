@@ -6,7 +6,11 @@ import { site, ui, pages, timeline, home, bio, projects, certificates } from './
 export const LANGS = ['en', 'es'];
 const T = (v, lang) => (v && typeof v === 'object' && !Array.isArray(v) && ('en' in v || 'es' in v) ? v[lang] : v);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const base = (lang) => (lang === 'es' ? '/es/' : '/');
+// Variante: 'a' es la web publicada; 'b' es la versión de prueba, que vive bajo /b/
+let VARIANT = 'a';
+export function setVariant(v) { VARIANT = v; }
+const isB = () => VARIANT === 'b';
+const base = (lang) => (isB() ? '/b' : '') + (lang === 'es' ? '/es/' : '/');
 
 export function pageUrl(id, lang) {
   const p = pages.find((x) => x.id === id);
@@ -110,15 +114,16 @@ function timelineHtml(lang, { mode }) {
         .map((bar) => {
           const label = T(bar.label, lang);
           const when = `${fmt(bar.from, lang)} — ${fmt(bar.to, lang)}`;
-          const long = bar.b - bar.a >= 2.4;
+          const long = mode === 'scrub' ? (bar.b - bar.a) * 64 >= 100 : bar.b - bar.a >= 2.4;
+          const dataB = isB() ? ` data-a="${bar.a.toFixed(3)}" data-b="${bar.b.toFixed(3)}" data-lane="${lane.id}" data-role="${esc(T(bar.role || '', lang))}"` : '';
           const open = bar.to === 'now';
-          return `<a class="tl-bar${long ? ' tl-bar--long' : ''}${open ? ' tl-bar--open' : ''}" href="${link(bar.ch)}" data-id="${bar.id}" data-ch="${bar.ch}" data-tip="${esc(label)}" data-when="${esc(when)}" style="--s:${x(bar.a)};--w:${((bar.b - bar.a) / span).toFixed(4)};--r:${bar.row}"><span class="tl-bar-label">${esc(label)}</span><span class="sr"> · ${esc(when)}</span></a>`;
+          return `<a class="tl-bar${long ? ' tl-bar--long' : ''}${open ? ' tl-bar--open' : ''}" href="${link(bar.ch)}" data-id="${bar.id}" data-ch="${bar.ch}" data-tip="${esc(label)}" data-when="${esc(when)}"${dataB} style="--s:${x(bar.a)};--w:${((bar.b - bar.a) / span).toFixed(4)};--r:${bar.row}"><span class="tl-bar-label">${esc(label)}</span><span class="sr"> · ${esc(when)}</span></a>`;
         })
         .join('');
       const msHtml = ms
         .map((m) => {
           const label = T(m.label, lang);
-          return `<a class="tl-ms" href="${link(m.ch)}" data-id="${m.id}" data-ch="${m.ch}" data-tip="${esc(label)}" data-when="${esc(fmt(m.at, lang))}" style="--s:${x(ym(m.at))};--r:${msRow}"><span class="sr">${esc(label)} · ${esc(fmt(m.at, lang))}</span></a>`;
+          return `<a class="tl-ms" href="${link(m.ch)}" data-id="${m.id}" data-ch="${m.ch}" data-tip="${esc(label)}" data-when="${esc(fmt(m.at, lang))}"${isB() ? ` data-at="${ym(m.at).toFixed(3)}" data-lane="${lane.id}"` : ''} style="--s:${x(ym(m.at))};--r:${msRow}"><span class="sr">${esc(label)} · ${esc(fmt(m.at, lang))}</span></a>`;
         })
         .join('');
       return `<li class="tl-lane" data-lane="${lane.id}" style="--rows:${nRows}"><span class="tl-lane-name">${esc(T(lane.label, lang))}</span><div class="tl-track">${barHtml}${msHtml}</div></li>`;
@@ -126,17 +131,17 @@ function timelineHtml(lang, { mode }) {
     .join('');
 
   const places = timeline.places
-    .map((p) => `<span class="tl-place" style="--s:${x(ym(p.from))};--w:${((ym(p.to) - ym(p.from)) / span).toFixed(4)}"><i>${esc(T(p.label, lang))}</i></span>`)
+    .map((p) => `<span class="tl-place"${isB() ? ` data-a="${ym(p.from).toFixed(3)}" data-b="${ym(p.to).toFixed(3)}"` : ''} style="--s:${x(ym(p.from))};--w:${((ym(p.to) - ym(p.from)) / span).toFixed(4)}"><i>${esc(T(p.label, lang))}</i></span>`)
     .join('');
 
-  return `<div class="tl tl--${mode}" data-from="${from}" data-to="${to}">
+  return `<div class="tl tl--${mode}" data-from="${from}" data-to="${to}"${mode === 'scrub' ? ` data-now="${ym('now').toFixed(3)}" style="--nowx:${x(ym('now'))}"` : ''}>
   <div class="tl-gridlines" aria-hidden="true">${years.map((y) => `<span style="--x:${x(y)}"></span>`).join('')}</div>
   <div class="tl-axis" aria-hidden="true"><span class="tl-lane-name"></span><div class="tl-track">${ticks}</div></div>
   <ol class="tl-lanes">${lanes}</ol>
   <div class="tl-placesrow" aria-hidden="true"><span class="tl-lane-name">${lang === 'es' ? 'Dónde' : 'Where'}</span><div class="tl-track">${places}</div></div>
   <div class="tl-overlay" aria-hidden="true">
     <span class="tl-nowline" style="--x:${x(ym('now'))}"><i>${esc(T(ui.now, lang))}</i></span>
-    ${mode === 'full' ? `<span class="tl-playhead" style="--x:0"></span>` : ''}
+    ${mode === 'full' ? `<span class="tl-playhead" style="--x:0"></span>` : ''}${mode === 'scrub' ? `<span class="tl-playhead" style="--x:${x(ym('now'))}"></span>` : ''}
   </div>
 </div>`;
 }
@@ -167,7 +172,7 @@ function layout({ lang, pageId, title, description, body, path, altPath, bodyCla
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="${esc(site.name)}">
-<link rel="canonical" href="${site.url}${path}">
+<link rel="canonical" href="${site.url}${isB() ? path.replace(/^\/b/, '') : path}">${isB() ? '\n<meta name="robots" content="noindex">' : ''}
 <link rel="alternate" hreflang="${lang}" href="${site.url}${path}">
 <link rel="alternate" hreflang="${other}" href="${site.url}${altPath}">
 <link rel="alternate" hreflang="x-default" href="${site.url}${lang === 'en' ? path : altPath}">
@@ -183,7 +188,7 @@ function layout({ lang, pageId, title, description, body, path, altPath, bodyCla
 <meta name="theme-color" content="#0E1422" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=${assets.css}">
+<link rel="stylesheet" href="/assets/${isB() ? 'b/' : ''}styles.css?v=${isB() ? assets.cssB : assets.css}">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.dataset.theme=t}catch(e){d.dataset.theme='light'}})();</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
@@ -204,8 +209,8 @@ ${body}
 </main>
 <footer class="foot" id="contact">
   <div class="wrap">
-    <p class="label"><span class="n">05</span>${esc(T(ui.contact, lang))}</p>
-    <p class="foot-lead">${esc(T(ui.contactLead, lang))}</p>
+    ${isB() ? `<h2 class="foot-lead">${esc(T(ui.contactLead, lang))}</h2>` : `<p class="label"><span class="n">05</span>${esc(T(ui.contact, lang))}</p>
+    <p class="foot-lead">${esc(T(ui.contactLead, lang))}</p>`}
     <ul class="contact">
       <li><a href="${site.linkedin}" rel="me noopener" target="_blank"><span class="contact-k">${esc(T(ui.linkedin, lang))}</span><span class="contact-v">in/rafael-jimenez-chacon</span>${ICON.out}</a></li>
       <li class="contact-mail"><a class="js-mail" href="${site.linkedin}" data-u="${site.mailUser}" data-d="${site.mailDomain}"><span class="contact-k">${esc(T(ui.email, lang))}</span><span class="contact-v js-mail-text">${esc(mailText)}</span>${ICON.arrow}</a><button class="copy js-copy" type="button" data-copied="${esc(T(ui.copied, lang))}" hidden>${ICON.copy}${ICON.check}<span>${esc(T(ui.copy, lang))}</span></button></li>
@@ -219,17 +224,26 @@ ${body}
   </div>
 </footer>
 <div class="toast" role="status" aria-live="polite" data-cheat="${esc(T(ui.cheat, lang))}" hidden></div>
-<script src="/assets/app.js?v=${assets.js}" defer></script>
+<script src="/assets/app.js?v=${assets.js}" defer></script>${isB() ? `\n<script src="/assets/b/app.js?v=${assets.jsB}" defer></script>\n<p class="chip"><strong>${esc(T(ui.variantB, lang))}</strong><a href="${path.replace(/^\/b/, '')}">${esc(T(ui.variantSeeA, lang))}</a></p>` : ''}
 </body>
 </html>
 `;
 }
 
-const label = (n, text) => `<p class="label"><span class="n">${n}</span>${esc(text)}</p>`;
+const label = (n, text) => (isB() ? '' : `<p class="label"><span class="n">${n}</span>${esc(text)}</p>`);
+// en la B el número va dentro del título, en un disco, como en sus diapositivas
+const num = (n) => (isB() ? `<span class="num" aria-hidden="true">${n}</span>` : '');
+const projectHead = (n, kind, years, name, role) => (isB()
+  ? `<h2>${esc(name)}</h2>
+    <p class="project-meta"><span>${esc(role)}</span><span>${esc(kind)}</span><span class="project-years">${esc(years)}</span></p>`
+  : `<p class="label"><span class="n">${n}</span>${esc(kind)}<span class="label-end">${esc(years)}</span></p>
+    <h2>${esc(name)}</h2>
+    <p class="project-role">${esc(role)}</p>`);
 
 /* ───────────── portada ───────────── */
 
 function homeBody(lang) {
+  if (isB()) return homeBodyB(lang);
   const facts = home.facts.map((f) => `<div><dt>${esc(T(f.k, lang))}</dt><dd>${esc(T(f.v, lang))}</dd></div>`).join('');
   const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('');
   const rows = home.work.rows
@@ -310,6 +324,102 @@ function homeBody(lang) {
 </section>`;
 }
 
+/* ───────────── portada, versión B ─────────────
+   La línea de tiempo sube a la primera pantalla y se convierte en un mando:
+   al moverlo, la lectura dice en qué andaba en esa fecha. Sustituye a la franja
+   de datos y a la sección aparte del plan. */
+
+function homeBodyB(lang) {
+  const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('');
+  const rows = home.work.rows
+    .map(
+      (r) => `<li class="work-row">
+      <h3>${esc(T(r.name, lang))}</h3>
+      <p>${esc(T(r.text, lang))}</p>
+      <p class="work-meta"><span class="tags">${r.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</span><a class="go go--small" href="${href(r.proof.to, lang)}">${esc(T(r.proof.label, lang))}${ICON.arrow}</a></p>
+    </li>`
+    )
+    .join('');
+  const R = home.resume;
+  const S = home.scrub;
+  const cvRow = (e) => `<li><span class="cv-when">${esc(T(e.when, lang))}</span><span class="cv-what"><strong>${esc(T(e.role, lang))}</strong><span>${esc(T(e.org, lang))}</span>${e.note ? `<em>${esc(T(e.note, lang))}</em>` : ''}</span></li>`;
+  const toolbox = R.toolbox.map((t) => `<div><dt>${esc(T(t.k, lang))}</dt><dd>${esc(T(t.v, lang))}</dd></div>`).join('');
+  const pdf = site.cvPdf
+    ? `<p>${esc(T(R.pdfReady, lang))}</p><a class="go" href="${site.cvPdf}" download>${esc(T(R.pdfDownload, lang))}${ICON.down}</a>`
+    : `<p>${esc(T(R.pdfPending, lang))}</p><a class="go js-mail" href="${site.linkedin}" data-u="${site.mailUser}" data-d="${site.mailDomain}" data-subject="${esc(T(R.mailSubject, lang))}">${esc(T(R.pdfAsk, lang))}${ICON.arrow}</a>`;
+  const now = ym('now');
+  const tFrom = ym(timeline.from);
+  const active = timeline.bars.filter((b) => ym(b.from) <= now && ym(b.to) >= now - 0.001);
+  const items = active.map((b) => `<li data-lane="${b.lane}"><i></i><span>${b.role ? esc(T(b.role, lang)) + ' · ' : ''}${esc(T(b.label, lang))}</span></li>`).join('');
+  const place = T(timeline.places[timeline.places.length - 1].label, lang);
+
+  return `<section class="hero wrap">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1 class="hero-name" aria-label="${esc(site.name)}"><span aria-hidden="true">Rafael</span><span aria-hidden="true">Jiménez</span><span aria-hidden="true">Chacón</span></h1>
+      <div class="hero-say">
+        <p class="hero-role">${esc(T(ui.role, lang))}</p>
+        <p class="hero-statement">${esc(T(home.statement, lang))}</p>
+        <p class="hero-links">${links}</p>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      ${photo('talk-agenda', T(home.photoAlt, lang), { sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}
+      <figcaption>${esc(T(home.photoCaption, lang))}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scrub wrap" id="roadmap" style="--nowx:${((now - tFrom) / (ym(timeline.to) - tFrom)).toFixed(4)}" data-months="${esc(JSON.stringify(S.months[lang]))}" data-now="${esc(T(ui.now, lang))}" data-between="${esc(T(S.between, lang))}">
+  <div class="scrub-head">
+    <div class="scrub-intro">
+      <h2>${esc(T(home.roadmap.title, lang))}</h2>
+      <p>${esc(T(S.hint, lang))}</p>
+    </div>
+    <div class="scrub-readout">
+      <p class="scrub-when is-now">${esc(T(ui.now, lang))}</p>
+      <ul class="scrub-items">${items}</ul>
+      <p class="scrub-place"><span>${esc(T(S.where, lang))}</span><b>${esc(place)}</b></p>
+    </div>
+  </div>
+  ${timelineHtml(lang, { mode: 'scrub' })}
+  <div class="scrub-rail"><span class="tl-lane-name"></span><div class="scrub-railtrack"><input class="scrub-range" type="range" min="${tFrom.toFixed(3)}" max="${now.toFixed(3)}" step="0.0833" value="${now.toFixed(3)}" aria-label="${esc(T(S.aria, lang))}"></div></div>
+  <p class="section-foot"><a class="go" href="${pageUrl('bio', lang)}">${esc(T(home.roadmap.link, lang))}${ICON.arrow}</a></p>
+</section>
+
+<section class="section wrap" id="work">
+  <div class="section-head">
+    <h2>${esc(T(home.work.title, lang))}</h2>
+  </div>
+  <ol class="work">${rows}</ol>
+</section>
+
+<section class="section wrap" id="resume">
+  <div class="section-head">
+    <h2>${esc(T(R.title, lang))}</h2>
+  </div>
+  <div class="cv">
+    <div class="cv-main">
+      <h3 class="cv-h">${esc(T(R.experienceTitle, lang))}</h3>
+      <ol class="cv-list">${R.experience.map(cvRow).join('')}</ol>
+      <h3 class="cv-h">${esc(T(R.educationTitle, lang))}</h3>
+      <ol class="cv-list">${R.education.map(cvRow).join('')}</ol>
+    </div>
+    <div class="cv-side">
+      <h3 class="cv-h">${esc(T(R.certsTitle, lang))}</h3>
+      <p>${esc(T(R.certs, lang))}</p>
+      <p><a class="go go--small" href="${pageUrl('certificates', lang)}">${esc(T(R.certsLink, lang))}${ICON.arrow}</a></p>
+      <h3 class="cv-h">${esc(T(R.toolboxTitle, lang))}</h3>
+      <dl class="toolbox">${toolbox}</dl>
+      <div class="cv-pdf">
+        <h3 class="cv-h">${esc(T(R.pdfTitle, lang))}</h3>
+        ${pdf}
+      </div>
+    </div>
+  </div>
+</section>`;
+}
+
 /* ───────────── biografía ───────────── */
 
 function bioBody(lang) {
@@ -321,7 +431,7 @@ function bioBody(lang) {
       const fig = c.photo ? `<figure class="chapter-photo">${photo(c.photo, T(c.photoAlt, lang), { sizes: '(min-width: 900px) 30vw, 100vw' })}</figure>` : '';
       return `<article class="chapter${c.photo ? ' chapter--photo' : ''}" id="${c.id}" data-at="${ym(c.at).toFixed(3)}" data-bars="${c.bars.join(' ')}" data-years="${esc(c.years)}" data-title="${esc(T(c.title, lang))}">
     <header class="chapter-head">
-      <p class="chapter-n">${String(i + 1).padStart(2, '0')}</p>
+      ${isB() ? '' : `<p class="chapter-n">${String(i + 1).padStart(2, '0')}</p>`}
       <p class="chapter-years">${esc(c.years)}</p>
       <p class="chapter-place">${esc(T(c.place, lang))}</p>
     </header>
@@ -339,7 +449,7 @@ function bioBody(lang) {
   return `<section class="page-head page-head--bio wrap">
   <div>
     ${label('02', 'Bio')}
-    <h1>${esc(T(bio.heading, lang))}</h1>
+    <h1>${num('02')}${esc(T(bio.heading, lang))}</h1>
     <p class="page-lead">${esc(T(bio.lead, lang))}</p>
   </div>
   <figure class="page-portrait">${photo('portrait-bw', T(bio.portraitAlt, lang), { sizes: '(min-width: 900px) 34vw, 100vw', eager: true })}</figure>
@@ -359,7 +469,7 @@ ${chapters}
 <section class="section wrap" id="off">
   <div class="section-head">
     ${label('+', T(bio.off.label, lang))}
-    <h2>${esc(T(bio.off.title, lang))}</h2>
+    <h2>${esc(T(isB() ? bio.off.label : bio.off.title, lang))}</h2>
   </div>
   <dl class="off">${off}</dl>
 </section>`;
@@ -389,9 +499,7 @@ function projectHtml(p, n, lang) {
   const links = p.links ? `<p class="project-links">${p.links.map((l) => `<a class="go go--small" href="${l.href}" target="_blank" rel="noopener">${esc(T(l.label, lang))}${ICON.out}</a>`).join('')}</p>` : '';
   return `<article class="project${media ? '' : ' project--text'}" id="${p.id}">
   <header class="project-head">
-    <p class="label"><span class="n">${n}</span>${esc(T(p.kind, lang))}<span class="label-end">${esc(T(p.years, lang))}</span></p>
-    <h2>${esc(T(p.name, lang))}</h2>
-    <p class="project-role">${esc(T(p.role, lang))}</p>
+    ${projectHead(n, T(p.kind, lang), T(p.years, lang), T(p.name, lang), T(p.role, lang))}
   </header>
   <div class="project-grid">
     <div class="project-main">
@@ -426,7 +534,7 @@ function projectsBody(lang) {
   return `<section class="page-head wrap">
   <div>
     ${label('03', T(projects.heading, lang))}
-    <h1>${esc(T(projects.heading, lang))}</h1>
+    <h1>${num('03')}${esc(T(projects.heading, lang))}</h1>
     <p class="page-lead">${esc(T(projects.lead, lang))}</p>
   </div>
 </section>
@@ -438,9 +546,7 @@ ${list}
 
 <article class="project project--early" id="${E.id}">
   <header class="project-head">
-    <p class="label"><span class="n">${nE}</span>${esc(T(E.kind, lang))}<span class="label-end">${esc(E.years)}</span></p>
-    <h2>${esc(T(E.name, lang))}</h2>
-    <p class="project-role">${esc(T(E.role, lang))}</p>
+    ${projectHead(nE, T(E.kind, lang), E.years, T(E.name, lang), T(E.role, lang))}
   </header>
   <div class="early-grid">
     <div class="early-lead">${video(E.lead, lang)}</div>
@@ -454,9 +560,7 @@ ${list}
 
 <article class="project project--talks" id="${K.id}">
   <header class="project-head">
-    <p class="label"><span class="n">${nK}</span>${esc(T(K.kind, lang))}<span class="label-end">${esc(K.years)}</span></p>
-    <h2>${esc(T(K.name, lang))}</h2>
-    <p class="project-role">${esc(T(K.role, lang))}</p>
+    ${projectHead(nK, T(K.kind, lang), K.years, T(K.name, lang), T(K.role, lang))}
   </header>
   <div class="project-grid">
     <div class="project-main">
@@ -514,7 +618,7 @@ function certificatesBody(lang) {
   return `<section class="page-head wrap">
   <div>
     ${label('04', T(certificates.heading, lang))}
-    <h1>${esc(T(certificates.heading, lang))}</h1>
+    <h1>${num('04')}${esc(T(certificates.heading, lang))}</h1>
     <p class="page-lead">${esc(T(certificates.lead, lang))}</p>
   </div>
 </section>

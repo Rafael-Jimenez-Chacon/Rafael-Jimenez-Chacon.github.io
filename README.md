@@ -23,6 +23,16 @@ Publicada en <https://rafael-jimenez-chacon.github.io/> (inglés) y <https://raf
 3. Verla: doble clic en `ver-en-local.cmd` (abre <http://localhost:4173>).
 4. Publicar: commit y `git push`. En un minuto está en la dirección pública.
 
+## Versión B (de prueba, 31 dic 2026)
+
+Rafa pidió ver otra versión pasada por las skills de diseño de `IA\8 - Alter Ego 2.0` (impeccable y web-design-guidelines). Vive en <https://rafael-jimenez-chacon.github.io/b/>, sin indexar y sin enlace desde la A. La A no cambia ni un byte: `build.mjs` genera las dos.
+
+- Lo que cambia está en `src/styles-b.css` y `src/app-b.js`, y en las ramas `isB()` de `src/templates.mjs`.
+- Qué cambia: sin etiquetas encima de los títulos (el número va dentro, en un disco); monoespaciada solo para fechas; la línea de tiempo de la portada es un mando que se arrastra y dice en qué andaba en cada fecha; una sola animación (la línea de tiempo se dibuja); el contacto como único campo de color; titulares con tope de 6rem.
+- El motor de impeccable no se ejecutó (en la sala 2.0 está marcado para preguntar antes): se siguieron sus guías a mano.
+- **Si se queda la B:** pasar a `'b'` el valor por defecto de `VARIANT`, quitar el prefijo `/b` de `base()`, juntar los estilos y borrar el bloque 4 de `build.mjs`.
+- **Si se queda la A:** borrar el bloque 4 de `build.mjs`, `src/styles-b.css`, `src/app-b.js` y las ramas `isB()`.
+
 ## El hueco del currículum
 
 La portada tiene el apartado «PDF version». Mientras `site.cvPdf` sea `null` en `content.mjs`, enseña un botón para pedir el CV por correo. Cuando exista el PDF nuevo: guardarlo en `src/static/assets/cv/` y poner su ruta en `site.cvPdf` (por ejemplo `'/assets/cv/Rafael-Jimenez-Chacon-CV.pdf'`). El botón pasa a ser de descarga.
