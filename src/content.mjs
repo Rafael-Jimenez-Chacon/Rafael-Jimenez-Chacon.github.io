@@ -321,10 +321,12 @@ export const bio = {
         en: [
           'Even so, making video games was still there, like an itch inside my head that I could not scratch and that called me every single day. At twenty I decided to take the step and turn that childhood dream into my profession.',
           'I moved to Barcelona and enrolled in a double higher degree: 3D Animation, Games and Interactive Environments on one side, and Virtual Worlds, Augmented Reality and Gamification on the other. There I learned the fundamentals of making games and tried one role after another: I learned art, animation and illustration, and I learned to design and to program. Design and programming came naturally to me, design above all, and still production was where I stood out: it brought together everything I had learned with what I already had in me. Whenever a team needed someone to lead people, I stepped up and took the reins.',
+          'I also threw myself into game jams, and there have been many: in Málaga at the Polo Digital, in Córdoba, two years running at Telefónica’s talent event in Madrid, two at the Universidad Europea, one of which I led, and several times at the Seville Game Jam. I came away with prizes, among them best game in Málaga and best sound.',
         ],
         es: [
           'Aun así, hacer videojuegos seguía ahí, como un picor dentro de la cabeza que no podía rascarme y que me llamaba todos los días. A los veinte años decidí dar el paso y convertir aquel sueño de niño en mi oficio.',
           'Me fui a Barcelona y me matriculé en un doble grado superior: Animaciones 3D, Juegos y Entornos Interactivos por un lado, y Mundos Virtuales, Realidad Aumentada y Gamificación por otro. Allí aprendí los fundamentos de la creación de videojuegos y fui probando un rol tras otro: aprendí arte, animación e ilustración, y aprendí a diseñar y a programar. El diseño y la programación se me daban bien, sobre todo el diseño, y aun así donde destacaba era en la producción: ahí se juntaba todo lo que había aprendido con lo que ya llevaba dentro. Cuando un equipo necesitaba a alguien que dirigiera a las personas, daba el paso y tomaba las riendas.',
+          'También me lancé a las game jams, y han sido muchas: en Málaga, en el Polo Digital; en Córdoba; dos años seguidos en la de talento de Telefónica, en Madrid; dos en la Universidad Europea, una de ellas liderándola, y varias veces en la Game Jam de Sevilla. De allí me llevé premios, entre ellos el de mejor juego en Málaga y el de mejor sonido.',
         ],
       },
     },
