@@ -422,12 +422,12 @@ export const bio = {
       body: {
         en: [
           'The video game industry was going through a very hard time, with layoffs becoming more and more frequent, and I chose to take my production experience to a technology company.',
-          'Today I work at Raona, a technology consultancy in Barcelona, as IT Project Manager and Scrum Master. My main assignment is Linde, where I support an international team that builds and maintains digital products for home healthcare: web and mobile applications, CRM and logistics tools.',
+          'Today I work at Raona, a technology consultancy in Barcelona, as IT Project Manager and Scrum Master. My main assignment is Linde, where I support an international team that builds and maintains digital products for home healthcare: web and mobile applications, CRM and logistics tools. Beyond Linde, I have also worked on projects for Grupo Planeta, Wolters Kluwer, Esteve, GDELS and GENinCode.',
           'The change of sector was smaller than it looks. Game production taught me to run projects in which teams with different priorities have to agree on what gets delivered and when, and that is exactly what I do now with software.',
         ],
         es: [
           'La industria del videojuego atravesaba un momento muy difícil, con despidos cada vez más frecuentes, y decidí llevar mi experiencia en producción a una tecnológica.',
-          'Hoy trabajo en Raona, una consultora tecnológica de Barcelona, como IT Project Manager y Scrum Master. Mi asignación principal es Linde, donde acompaño a un equipo internacional que desarrolla y mantiene productos digitales de atención sanitaria a domicilio: aplicaciones web y móviles, CRM y herramientas de logística.',
+          'Hoy trabajo en Raona, una consultora tecnológica de Barcelona, como IT Project Manager y Scrum Master. Mi asignación principal es Linde, donde acompaño a un equipo internacional que desarrolla y mantiene productos digitales de atención sanitaria a domicilio: aplicaciones web y móviles, CRM y herramientas de logística. Además de Linde, he trabajado en proyectos para Grupo Planeta, Wolters Kluwer, Esteve, GDELS y GENinCode.',
           'El cambio de sector fue menor de lo que parece. La producción de videojuegos me enseñó a llevar proyectos en los que equipos con prioridades distintas tienen que ponerse de acuerdo en qué se entrega y cuándo, y eso es justo lo que hago ahora con el software.',
         ],
       },
@@ -584,8 +584,8 @@ export const projects = {
       id: 'raona', kind: { en: 'Software delivery', es: 'Entrega de software' }, name: 'Raona · Linde', years: { en: '2025 — Now', es: '2025 — Hoy' },
       role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' },
       summary: {
-        en: 'Raona is a technology consultancy in Barcelona. I coordinate IT projects for its clients, and most of my time goes to Linde: an international team that delivers and maintains digital products for home healthcare, including web and mobile applications, CRM and logistics tools.',
-        es: 'Raona es una consultora tecnológica de Barcelona. Coordino proyectos de IT para sus clientes, y la mayor parte de mi tiempo va a Linde: un equipo internacional que entrega y mantiene productos digitales de atención sanitaria a domicilio, con aplicaciones web y móviles, CRM y herramientas de logística.',
+        en: 'Raona is a technology consultancy in Barcelona. I coordinate IT projects for its clients, and most of my time goes to Linde: an international team that delivers and maintains digital products for home healthcare, including web and mobile applications, CRM and logistics tools. Beyond Linde, I have also worked on projects for Grupo Planeta, Wolters Kluwer, Esteve, GDELS and GENinCode.',
+        es: 'Raona es una consultora tecnológica de Barcelona. Coordino proyectos de IT para sus clientes, y la mayor parte de mi tiempo va a Linde: un equipo internacional que entrega y mantiene productos digitales de atención sanitaria a domicilio, con aplicaciones web y móviles, CRM y herramientas de logística. Además de Linde, he trabajado en proyectos para Grupo Planeta, Wolters Kluwer, Esteve, GDELS y GENinCode.',
       },
       facts: [
         ['role', { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }],
