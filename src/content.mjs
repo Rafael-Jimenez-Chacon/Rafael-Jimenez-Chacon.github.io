@@ -31,6 +31,8 @@ export const ui = {
   langSwitchShort: { en: 'ES', es: 'EN' },
   skip: { en: 'Skip to content', es: 'Saltar al contenido' },
   contact: { en: 'Contact', es: 'Contacto' },
+  cv: { en: 'Download CV', es: 'Descargar CV' },
+  cvShort: { en: 'CV', es: 'CV' },
   contactLead: {
     en: 'If you have a project, a team or an idea that needs someone to get it over the line, write to me.',
     es: 'Si tienes un proyecto, un equipo o una idea que necesita a alguien que lo lleve hasta el final, escríbeme.',
@@ -713,6 +715,19 @@ export const projects = {
       { id: 'FvWn9m0ifqA', title: { en: 'Higher degree reel · Games and projects', es: 'Reel del grado superior · Juegos y proyectos' } },
       { id: 'VBgTMoosUn0', title: { en: 'Higher degree · Renders, models, texturing', es: 'Grado superior · Renders, modelos, texturizado' } },
     ],
+    gallery: {
+      credit: { en: 'Stills from my own prototype videos', es: 'Fotogramas de los vídeos de mis prototipos' },
+      shots: [
+      { name: 'early-1', alt: { en: 'A blue rally car on a forest circuit in Boost-Up.', es: 'Un coche de rally azul en un circuito de bosque en Boost-Up.' } },
+      { name: 'early-2', alt: { en: 'Boost-Up mode selection: rally, arcade and circuit.', es: 'Selección de modo en Boost-Up: rally, arcade y circuito.' } },
+      { name: 'early-3', alt: { en: 'A red tank in a desert canyon under a railway bridge, in Tank of Desert.', es: 'Un tanque rojo en un cañón del desierto bajo un puente de tren, en Tank of Desert.' } },
+      { name: 'early-4', alt: { en: 'A dim bathroom with a red bathtub in the horror game Mind Blood.', es: 'Un baño en penumbra con una bañera roja en el juego de terror Mind Blood.' } },
+      { name: 'early-5', alt: { en: 'A shape-matching level in the serious game prototype.', es: 'Un nivel de emparejar formas en el prototipo de serious game.' } },
+      { name: 'early-6', alt: { en: 'A red figure with a chrome visor textured in Substance.', es: 'Una figura roja con visor cromado texturizada en Substance.' } },
+      { name: 'early-7', alt: { en: 'Three turquoise character masks, concept art.', es: 'Tres máscaras turquesa de personaje, arte conceptual.' } },
+      { name: 'early-8', alt: { en: 'An augmented reality minigame: blocks rising from a printed marker held in a hand.', es: 'Un minijuego de realidad aumentada: bloques que salen de un marcador impreso en una mano.' } },
+      ],
+    },
     channel: { en: 'The whole channel on YouTube', es: 'El canal completo en YouTube' },
   },
   talks: {

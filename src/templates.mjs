@@ -63,7 +63,7 @@ const PHOTO_SIZE = {
   'talk-agenda': [5166, 3690], 'talk-closeup': [3624, 5073], 'talk-degree': [3701, 5182], 'talk-stage-bw': [5824, 4160],
   'talk-prototypes': [4160, 5824], 'portrait-bw': [5824, 4160], 'talk-gesture': [5204, 3717], 'talk-hall': [4160, 5824],
   'talk-roundtable': [667, 1000], 'talk-panel': [1000, 667], 'talk-interview': [1280, 720],
-  'histera-1': [1920, 1080], 'histera-2': [1920, 1018], 'histera-3': [1920, 1018], 'histera-4': [1920, 1018], 'histera-5': [1920, 1018],
+  'histera-1': [1920, 1080], 'histera-2': [1920, 1018], 'histera-3': [1920, 1018], 'histera-4': [1920, 1018], 'histera-5': [1920, 1018], 'early-1': [1280, 720], 'early-2': [1280, 720], 'early-3': [1280, 720], 'early-4': [1280, 720], 'early-5': [1280, 720], 'early-6': [1280, 720], 'early-7': [1280, 720], 'early-8': [1280, 720],
 };
 function photo(name, alt, { sizes = '100vw', eager = false, cls = '' } = {}) {
   const [w, h] = PHOTO_SIZE[name];
@@ -202,6 +202,7 @@ function layout({ lang, pageId, title, description, body, path, altPath, bodyCla
   <a class="top-name" href="${base(lang)}"><span class="dot" aria-hidden="true"></span>${esc(site.name)}</a>
   <nav class="top-nav" aria-label="${lang === 'es' ? 'Principal' : 'Main'}">${nav}</nav>
   <div class="top-tools">
+    ${cvButton(lang, 'cv-btn--top', ui.cvShort)}
     <a class="top-lang" href="${altPath}" hreflang="${other}" lang="${other}" title="${esc(T(ui.langSwitch, lang))}"><span class="sr">${esc(T(ui.langSwitch, lang))}</span><span aria-hidden="true">${esc(T(ui.langSwitchShort, lang))}</span></a>
     <button class="top-btn js-theme" type="button" aria-label="${esc(T(ui.theme, lang))}" title="${esc(T(ui.theme, lang))}">${ICON.sun}${ICON.moon}</button>
     <button class="top-btn top-menu js-menu" type="button" aria-expanded="false" aria-controls="agenda"><span class="sr">${esc(T(ui.menu, lang))}</span>${ICON.menu}${ICON.close}</button>
@@ -220,6 +221,7 @@ ${body}
       <li class="contact-mail"><a class="js-mail" href="${site.linkedin}" data-u="${site.mailUser}" data-d="${site.mailDomain}"><span class="contact-k">${esc(T(ui.email, lang))}</span><span class="contact-v js-mail-text">${esc(mailText)}</span>${ICON.arrow}</a><button class="copy js-copy" type="button" data-copied="${esc(T(ui.copied, lang))}" hidden>${ICON.copy}${ICON.check}<span>${esc(T(ui.copy, lang))}</span></button></li>
       <li><a href="${site.scrumManager}" rel="noopener" target="_blank"><span class="contact-k">${esc(T(ui.scrum, lang))}</span><span class="contact-v">${esc(T(ui.scrumNote, lang))}</span>${ICON.out}</a></li>
     </ul>
+    <p class="foot-cv">${cvButton(lang)}</p>
     <div class="foot-base">
       <p class="foot-sign"><span class="dot" aria-hidden="true"></span>${esc(site.name)} — ${esc(T(ui.roleShort, lang))}</p>
       <p>${esc(T(ui.location, lang))} · © ${site.year}</p>
@@ -249,7 +251,7 @@ const projectHead = (n, kind, years, name, role) => (isB()
 function homeBody(lang) {
   if (isB()) return homeBodyB(lang);
   const facts = home.facts.map((f) => `<div><dt>${esc(T(f.k, lang))}</dt><dd>${esc(T(f.v, lang))}</dd></div>`).join('');
-  const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('');
+  const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('') + cvButton(lang);
   const rows = home.work.rows
     .map(
       (r, i) => `<li class="work-row reveal">
@@ -264,7 +266,7 @@ function homeBody(lang) {
   const cvRow = (e) => `<li><span class="cv-when">${esc(T(e.when, lang))}</span><span class="cv-what"><strong>${esc(T(e.role, lang))}</strong><span>${esc(T(e.org, lang))}</span>${e.note ? `<em>${esc(T(e.note, lang))}</em>` : ''}</span></li>`;
   const toolbox = R.toolbox.map((t) => `<div><dt>${esc(T(t.k, lang))}</dt><dd>${esc(T(t.v, lang))}</dd></div>`).join('');
   const pdf = site.cvPdf
-    ? `<p>${esc(T(R.pdfReady, lang))}</p><a class="go" href="${site.cvPdf}" download>${esc(T(R.pdfDownload, lang))}${ICON.down}</a>`
+    ? `<p>${esc(T(R.pdfReady, lang))}</p>${cvButton(lang, 'cv-btn--invert')}`
     : `<p>${esc(T(R.pdfPending, lang))}</p><a class="go js-mail" href="${site.linkedin}" data-u="${site.mailUser}" data-d="${site.mailDomain}" data-subject="${esc(T(R.mailSubject, lang))}">${esc(T(R.pdfAsk, lang))}${ICON.arrow}</a>`;
 
   return `<section class="hero wrap">
@@ -334,7 +336,7 @@ function homeBody(lang) {
    de datos y a la sección aparte del plan. */
 
 function homeBodyB(lang) {
-  const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('');
+  const links = home.heroLinks.map((l) => `<a class="go" href="${href(l.to, lang)}">${esc(T(l.label, lang))}${l.to.startsWith('#') ? ICON.down : ICON.arrow}</a>`).join('') + cvButton(lang);
   const rows = home.work.rows
     .map(
       (r) => `<li class="work-row">
@@ -349,7 +351,7 @@ function homeBodyB(lang) {
   const cvRow = (e) => `<li><span class="cv-when">${esc(T(e.when, lang))}</span><span class="cv-what"><strong>${esc(T(e.role, lang))}</strong><span>${esc(T(e.org, lang))}</span>${e.note ? `<em>${esc(T(e.note, lang))}</em>` : ''}</span></li>`;
   const toolbox = R.toolbox.map((t) => `<div><dt>${esc(T(t.k, lang))}</dt><dd>${esc(T(t.v, lang))}</dd></div>`).join('');
   const pdf = site.cvPdf
-    ? `<p>${esc(T(R.pdfReady, lang))}</p><a class="go" href="${site.cvPdf}" download>${esc(T(R.pdfDownload, lang))}${ICON.down}</a>`
+    ? `<p>${esc(T(R.pdfReady, lang))}</p>${cvButton(lang, 'cv-btn--invert')}`
     : `<p>${esc(T(R.pdfPending, lang))}</p><a class="go js-mail" href="${site.linkedin}" data-u="${site.mailUser}" data-d="${site.mailDomain}" data-subject="${esc(T(R.mailSubject, lang))}">${esc(T(R.pdfAsk, lang))}${ICON.arrow}</a>`;
   const now = ym('now');
   const tFrom = ym(timeline.from);
@@ -510,6 +512,13 @@ function diagram(kind, lang) {
   return `<ol class="flow">${steps}</ol>${example}`;
 }
 
+const cvButton = (lang, cls = '', text = ui.cv) =>
+  site.cvPdf ? `<a class="cv-btn ${cls}" href="${site.cvPdf}" download aria-label="${esc(T(ui.cv, lang))} (PDF)">${ICON.down}<span>${esc(T(text, lang))}</span></a>` : '';
+
+const strip = (g, lang) => `
+  <div class="talk-photos strip">${g.shots.map((s) => `<figure class="talk-photo">${photo(s.name, T(s.alt, lang), { sizes: '(min-width: 900px) 48vw, 86vw' })}</figure>`).join('')}</div>
+  <p class="credit">${esc(T(g.credit, lang))}</p>`;
+
 function projectHtml(p, n, lang) {
   const F = projects.factLabels;
   const facts = p.facts.map(([k, v]) => `<div><dt>${esc(T(F[k], lang))}</dt><dd>${esc(T(v, lang))}</dd></div>`).join('');
@@ -582,7 +591,7 @@ ${list}
       <p><a class="go go--small" href="${site.youtube}" target="_blank" rel="noopener">${esc(T(E.channel, lang))}${ICON.out}</a></p>
     </div>
   </div>
-  <div class="shelf">${E.videos.map((v) => video(v, lang, { small: true })).join('')}</div>
+  <div class="shelf">${E.videos.map((v) => video(v, lang, { small: true })).join('')}</div>${E.gallery ? strip(E.gallery, lang) : ''}
 </article>
 
 <article class="project project--talks" id="${K.id}">

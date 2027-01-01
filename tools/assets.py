@@ -93,6 +93,24 @@ def steam():
         print("steam", name, im.size, widths_for(im.width))
 
 
+# Fotogramas de los vídeos de sus prototipos (su canal de YouTube): nombre -> (vídeo, fotograma)
+STILLS = {
+    "early-1": ("D3DRjt30_e0", 3), "early-2": ("GSZrtl54-lY", 3), "early-3": ("hK1_HNOlW34", 3), "early-4": ("KS9cFwMeLAI", 1),
+    "early-5": ("m7g5bXhtHHw", 2), "early-6": ("VBgTMoosUn0", 2), "early-7": ("VBgTMoosUn0", 1), "early-8": ("FvWn9m0ifqA", 2),
+}
+
+
+def stills():
+    for name, (vid, k) in STILLS.items():
+        with urllib.request.urlopen(f"https://i.ytimg.com/vi/{vid}/maxres{k}.jpg", timeout=30) as r:
+            im = Image.open(io.BytesIO(r.read())).convert("RGB")
+        for w in widths_for(im.width):
+            c = im.copy()
+            c.thumbnail((w, w * 3))
+            save_webp(c, os.path.join(OUT, "photos", f"{name}-{w}.webp"), 78)
+        print("still", name, im.size, widths_for(im.width))
+
+
 def save_webp(im, path, quality=78):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     clean = Image.new(im.mode, im.size)
@@ -185,3 +203,5 @@ if __name__ == "__main__":
         certs()
     if "steam" in what:
         steam()
+    if "stills" in what:
+        stills()
