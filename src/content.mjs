@@ -302,13 +302,13 @@ export const bio = {
       body: {
         en: [
           'With that feeling that making games belonged to another life, I went for the other great passion of my life, one that felt more real, something I could get my hands on: motor racing. I studied vehicle electromechanics and then worked as a mechanic.',
-          'I was good at it, and I left the workshop with four things that stay with me: discipline; the habit of diagnosing a problem before touching anything; real skill with my hands, because I know how a car works and I still service my own; and a passion for motorsport that came out stronger than ever.',
-          'Add a bonus one: when the zombie apocalypse comes, I am the mechanic you want in your team.',
+          'I was good at it, and I left the workshop with three things that stay with me: discipline, the habit of diagnosing a problem before touching anything, and a passion for motorsport that came out stronger than ever.',
+          'And I have always thought that, in a zombie apocalypse, this would be my secret skill to survive it: while everyone else is running, I will already have the car started.',
         ],
         es: [
           'Con esa sensación de que hacer videojuegos era cosa de otra vida, me fui a la otra gran pasión de mi vida, una que veía más real, más práctica: el mundo del motor. Estudié electromecánica de vehículos y después trabajé como mecánico.',
-          'Se me daba bien, y del taller salí con cuatro cosas que se han quedado conmigo: la disciplina; la costumbre de diagnosticar un problema antes de tocar nada; buenas manos de mecánico, porque sé cómo funciona un coche y sigo haciendo yo el mantenimiento de los míos, y una pasión por el automovilismo que salió más fuerte que nunca.',
-          'Y una de regalo: cuando llegue el apocalipsis zombi, yo soy el mecánico que quieres en tu equipo.',
+          'Se me daba bien, y del taller salí con tres cosas que se han quedado conmigo: la disciplina, la costumbre de diagnosticar un problema antes de tocar nada y una pasión por el automovilismo que salió más reforzada que nunca.',
+          'Y siempre he pensado que, en un apocalipsis zombi, esta sería mi skill secreta para sobrevivir: mientras los demás corren, yo ya tengo el coche arrancado.',
         ],
       },
       lesson: { en: 'Discipline and problem solving.', es: 'Disciplina y resolución de problemas.' },
