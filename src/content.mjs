@@ -335,11 +335,11 @@ export const bio = {
       body: {
         en: [
           'My first work experience was an internship as Studio Assistant at i-Real Studios, an animation studio in Madrid. I supported the production teams and saw from the inside how a production works, what its stages are and which problems almost always turn up along the way.',
-          'During that same year I also took part in the birth of a game in Barcelona: TEOT, The Evolution of Time, a real-time strategy game in which the player grows a village through the ages. I helped find and build the core team, wrote the base design document and defined pre-production. When that stage ended I felt I needed to keep learning, so I left the project. It carried on and eventually became Ancient Cities, by Uncasual Games.',
+          'During that same year I also took part in the birth of a game in Barcelona: TEOT, The Evolution of Time, a real-time strategy game in which the player grows a village through the ages. I helped find and build the core team, wrote the base design document and defined pre-production. When that stage ended I found the chance to keep growing straight at university, and I took it. The project carried on and eventually became Ancient Cities, by Uncasual Games.',
         ],
         es: [
           'Mi primera experiencia de trabajo fueron las prácticas como Studio Assistant en i-Real Studios, un estudio de animación de Madrid. Allí apoyé a los equipos de producción y vi desde dentro cómo funciona una producción, cuáles son sus etapas y qué problemas aparecen casi siempre por el camino.',
-          'Ese mismo año participé además en el nacimiento de un juego en Barcelona: TEOT, The Evolution of Time, un juego de estrategia en tiempo real en el que el jugador hace crecer una aldea a lo largo de las épocas. Ayudé a buscar y a formar el equipo inicial, escribí el documento base de diseño y definí la preproducción. Al terminar esa etapa sentí que necesitaba seguir aprendiendo y dejé el proyecto, que siguió adelante y acabó convirtiéndose en Ancient Cities, de Uncasual Games.',
+          'Ese mismo año participé además en el nacimiento de un juego en Barcelona: TEOT, The Evolution of Time, un juego de estrategia en tiempo real en el que el jugador hace crecer una aldea a lo largo de las épocas. Ayudé a buscar y a formar el equipo inicial, escribí el documento base de diseño y definí la preproducción. Al terminar esa etapa encontré la oportunidad de seguir creciendo directamente en la universidad, y la aproveché. El proyecto siguió adelante y acabó convirtiéndose en Ancient Cities, de Uncasual Games.',
         ],
       },
       lesson: { en: 'Starting in a small team forces you to understand everything.', es: 'Empezar en un equipo pequeño te obliga a entenderlo todo.' },
@@ -562,8 +562,8 @@ export const projects = {
         ],
       },
       note: {
-        en: 'I left the project to continue my studies. It carried on, found its funding through crowdfunding and was later released as Ancient Cities. The trailer above is that game.',
-        es: 'Dejé el proyecto para seguir estudiando. Continuó, consiguió financiación por micromecenazgo y se publicó más adelante como Ancient Cities. El tráiler de arriba es de ese juego.',
+        en: 'I moved on to university, where I found the chance to keep growing. The project carried on, found its funding through crowdfunding and was later released as Ancient Cities. The trailer above is that game.',
+        es: 'Di el salto a la universidad, donde encontré la oportunidad de seguir creciendo. El proyecto continuó, consiguió financiación por micromecenazgo y se publicó más adelante como Ancient Cities. El tráiler de arriba es de ese juego.',
       },
       lesson: { en: 'Starting in a small team forces you to understand everything.', es: 'Empezar en un equipo pequeño te obliga a entenderlo todo.' },
     },
