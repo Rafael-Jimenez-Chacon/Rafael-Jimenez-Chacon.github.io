@@ -268,13 +268,13 @@ export const home = {
 export const bio = {
   title: { en: 'Bio · Rafael Jiménez Chacón', es: 'Bio · Rafael Jiménez Chacón' },
   description: {
-    en: 'From a workshop in Córdoba to game production and software delivery: the story of Rafael Jiménez Chacón on a timeline.',
-    es: 'De un taller en Córdoba a la producción de videojuegos y la entrega de software: la historia de Rafael Jiménez Chacón en una línea de tiempo.',
+    en: 'From a mechanic’s workshop to game production and software delivery: the story of Rafael Jiménez Chacón on a timeline.',
+    es: 'De un taller mecánico a la producción de videojuegos y la entrega de software: la historia de Rafael Jiménez Chacón en una línea de tiempo.',
   },
   heading: { en: 'From engines to games to shipping software', es: 'De los motores a los videojuegos, y de ahí a entregar software' },
   lead: {
-    en: 'After living in several cities I have come to understand that you can take the person out of the city, but never the city out of the person. Mine is Córdoba, and however far away I am, I always find a home there.',
-    es: 'Después de vivir en varias ciudades he entendido que puedes sacar a la persona de la ciudad, pero nunca a la ciudad de la persona. La mía es Córdoba y, por lejos que esté, siempre encuentro allí mi casa.',
+    en: 'I have lived in several cities and worked with teams across countries. Wherever the project is, I settle in quickly and feel at home with the people I am building it with.',
+    es: 'He vivido en varias ciudades y he trabajado con equipos de distintos países. Esté donde esté el proyecto, me adapto rápido y me siento en casa con la gente con la que lo construyo.',
   },
   portraitAlt: { en: 'Black and white portrait of Rafael speaking on stage.', es: 'Retrato en blanco y negro de Rafael hablando en un escenario.' },
   timelineHint: { en: 'Scroll: the playhead follows the story', es: 'Baja: el cabezal sigue la historia' },
@@ -301,12 +301,14 @@ export const bio = {
       title: { en: 'Engines first', es: 'Primero, los motores' },
       body: {
         en: [
-          'With that feeling that making games belonged to another life, I threw myself into my other great passion: motor racing. I studied vehicle electromechanics and then worked as a mechanic.',
+          'With that feeling that making games belonged to another life, I went for the other great passion of my life, one that felt more real, something I could get my hands on: motor racing. I studied vehicle electromechanics and then worked as a mechanic.',
           'I came to understand that my path was not there, but the workshop gave me two things I still use every day: discipline, and the habit of diagnosing a problem before touching anything.',
+          'The passion for motorsport never left: I still follow it today. And I kept one skill that has yet to be tested: come the zombie apocalypse, I am the one who gets the car started.',
         ],
         es: [
-          'Con esa sensación de que hacer videojuegos era cosa de otra vida, me volqué en mi otra gran pasión: el mundo del motor. Estudié electromecánica de vehículos y después trabajé como mecánico.',
+          'Con esa sensación de que hacer videojuegos era cosa de otra vida, me fui a la otra gran pasión de mi vida, una que veía más real, más práctica: el mundo del motor. Estudié electromecánica de vehículos y después trabajé como mecánico.',
           'Acabé entendiendo que mi camino no iba por ahí, pero del taller me llevé dos cosas que sigo usando cada día: la disciplina y la costumbre de diagnosticar un problema antes de tocar nada.',
+          'La pasión por el automovilismo no se fue: la sigo teniendo hoy. Y conservo una habilidad que todavía no he podido poner a prueba: si llega el apocalipsis zombi, yo soy el que arranca el coche.',
         ],
       },
       lesson: { en: 'Discipline and problem solving.', es: 'Disciplina y resolución de problemas.' },
