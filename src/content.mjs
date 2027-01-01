@@ -13,7 +13,7 @@ export const site = {
   mailDomain: 'gmail.com',
   // Hueco del currículum: cuando exista el PDF nuevo, ponerlo en
   // src/static/assets/cv/ y escribir aquí su ruta, p. ej. '/assets/cv/Rafael-Jimenez-Chacon-CV.pdf'
-  cvPdf: null,
+  cvPdf: '/assets/cv/Rafael-Jimenez-Chacon-CV.pdf',
   photoCredit: 'Mª Teresa Ivars',
   year: 2026,
 };

@@ -71,7 +71,7 @@ La portada tiene el apartado «PDF version». Mientras `site.cvPdf` sea `null` e
 - Sin cifra de años de experiencia.
 - El grado de la Universidad Europea figura como terminado.
 - Alter Ego aparece como caso práctico, sin datos privados.
-- CV en PDF: todavía no; queda el hueco.
+- CV en PDF (1 ene 2027): publicada la copia de una página sin teléfono. Se genera con `IA\4 - Proyectos\cv\build.py` (carpeta `web`).
 
 ## Diseño
 
