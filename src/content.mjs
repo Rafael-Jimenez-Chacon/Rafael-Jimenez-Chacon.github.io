@@ -129,10 +129,10 @@ export const timeline = {
 /* ───────────────────────── Portada ───────────────────────── */
 
 export const home = {
-  title: { en: 'Rafael Jiménez Chacón · IT Project Manager, Scrum Master & Producer', es: 'Rafael Jiménez Chacón · IT Project Manager, Scrum Master y Producer' },
+  title: { en: 'Rafael Jiménez Chacón · AI Product & Workflow Lead, IT Project Manager & Scrum Master', es: 'Rafael Jiménez Chacón · AI Product & Workflow Lead, IT Project Manager y Scrum Master' },
   description: {
-    en: 'IT Project Manager and Scrum Master with a game production background. I plan, coordinate and ship software and games, I work with AI at a high level and I get teams working with it.',
-    es: 'IT Project Manager y Scrum Master con base en producción de videojuegos. Planifico, coordino y saco adelante software y videojuegos, trabajo con IA a alto nivel y preparo a los equipos para usarla.',
+    en: 'I build the way teams work with AI: workflows, rules and training. IT Project Manager and Scrum Master with a game production background.',
+    es: 'Construyo la forma en que los equipos trabajan con IA: flujos, reglas y formación. IT Project Manager y Scrum Master con base en producción de videojuegos.',
   },
   statement: {
     en: 'I build the way teams work with AI. I design the workflows, write the rules, train the people and follow up until it is part of their method. Behind that are years of getting software and games shipped: planning the work, making dependencies visible and getting things out of the door.',
