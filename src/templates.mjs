@@ -63,7 +63,7 @@ const PHOTO_SIZE = {
   'talk-agenda': [5166, 3690], 'talk-closeup': [3624, 5073], 'talk-degree': [3701, 5182], 'talk-stage-bw': [5824, 4160],
   'talk-prototypes': [4160, 5824], 'portrait-bw': [5824, 4160], 'talk-gesture': [5204, 3717], 'talk-hall': [4160, 5824],
   'talk-roundtable': [667, 1000], 'talk-panel': [1000, 667], 'talk-interview': [1280, 720],
-  'histera-1': [1920, 1080], 'histera-2': [1920, 1018], 'histera-3': [1920, 1018], 'histera-4': [1920, 1018], 'histera-5': [1920, 1018], 'cities-1': [1920, 1080], 'cities-2': [1920, 1080], 'cities-3': [1920, 1080], 'cities-4': [1920, 1080], 'cities-5': [1920, 1080], 'cities-6': [1920, 1080], 'early-1': [1280, 720], 'early-2': [1280, 720], 'early-3': [1280, 720], 'early-4': [1280, 720], 'early-5': [1280, 720], 'early-6': [1280, 720], 'early-7': [1280, 720], 'early-8': [1280, 720],
+  'histera-1': [1920, 1080], 'histera-2': [1920, 1018], 'histera-3': [1920, 1018], 'histera-4': [1920, 1018], 'histera-5': [1920, 1018], 'alter-1': [1920, 1200], 'alter-2': [1920, 1200], 'alter-3': [1920, 1200], 'alter-4': [1920, 1200], 'alter-5': [1920, 960], 'cities-1': [1920, 1080], 'cities-2': [1920, 1080], 'cities-3': [1920, 1080], 'cities-4': [1920, 1080], 'cities-5': [1920, 1080], 'cities-6': [1920, 1080], 'early-1': [1280, 720], 'early-2': [1280, 720], 'early-3': [1280, 720], 'early-4': [1280, 720], 'early-5': [1280, 720], 'early-6': [1280, 720], 'early-7': [1280, 720], 'early-8': [1280, 720],
 };
 function photo(name, alt, { sizes = '100vw', eager = false, cls = '' } = {}) {
   const [w, h] = PHOTO_SIZE[name];

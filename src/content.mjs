@@ -626,6 +626,16 @@ export const projects = {
         ['stack', { en: 'Claude · a private GitHub repository · plain Markdown and CSV', es: 'Claude · un repositorio privado de GitHub · Markdown y CSV sin más' }],
         ['since', { en: 'December 2026', es: 'Diciembre de 2026' }],
       ],
+      gallery: {
+        credit: { en: 'Real screens of Alter Ego, with sample data', es: 'Pantallas reales de Alter Ego, con datos de ejemplo' },
+        shots: [
+          { name: 'alter-1', alt: { en: 'The task board: today, coming up and side quests, with sample tasks.', es: 'El tablero de tareas: hoy, próximamente y misiones secundarias, con tareas de ejemplo.' } },
+          { name: 'alter-2', alt: { en: 'The inventory: a character sheet with a level and today’s missions.', es: 'El inventario: una ficha de personaje con su nivel y las misiones de hoy.' } },
+          { name: 'alter-3', alt: { en: 'The gym panel: the day’s routine and the muscles it works.', es: 'El panel de gimnasio: la rutina del día y los músculos que trabaja.' } },
+          { name: 'alter-4', alt: { en: 'The music panel: a turntable and the playlists.', es: 'El panel de música: un tocadiscos y las listas.' } },
+          { name: 'alter-5', alt: { en: 'The culture panel: films, series, anime, reading and games to get through.', es: 'El panel de cultura: películas, series, anime, lecturas y juegos pendientes.' } },
+        ],
+      },
       listLabel: 'did',
       bullets: {
         en: [

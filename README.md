@@ -52,7 +52,7 @@ La web, el CV y LinkedIn tienen que dejar claro que maneja la IA a alto nivel (C
 
 ## Pendiente, cuando haya algo que enseñar
 
-- Una imagen de Alter Ego, preparada para que la vea cualquiera, cuando exista el diseño nuevo.
+- Alter Ego ya lleva cinco capturas del diseño 2.0 con datos de ejemplo (1 ene 2027). Se sacan con el banco de paneles sobre una copia del repo; el guion y los datos de ejemplo están en `IA\6 - Herramientas de paneles\capturas-web`. Las tareas son inventadas y en el Inventario se cambian los textos de salud; nunca se capturan Finanzas, Nutrición ni Bioimpedancia.
 - Una imagen de Elkio Studio, cuando haya algo nuevo que enseñar.
 
 ## El hueco del currículum
