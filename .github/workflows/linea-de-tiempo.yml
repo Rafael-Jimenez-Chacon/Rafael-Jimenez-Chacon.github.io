@@ -1,0 +1,30 @@
+# Reconstruye la web el día 2 de cada mes para que «hoy» avance en la línea de tiempo.
+name: Línea de tiempo al día
+on:
+  schedule:
+    - cron: '17 5 2 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  reconstruir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node build.mjs
+      - name: Publicar si ha cambiado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Línea de tiempo al día"
+          git push
+          # Un push hecho por una acción no lanza GitHub Pages por sí solo: se pide aquí.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

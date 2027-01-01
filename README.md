@@ -40,10 +40,14 @@ Rafa los quiere contados, con frases completas y en su voz, no en frases cortas 
 
 La web, el CV y LinkedIn tienen que dejar claro que maneja la IA a alto nivel (Claude y Claude Code, ChatGPT y Codex, Gemini, NotebookLM) y que sabe preparar a un equipo para trabajar con ella y hacer el seguimiento. En la web va en la frase de portada, primero en «lo que hago», en Herramientas, en la bio y, sobre todo, en Elkio Studio. El detalle para CV y LinkedIn está en `datos/17-carrera-profesional/contexto-carrera.md` del plugin.
 
+## La línea de tiempo avanza sola
+
+«Hoy» es el mes en que se construye la web. `.github/workflows/linea-de-tiempo.yml` la reconstruye y publica el día 2 de cada mes (también a mano, desde Actions). Antes de trabajar en local, `git pull`. El PDF del currículum no cambia solo: se regenera con `IA\4 - Proyectos\cv\build.py`.
+
 ## Fotos de Proyectos
 
 - Histera lleva cinco capturas oficiales de su ficha de Steam (`python tools/assets.py steam`), acreditadas a StickyLock Studios.
-- Raona · Linde no lleva foto (lo que hay en `Pictures\7 - Curro\Raona` son capturas de videollamadas con compañeros). Por decisión de Rafa (1 ene 2027) lleva un **ejemplo de sprint review con datos inventados**, marcado como ejemplo en la propia figura. Los datos están en `projects.diagrams.sprint.example` de `content.mjs`; sus colores se comprobaron con el validador de la skill dataviz para claro y oscuro.
+- Raona · Linde no lleva foto ni figura: Rafa quitó el ejemplo de sprint review (1 ene 2027) porque no aportaba nada.
 - En `Pictures\7 - Curro\Sticky` hay fotos del equipo de Mallorca y una captura de los créditos de la web de Histera. Rafa decidió no usarlas (1 ene 2027): Histera se queda con las capturas oficiales.
 
 ## Pendiente, cuando haya algo que enseñar

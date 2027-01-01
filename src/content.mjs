@@ -72,10 +72,17 @@ export const pages = [
 
 /* ───────────────────────── Línea de tiempo ───────────────────────── */
 
+// «Hoy» sale de la fecha en que se construye la web; una acción de GitHub la reconstruye cada mes.
+const month = (ahead = 0) => {
+  const d = new Date();
+  const n = d.getUTCFullYear() * 12 + d.getUTCMonth() + ahead;
+  return `${Math.floor(n / 12)}-${String((n % 12) + 1).padStart(2, '0')}`;
+};
+
 export const timeline = {
   from: '2012-01',
-  to: '2027-09', // un poco más allá de hoy, para que «hoy» y su etiqueta no toquen el borde
-  now: '2027-01',
+  to: month(8), // un poco más allá de hoy, para que «hoy» y su etiqueta no toquen el borde
+  now: month(),
   lanes: [
     { id: 'motor', label: { en: 'Motor', es: 'Motor' } },
     { id: 'edu', label: { en: 'Education', es: 'Formación' } },
@@ -559,7 +566,6 @@ export const projects = {
     {
       id: 'raona', kind: { en: 'Software delivery', es: 'Entrega de software' }, name: 'Raona · Linde', years: { en: '2025 — Now', es: '2025 — Hoy' },
       role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' },
-      diagram: 'sprint',
       summary: {
         en: 'Raona is a technology consultancy in Barcelona. I coordinate IT projects for its clients, and most of my time goes to Linde: an international team that delivers and maintains digital products for home healthcare, including web and mobile applications, CRM and logistics tools.',
         es: 'Raona es una consultora tecnológica de Barcelona. Coordino proyectos de IT para sus clientes, y la mayor parte de mi tiempo va a Linde: un equipo internacional que entrega y mantiene productos digitales de atención sanitaria a domicilio, con aplicaciones web y móviles, CRM y herramientas de logística.',
@@ -589,10 +595,6 @@ export const projects = {
           'Dejo a la vista lo que se gana y lo que se pierde cuando cambian el alcance o las prioridades, para que los stakeholders decidan qué mover, ajustar o escalar.',
           'Aplico IA al trabajo que se repite, como preparar las sprint reviews a partir de los datos de los work items, y valido cada cifra a mano antes de compartirla.',
         ],
-      },
-      diagramCaption: {
-        en: 'The sprint review workflow I built. AI drafts from the work-item data and nothing leaves without my check. The example uses invented data, not a client’s.',
-        es: 'El flujo de sprint review que monté. La IA redacta a partir de los datos de los work items y nada sale sin que yo lo revise. El ejemplo usa datos inventados, no los de un cliente.',
       },
     },
     {
