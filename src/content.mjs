@@ -552,6 +552,17 @@ export const projects = {
         ['tools', { en: 'Unity · Jira · Trello · Gantt', es: 'Unity · Jira · Trello · Gantt' }],
       ],
       links: [{ href: 'https://store.steampowered.com/app/667610/Ancient_Cities/', label: { en: 'Ancient Cities on Steam', es: 'Ancient Cities en Steam' } }],
+      gallery: {
+        credit: { en: 'Official Ancient Cities screenshots · Uncasual Games', es: 'Capturas oficiales de Ancient Cities · Uncasual Games' },
+        shots: [
+          { name: 'cities-1', alt: { en: 'A snowy Neolithic settlement seen from above.', es: 'Un poblado neolítico nevado visto desde arriba.' } },
+          { name: 'cities-2', alt: { en: 'A village of long houses with cattle.', es: 'Una aldea de casas alargadas con ganado.' } },
+          { name: 'cities-3', alt: { en: 'Villagers harvesting a wheat field.', es: 'Aldeanos segando un campo de trigo.' } },
+          { name: 'cities-4', alt: { en: 'Tents in the morning mist.', es: 'Tiendas entre la niebla de la mañana.' } },
+          { name: 'cities-5', alt: { en: 'A lit house and a campfire at night.', es: 'Una casa iluminada y una hoguera de noche.' } },
+          { name: 'cities-6', alt: { en: 'A stone circle with the sun behind it.', es: 'Un círculo de piedras con el sol detrás.' } },
+        ],
+      },
       listLabel: 'did',
       bullets: {
         en: [
@@ -566,10 +577,6 @@ export const projects = {
           'Planifiqué la preproducción con el productor: calendario, seguimiento de tareas e hitos.',
           'Prototipé funcionalidades en Unity para probar ideas antes de comprometer al equipo con ellas.',
         ],
-      },
-      note: {
-        en: 'I moved on to university, where I found the chance to keep growing. The project carried on, found its funding through crowdfunding and was later released as Ancient Cities. The trailer above is that game.',
-        es: 'Di el salto a la universidad, donde encontré la oportunidad de seguir creciendo. El proyecto continuó, consiguió financiación por micromecenazgo y se publicó más adelante como Ancient Cities. El tráiler de arriba es de ese juego.',
       },
       lesson: { en: 'Starting in a small team forces you to understand everything.', es: 'Empezar en un equipo pequeño te obliga a entenderlo todo.' },
     },
@@ -634,10 +641,6 @@ export const projects = {
           'Fijé las reglas de seguridad: qué puede hacer la IA sola, qué necesita mi sí y qué no debe tocar nunca.',
         ],
       },
-      note: {
-        en: 'It is private by design, so there are no screenshots here. What it shows is how I work with AI: I scope it, give it rules, review what comes back and keep the whole thing maintainable.',
-        es: 'Es privado por diseño, así que aquí no hay capturas. Lo que enseña es cómo trabajo con IA: le marco el alcance, le doy reglas, reviso lo que devuelve y mantengo el conjunto sostenible.',
-      },
       diagramCaption: {
         en: 'How Alter Ego is put together.',
         es: 'Cómo está montado Alter Ego.',
@@ -701,6 +704,10 @@ export const projects = {
           'Escribí historias de usuario para que diseño, arte y programación leyeran lo mismo.',
           'Informé del avance a los stakeholders y mantuve limpio el flujo de tareas.',
         ],
+      },
+      note: {
+        en: 'Sadly there is nothing I can show from this project: a copyright problem took its material away and it was left in limbo, with nothing we could do.',
+        es: 'Por desgracia no puedo enseñar nada de este proyecto: un problema de derechos de autor se llevó su material y se quedó en el limbo, sin que pudiéramos hacer nada.',
       },
       lesson: { en: 'Production is constant communication and empathy with every role.', es: 'La producción es comunicación constante y empatía con cada rol.' },
     },

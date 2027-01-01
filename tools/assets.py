@@ -79,11 +79,16 @@ STEAM_APP = 1674590
 STEAM_SHOTS = {1: "histera-1", 10: "histera-2", 16: "histera-3", 2: "histera-4", 12: "histera-5"}
 
 
-def steam():
+# Capturas oficiales de Ancient Cities, el juego que salió de The Evolution of Time (ficha de Steam, app 667610)
+CITIES_APP = 667610
+CITIES_SHOTS = {1: "cities-1", 2: "cities-2", 17: "cities-3", 5: "cities-4", 23: "cities-5", 21: "cities-6"}
+
+
+def steam(app=STEAM_APP, wanted=STEAM_SHOTS):
     import json
-    with urllib.request.urlopen(urllib.request.Request(f"https://store.steampowered.com/api/appdetails?appids={STEAM_APP}&l=english", headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
-        shots = json.load(r)[str(STEAM_APP)]["data"]["screenshots"]
-    for pos, name in STEAM_SHOTS.items():
+    with urllib.request.urlopen(urllib.request.Request(f"https://store.steampowered.com/api/appdetails?appids={app}&l=english", headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+        shots = json.load(r)[str(app)]["data"]["screenshots"]
+    for pos, name in wanted.items():
         with urllib.request.urlopen(shots[pos]["path_full"], timeout=30) as r:
             im = Image.open(io.BytesIO(r.read())).convert("RGB")
         for w in widths_for(im.width):
@@ -205,3 +210,5 @@ if __name__ == "__main__":
         steam()
     if "stills" in what:
         stills()
+    if "cities" in what:
+        steam(CITIES_APP, CITIES_SHOTS)
