@@ -302,13 +302,13 @@ export const bio = {
       body: {
         en: [
           'With that feeling that making games belonged to another life, I went for the other great passion of my life, one that felt more real, something I could get my hands on: motor racing. I studied vehicle electromechanics and then worked as a mechanic.',
-          'I came to understand that my path was not there, but the workshop gave me two things I still use every day: discipline, and the habit of diagnosing a problem before touching anything.',
-          'The passion for motorsport never left: I still follow it today. And I kept one skill that has yet to be tested: come the zombie apocalypse, I am the one who gets the car started.',
+          'I was good at it, and I left the workshop with four things that stay with me: discipline; the habit of diagnosing a problem before touching anything; real skill with my hands, because I know how a car works and I still service my own; and a passion for motorsport that came out stronger than ever.',
+          'Add a bonus one: when the zombie apocalypse comes, I am the mechanic you want in your team.',
         ],
         es: [
           'Con esa sensación de que hacer videojuegos era cosa de otra vida, me fui a la otra gran pasión de mi vida, una que veía más real, más práctica: el mundo del motor. Estudié electromecánica de vehículos y después trabajé como mecánico.',
-          'Acabé entendiendo que mi camino no iba por ahí, pero del taller me llevé dos cosas que sigo usando cada día: la disciplina y la costumbre de diagnosticar un problema antes de tocar nada.',
-          'La pasión por el automovilismo no se fue: la sigo teniendo hoy. Y conservo una habilidad que todavía no he podido poner a prueba: si llega el apocalipsis zombi, yo soy el que arranca el coche.',
+          'Se me daba bien, y del taller salí con cuatro cosas que se han quedado conmigo: la disciplina; la costumbre de diagnosticar un problema antes de tocar nada; buenas manos de mecánico, porque sé cómo funciona un coche y sigo haciendo yo el mantenimiento de los míos, y una pasión por el automovilismo que salió más fuerte que nunca.',
+          'Y una de regalo: cuando llegue el apocalipsis zombi, yo soy el mecánico que quieres en tu equipo.',
         ],
       },
       lesson: { en: 'Discipline and problem solving.', es: 'Disciplina y resolución de problemas.' },
@@ -320,11 +320,11 @@ export const bio = {
       body: {
         en: [
           'Even so, making video games was still there, like an itch inside my head that I could not scratch and that called me every single day. At twenty I decided to take the step and turn that childhood dream into my profession.',
-          'I moved to Barcelona and enrolled in a double higher degree: 3D Animation, Games and Interactive Environments on one side, and Virtual Worlds, Augmented Reality and Gamification on the other. There I learned the fundamentals of making games and tried one role after another: I learned art, animation and illustration, and I learned to design and to program. I felt closer to design and programming, above all to design, but where I found my passion was production, because it was where the skills I had learned met the ones that come naturally to me and the way I am. Whenever people had to be managed, I ended up in that seat without even trying.',
+          'I moved to Barcelona and enrolled in a double higher degree: 3D Animation, Games and Interactive Environments on one side, and Virtual Worlds, Augmented Reality and Gamification on the other. There I learned the fundamentals of making games and tried one role after another: I learned art, animation and illustration, and I learned to design and to program. Design and programming came naturally to me, design above all, and still production was where I stood out: it brought together everything I had learned with what I already had in me. Whenever a team needed someone to lead people, I stepped up and took the reins.',
         ],
         es: [
           'Aun así, hacer videojuegos seguía ahí, como un picor dentro de la cabeza que no podía rascarme y que me llamaba todos los días. A los veinte años decidí dar el paso y convertir aquel sueño de niño en mi oficio.',
-          'Me fui a Barcelona y me matriculé en un doble grado superior: Animaciones 3D, Juegos y Entornos Interactivos por un lado, y Mundos Virtuales, Realidad Aumentada y Gamificación por otro. Allí aprendí los fundamentos de la creación de videojuegos y fui probando un rol tras otro: aprendí arte, animación e ilustración, y aprendí a diseñar y a programar. Era más afín al diseño y a la programación, sobre todo al diseño, pero donde encontré mi pasión fue en la producción, porque era donde las habilidades que había aprendido se juntaban con las que me salen de forma natural y con mi forma de ser. En cuanto había que gestionar personas, acababa en ese puesto sin proponérmelo.',
+          'Me fui a Barcelona y me matriculé en un doble grado superior: Animaciones 3D, Juegos y Entornos Interactivos por un lado, y Mundos Virtuales, Realidad Aumentada y Gamificación por otro. Allí aprendí los fundamentos de la creación de videojuegos y fui probando un rol tras otro: aprendí arte, animación e ilustración, y aprendí a diseñar y a programar. El diseño y la programación se me daban bien, sobre todo el diseño, y aun así donde destacaba era en la producción: ahí se juntaba todo lo que había aprendido con lo que ya llevaba dentro. Cuando un equipo necesitaba a alguien que dirigiera a las personas, daba el paso y tomaba las riendas.',
         ],
       },
     },
