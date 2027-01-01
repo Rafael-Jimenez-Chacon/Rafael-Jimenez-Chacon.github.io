@@ -46,6 +46,8 @@ La web, el CV y LinkedIn tienen que dejar claro que maneja la IA a alto nivel (C
 
 ## Fotos de Proyectos
 
+- Las tiras de fotos y vídeos se mueven solas hasta el final y vuelven (final de `src/app-b.js`, 1 ene 2027). Se paran con el ratón encima, al tocarlas, con un vídeo en marcha, fuera de pantalla y con su botón; con «reducir movimiento» no arrancan solas.
+
 - Histera lleva cinco capturas oficiales de su ficha de Steam (`python tools/assets.py steam`), acreditadas a StickyLock Studios.
 - Raona · Linde no lleva foto ni figura: Rafa quitó el ejemplo de sprint review (1 ene 2027) porque no aportaba nada.
 - En `Pictures\7 - Curro\Sticky` hay fotos del equipo de Mallorca y una captura de los créditos de la web de Histera. Rafa decidió no usarlas (1 ene 2027): Histera se queda con las capturas oficiales.

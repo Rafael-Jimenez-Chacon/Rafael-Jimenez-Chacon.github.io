@@ -148,3 +148,65 @@
   });
   window.addEventListener('scroll', off, { passive: true });
 })();
+
+/* Las tiras de fotos y vídeos de Proyectos avanzan solas hasta el final y vuelven.
+   Se paran con el ratón encima, con el foco dentro, al tocarlas, fuera de pantalla, con un vídeo
+   en marcha y con el botón. Con «reducir movimiento» no arrancan solas: se ponen en marcha con el botón. */
+(function () {
+  'use strict';
+  var strips = document.querySelectorAll('.talk-photos, .shelf');
+  if (!strips.length || !('IntersectionObserver' in window)) return;
+  var es = document.documentElement.lang === 'es';
+  var T = es ? { stop: 'Parar', go: 'Mover', stopL: 'Parar el carrusel', goL: 'Poner en marcha el carrusel' }
+    : { stop: 'Pause', go: 'Play', stopL: 'Pause the carousel', goL: 'Play the carousel' };
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ICO = {
+    stop: '<path d="M8 5v14M16 5v14"/>',
+    go: '<path d="M8 5.5v13l11-6.5z"/>'
+  };
+  Array.prototype.forEach.call(strips, function (s) {
+    var on = !reduced, seen = false, hover = false, dir = 1, pos = 0, hold = 0, last = 0, raf = 0;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'strip-btn';
+    s.insertAdjacentElement('afterend', btn);
+
+    function max() { return s.scrollWidth - s.clientWidth; }
+    function paint() {
+      btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (on ? ICO.stop : ICO.go) + '</svg><span>' + (on ? T.stop : T.go) + '</span>';
+      btn.setAttribute('aria-label', on ? T.stopL : T.goL);
+      btn.hidden = max() < 8;
+    }
+    function busy() { return hover || s.contains(document.activeElement) || !!s.querySelector('iframe'); }
+    function frame(ts) {
+      raf = 0;
+      if (!on || !seen) { s.classList.remove('is-moving'); return; }
+      var dt = Math.min(50, ts - last);
+      last = ts;
+      if (busy()) { hold = Math.max(hold, ts + 600); }
+      if (ts < hold) { s.classList.remove('is-moving'); pos = s.scrollLeft; }
+      else {
+        s.classList.add('is-moving');
+        pos += dir * dt * (dir > 0 ? 0.055 : 0.11);
+        var m = max();
+        if (pos >= m) { pos = m; dir = -1; hold = ts + 1600; }
+        else if (pos <= 0) { pos = 0; dir = 1; hold = ts + 1600; }
+        s.scrollLeft = pos;
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function start() { if (!raf && on && seen) { last = performance.now(); pos = s.scrollLeft; raf = requestAnimationFrame(frame); } }
+    function touched() { hold = performance.now() + 5000; }
+
+    s.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+    s.addEventListener('pointerleave', function () { hover = false; });
+    ['pointerdown', 'touchstart', 'touchmove', 'wheel'].forEach(function (n) { s.addEventListener(n, touched, { passive: true }); });
+    btn.addEventListener('click', function () { on = !on; hold = 0; paint(); if (on) start(); else s.classList.remove('is-moving'); });
+    window.addEventListener('resize', paint);
+    new IntersectionObserver(function (en) {
+      seen = en[en.length - 1].isIntersecting;
+      if (seen) { hold = Math.max(hold, performance.now() + 900); paint(); start(); }
+    }, { threshold: 0.35 }).observe(s);
+    paint();
+  });
+})();
