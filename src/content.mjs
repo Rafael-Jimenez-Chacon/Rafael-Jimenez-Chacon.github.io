@@ -383,10 +383,12 @@ export const bio = {
       body: {
         en: [
           'At StickyLock I was Producer and Project Manager on Histera, a free-to-play multiplayer shooter for PC, PS5 and Xbox in which the map changes in the middle of the match. I led the Mallorca team, 25 people inside a project of around 70 working between the Netherlands and Spain.',
+          'It was also where I proved myself with an international team, above all with the Netherlands. I ran production hand in hand with the head of production, who was based in another country, held meetings in other languages and came out a far better communicator, in Spanish and in English, with people from anywhere.',
           'It was the stage that made me grow most as a manager. I looked after the whole production cycle, from planning and defining milestones to quality control and communication between departments, and I used those years to train in agile methodologies. The game reached Early Access and, shortly afterwards, StickyLock closed. I took with me much of what I know today about managing projects and working as a team.',
         ],
         es: [
           'En StickyLock fui Producer y Project Manager de Histera, un shooter multijugador gratuito para PC, PS5 y Xbox en el que el escenario cambia en mitad de la partida. Dirigí al equipo de Mallorca, 25 personas dentro de un proyecto en el que trabajábamos unas 70 entre Países Bajos y España.',
+          'Allí demostré además lo que valgo con un equipo internacional, sobre todo con Países Bajos. Llevé la producción mano a mano con el jefe de producción, que estaba en otro país, mantuve reuniones en otros idiomas y salí comunicando mucho mejor, en español y en inglés, con gente de cualquier parte.',
           'Fue la etapa que más me hizo crecer como gestor. Me ocupé del ciclo completo de producción, desde la planificación y la definición de hitos hasta el control de calidad y la comunicación entre departamentos, y aproveché esos años para formarme en metodologías ágiles. El juego llegó a Early Access y, poco después, StickyLock cerró. De allí me llevé mucho de lo que sé hoy sobre gestionar proyectos y trabajar en equipo.',
         ],
       },
