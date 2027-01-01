@@ -223,7 +223,7 @@ export const home = {
     title: { en: 'The short version', es: 'La versión corta' },
     experienceTitle: { en: 'Experience', es: 'Experiencia' },
     experience: [
-      { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026. AI applied to the recurring work of delivery.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026. IA aplicada al trabajo recurrente de la entrega.' } },
+      { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026.' } },
       { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' }, note: { en: 'A product studio that works with AI from day one.', es: 'Un estudio de producto que trabaja con IA desde el primer día.' } },
       { when: { en: 'Sep 2022 — Aug 2025', es: 'Sep 2022 — Ago 2025' }, role: { en: 'Producer / Project Manager', es: 'Producer / Project Manager' }, org: { en: 'StickyLock · Palma de Mallorca', es: 'StickyLock · Palma de Mallorca' }, note: { en: 'Histera, free-to-play FPS for PC, PS5 and Xbox.', es: 'Histera, FPS gratuito para PC, PS5 y Xbox.' } },
       { when: { en: 'Nov 2021 — Mar 2022', es: 'Nov 2021 — Mar 2022' }, role: { en: 'Production Assistant', es: 'Production Assistant' }, org: { en: 'Atalaya Games · Madrid', es: 'Atalaya Games · Madrid' } },
@@ -421,10 +421,12 @@ export const bio = {
       title: { en: 'From games to software delivery', es: 'De los videojuegos a la entrega de software' },
       body: {
         en: [
+          'The video game industry was going through a very hard time, with layoffs becoming more and more frequent, and I chose to take my production experience to a technology company.',
           'Today I work at Raona, a technology consultancy in Barcelona, as IT Project Manager and Scrum Master. My main assignment is Linde, where I support an international team that builds and maintains digital products for home healthcare: web and mobile applications, CRM and logistics tools.',
           'The change of sector was smaller than it looks. Game production taught me to run projects in which teams with different priorities have to agree on what gets delivered and when, and that is exactly what I do now with software.',
         ],
         es: [
+          'La industria del videojuego atravesaba un momento muy difícil, con despidos cada vez más frecuentes, y decidí llevar mi experiencia en producción a una tecnológica.',
           'Hoy trabajo en Raona, una consultora tecnológica de Barcelona, como IT Project Manager y Scrum Master. Mi asignación principal es Linde, donde acompaño a un equipo internacional que desarrolla y mantiene productos digitales de atención sanitaria a domicilio: aplicaciones web y móviles, CRM y herramientas de logística.',
           'El cambio de sector fue menor de lo que parece. La producción de videojuegos me enseñó a llevar proyectos en los que equipos con prioridades distintas tienen que ponerse de acuerdo en qué se entrega y cuándo, y eso es justo lo que hago ahora con el software.',
         ],
@@ -438,12 +440,12 @@ export const bio = {
       body: {
         en: [
           'Since November 2026 I have also been part of Elkio Studio, a small digital product studio, where I act as Product Owner, design the product and manage the project. It is where the two halves of my profile meet: management and design.',
-          'And I work with AI every day. At Raona I built a workflow that prepares sprint reviews from the sprint data, and I check every figure before sharing it. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done. And I know how to get a team working this way: choosing the tools, writing the rules and following up until it sticks.',
+          'And I work with AI every day. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done. And I know how to get a team working this way: choosing the tools, writing the rules and following up until it sticks.',
           'What I want from here is more responsibility: product, programme and production, with management and design in the same pair of hands.',
         ],
         es: [
           'Desde noviembre de 2026 formo parte además de Elkio Studio, un estudio pequeño de productos digitales, donde hago de Product Owner, diseño el producto y gestiono el proyecto. Es donde se juntan las dos mitades de mi perfil: la gestión y el diseño.',
-          'Y trabajo con IA todos los días. En Raona monté un flujo que prepara las sprint reviews a partir de los datos del sprint, y reviso cada cifra antes de compartirla. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno. Y sé preparar a un equipo para trabajar así: elegir las herramientas, escribir las reglas y hacer el seguimiento hasta que se asienta.',
+          'Y trabajo con IA todos los días. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno. Y sé preparar a un equipo para trabajar así: elegir las herramientas, escribir las reglas y hacer el seguimiento hasta que se asienta.',
           'Lo que quiero a partir de aquí es más responsabilidad: producto, programa y producción, con la gestión y el diseño en las mismas manos.',
         ],
       },
@@ -593,7 +595,6 @@ export const projects = {
           'Represent the team in Scrum of Scrums: coordinate dependencies with other teams, escalate blockers and help decide what to replan when urgent work arrives.',
           'Maintain the Azure DevOps queries and reports for sprint progress and bug triage, and use that data to explain what was delivered and where unplanned work ate capacity.',
           'Make trade-offs visible when scope or priorities change, so stakeholders can decide what to move, adjust or escalate.',
-          'Apply AI to the recurring work, such as preparing sprint reviews from the work-item data, and validate every figure by hand before sharing it.',
         ],
         es: [
           'Facilito la planificación de sprint, el refinamiento del backlog y las sprint reviews, y acuerdo con Product Owners e ingeniería qué tiene que estar listo antes de que algo entre en un sprint.',
@@ -601,7 +602,6 @@ export const projects = {
           'Represento al equipo en el Scrum of Scrums: coordino dependencias con otros equipos, escalo bloqueos y ayudo a decidir qué se replanifica cuando entra trabajo urgente.',
           'Mantengo las consultas e informes de Azure DevOps para el avance del sprint y el triaje de errores, y uso esos datos para explicar qué se entregó y dónde el trabajo no planificado se comió la capacidad.',
           'Dejo a la vista lo que se gana y lo que se pierde cuando cambian el alcance o las prioridades, para que los stakeholders decidan qué mover, ajustar o escalar.',
-          'Aplico IA al trabajo que se repite, como preparar las sprint reviews a partir de los datos de los work items, y valido cada cifra a mano antes de compartirla.',
         ],
       },
     },
