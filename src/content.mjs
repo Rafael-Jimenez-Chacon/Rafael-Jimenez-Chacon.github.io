@@ -19,7 +19,7 @@ export const site = {
 };
 
 export const ui = {
-  role: { en: 'IT Project Manager & Scrum Master · AI in management · Game production', es: 'IT Project Manager y Scrum Master · IA aplicada a la gestión · Producción de videojuegos' },
+  role: { en: 'AI Product & Workflow Lead · IT Project Manager & Scrum Master', es: 'AI Product & Workflow Lead · IT Project Manager y Scrum Master' },
   roleShort: { en: 'IT Project Manager / Scrum Master · Producer', es: 'IT Project Manager / Scrum Master · Producer' },
   location: { en: 'Madrid, Spain · Remote', es: 'Madrid, España · En remoto' },
   menu: { en: 'Menu', es: 'Menú' },
@@ -104,7 +104,7 @@ export const timeline = {
     { id: 'sticky', role: { en: 'Producer & Project Manager', es: 'Producer y Project Manager' }, lane: 'games', from: '2022-09', to: '2025-08', ch: 'histera', label: { en: 'StickyLock · Histera', es: 'StickyLock · Histera' } },
     { id: 'speaking', role: { en: 'Speaker', es: 'Ponente' }, lane: 'talks', from: '2018-01', to: '2022-05', ch: 'university', label: { en: 'Talks, workshops, round tables', es: 'Charlas, talleres y mesas redondas' } },
     { id: 'raona', role: { en: 'IT Project Manager & Scrum Master', es: 'IT Project Manager y Scrum Master' }, lane: 'delivery', from: '2025-09', to: 'now', ch: 'delivery', label: { en: 'Raona · Linde', es: 'Raona · Linde' } },
-    { id: 'elkio', role: { en: 'Product Owner, design and management', es: 'Product Owner, diseño y gestión' }, lane: 'product', from: '2026-11', to: 'now', ch: 'product', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
+    { id: 'elkio', role: { en: 'AI Product & Workflow Lead', es: 'AI Product & Workflow Lead' }, lane: 'product', from: '2026-11', to: 'now', ch: 'product', label: { en: 'Elkio Studio', es: 'Elkio Studio' } },
   ],
   milestones: [
     { id: 'm-activate', lane: 'edu', at: '2016-11', ch: 'jump', label: { en: 'Google Actívate', es: 'Google Actívate' } },
@@ -135,12 +135,12 @@ export const home = {
     es: 'IT Project Manager y Scrum Master con base en producción de videojuegos. Planifico, coordino y saco adelante software y videojuegos, trabajo con IA a alto nivel y preparo a los equipos para usarla.',
   },
   statement: {
-    en: 'I make sure software and games actually get shipped, and I work with AI at a high level to do it. I plan the work, make dependencies visible, keep decisions moving when priorities change, and get teams to make AI part of how they work.',
-    es: 'Me dedico a que los proyectos de software y de videojuegos lleguen a publicarse, y trabajo con IA a alto nivel para conseguirlo. Planifico el trabajo, hago visibles las dependencias, consigo que las decisiones sigan avanzando cuando cambian las prioridades y preparo a los equipos para que la IA forme parte de su manera de trabajar.',
+    en: 'I build the way teams work with AI. I design the workflows, write the rules, train the people and follow up until it is part of their method. Behind that are years of getting software and games shipped: planning the work, making dependencies visible and getting things out of the door.',
+    es: 'Construyo la forma en que los equipos trabajan con IA. Diseño los flujos, escribo las reglas, formo a las personas y hago el seguimiento hasta que forma parte de su método. Detrás hay años sacando adelante software y videojuegos: planificar, hacer visibles las dependencias y que las cosas lleguen a publicarse.',
   },
   facts: [
     { k: { en: 'Now', es: 'Hoy' }, v: { en: 'IT Project Manager & Scrum Master at Raona. Main client: Linde, digital products for home healthcare.', es: 'IT Project Manager y Scrum Master en Raona. Cliente principal: Linde, productos digitales de atención sanitaria a domicilio.' } },
-    { k: { en: 'Also', es: 'Además' }, v: { en: 'Product Owner, design and project management at Elkio Studio.', es: 'Product Owner, diseño y gestión del proyecto en Elkio Studio.' } },
+    { k: { en: 'Also', es: 'Además' }, v: { en: 'AI Product & Workflow Lead at Elkio Studio.', es: 'AI Product & Workflow Lead en Elkio Studio.' } },
     { k: { en: 'Before', es: 'Antes' }, v: { en: 'Producer & Project Manager on Histera (PC, PS5, Xbox) at StickyLock.', es: 'Producer y Project Manager de Histera (PC, PS5, Xbox) en StickyLock.' } },
     { k: { en: 'Based', es: 'Base' }, v: { en: 'Madrid, Spain. Working remotely, in Spanish and English.', es: 'Madrid, España. Trabajo en remoto, en español y en inglés.' } },
   ],
@@ -224,7 +224,7 @@ export const home = {
     experienceTitle: { en: 'Experience', es: 'Experiencia' },
     experience: [
       { when: { en: 'Sep 2025 — Now', es: 'Sep 2025 — Hoy' }, role: { en: 'IT Project Manager / IT Scrum Master', es: 'IT Project Manager / IT Scrum Master' }, org: { en: 'Raona · Barcelona, remote', es: 'Raona · Barcelona, en remoto' }, note: { en: 'Main client: Linde, as IT Scrum Master since March 2026.', es: 'Cliente principal: Linde, como IT Scrum Master desde marzo de 2026.' } },
-      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' }, note: { en: 'A product studio that works with AI from day one.', es: 'Un estudio de producto que trabaja con IA desde el primer día.' } },
+      { when: { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }, role: { en: 'AI Product & Workflow Lead', es: 'AI Product & Workflow Lead' }, org: { en: 'Elkio Studio · Remote, part-time', es: 'Elkio Studio · En remoto, a tiempo parcial' }, note: { en: 'I lead how the studio works with AI: shared playbook, rules and reusable skills.', es: 'Llevo la forma de trabajar con IA del estudio: playbook común, reglas y skills reutilizables.' } },
       { when: { en: 'Sep 2022 — Aug 2025', es: 'Sep 2022 — Ago 2025' }, role: { en: 'Producer / Project Manager', es: 'Producer / Project Manager' }, org: { en: 'StickyLock · Palma de Mallorca', es: 'StickyLock · Palma de Mallorca' }, note: { en: 'Histera, free-to-play FPS for PC, PS5 and Xbox.', es: 'Histera, FPS gratuito para PC, PS5 y Xbox.' } },
       { when: { en: 'Nov 2021 — Mar 2022', es: 'Nov 2021 — Mar 2022' }, role: { en: 'Production Assistant', es: 'Production Assistant' }, org: { en: 'Atalaya Games · Madrid', es: 'Atalaya Games · Madrid' } },
       { when: { en: 'Jan 2018 — May 2022', es: 'Ene 2018 — May 2022' }, role: { en: 'Speaker on game production and design', es: 'Ponente sobre producción y diseño de videojuegos' }, org: { en: 'Independent · Madrid', es: 'Independiente · Madrid' } },
@@ -439,12 +439,12 @@ export const bio = {
       title: { en: 'Product, design, and AI as part of the job', es: 'Producto, diseño y la IA como parte del oficio' },
       body: {
         en: [
-          'Since November 2026 I have also been part of Elkio Studio, a small digital product studio, where I act as Product Owner, design the product and manage the project. It is where the two halves of my profile meet: management and design.',
+          'Since November 2026 I have also been part of Elkio Studio, a small digital product studio, where I am AI Product & Workflow Lead: I lead how the studio works with AI, design the product and manage the project. It is where the two halves of my profile meet: management and design.',
           'And I work with AI every day. At home I built Alter Ego, a personal system of nineteen skills that runs on Claude and organises my day-to-day. I treat AI the way I would treat a new team: with clear rules, in small batches, and reviewing the work before calling it done. And I know how to get a team working this way: choosing the tools, writing the rules and following up until it sticks.',
           'What I want from here is more responsibility: product, programme and production, with management and design in the same pair of hands.',
         ],
         es: [
-          'Desde noviembre de 2026 formo parte además de Elkio Studio, un estudio pequeño de productos digitales, donde hago de Product Owner, diseño el producto y gestiono el proyecto. Es donde se juntan las dos mitades de mi perfil: la gestión y el diseño.',
+          'Desde noviembre de 2026 formo parte además de Elkio Studio, un estudio pequeño de productos digitales, donde soy AI Product & Workflow Lead: llevo la forma de trabajar con IA, diseño el producto y gestiono el proyecto. Es donde se juntan las dos mitades de mi perfil: la gestión y el diseño.',
           'Y trabajo con IA todos los días. En casa construí Alter Ego, un sistema personal de diecinueve skills que funciona sobre Claude y me organiza el día a día. Trato a la IA como trataría a un equipo nuevo: con reglas claras, en lotes pequeños y revisando el trabajo antes de darlo por bueno. Y sé preparar a un equipo para trabajar así: elegir las herramientas, escribir las reglas y hacer el seguimiento hasta que se asienta.',
           'Lo que quiero a partir de aquí es más responsabilidad: producto, programa y producción, con la gestión y el diseño en las mismas manos.',
         ],
@@ -648,13 +648,13 @@ export const projects = {
     },
     {
       id: 'elkio', kind: { en: 'Product', es: 'Producto' }, name: 'Elkio Studio', years: { en: '2026 — Now', es: '2026 — Hoy' },
-      role: { en: 'Product Owner, product design and project management', es: 'Product Owner, diseño de producto y gestión del proyecto' },
+      role: { en: 'AI Product & Workflow Lead', es: 'AI Product & Workflow Lead' },
       summary: {
-        en: 'A small studio building digital products. I do three jobs there at once: I own the direction of the product, I design it and I manage the project, starting with the studio’s first product, UsTwo. The studio works with AI from day one: we use it to explore ideas, document the product, prototype and build, and I decide how it is used and review what comes out.',
-        es: 'Un estudio pequeño que construye productos digitales. Allí hago tres trabajos a la vez: llevo la dirección del producto, lo diseño y gestiono el proyecto, empezando por el primer producto del estudio, UsTwo. El estudio trabaja con IA desde el primer día: la usamos para explorar ideas, documentar el producto, prototipar y construir, y yo decido cómo se usa y reviso lo que sale.',
+        en: 'A small studio building digital products that works with AI from day one, and I lead how. I also own product direction, design and project management, starting with the studio’s first product, UsTwo.',
+        es: 'Un estudio pequeño de productos digitales que trabaja con IA desde el primer día, y yo llevo el cómo. Además llevo la dirección del producto, el diseño y la gestión del proyecto, empezando por el primer producto del estudio, UsTwo.',
       },
       facts: [
-        ['role', { en: 'Product Owner, product design and project management. Part-time', es: 'Product Owner, diseño de producto y gestión del proyecto. A tiempo parcial' }],
+        ['role', { en: 'AI Product & Workflow Lead. Part-time', es: 'AI Product & Workflow Lead. A tiempo parcial' }],
         ['product', { en: 'UsTwo', es: 'UsTwo' }],
         ['stack', { en: 'AI-assisted workflows · Claude Code · Codex', es: 'Flujos de trabajo con IA · Claude Code · Codex' }],
         ['period', { en: 'Nov 2026 — Now', es: 'Nov 2026 — Hoy' }],
@@ -662,20 +662,18 @@ export const projects = {
       listLabel: 'do',
       bullets: {
         en: [
-          'Set up how the studio works with AI: which tool does each job, which rules it follows and which review every result goes through.',
-          'Define the product vision, the MVP scope and the priorities, and turn ideas and user needs into requirements, user stories and acceptance criteria.',
-          'Shape user journeys, interaction flows and visual direction, balancing usability, personality and what is technically feasible.',
-          'Manage the backlog and decide scope and sequencing with development.',
-          'Review prototypes and working features against the intended experience.',
-          'Manage the project: plan the work, track progress and keep the documentation up to date.',
+          'Built the studio’s AI operating model: a shared playbook, written rules and reusable skills that each person’s AI assistant reads before working.',
+          'Designed AI workflows the whole team understands: product, art and development each work with their own AI, on one source of truth.',
+          'Use AI to explore ideas, document the product, prototype and build, with a human review before anything is accepted.',
+          'Define the product vision, MVP, backlog, user stories and acceptance criteria.',
+          'Shape user journeys, interaction flows and visual direction.',
         ],
         es: [
-          'Monto la forma de trabajar con IA del estudio: qué herramienta hace cada cosa, qué reglas sigue y qué revisión pasa cada resultado.',
-          'Defino la visión de producto, el alcance del MVP y las prioridades, y convierto ideas y necesidades de usuario en requisitos, historias de usuario y criterios de aceptación.',
-          'Doy forma a los recorridos de usuario, los flujos de interacción y la dirección visual, equilibrando usabilidad, personalidad y viabilidad técnica.',
-          'Gestiono el backlog y decido alcance y orden con desarrollo.',
-          'Reviso prototipos y funcionalidades terminadas contra la experiencia que buscábamos.',
-          'Gestiono el proyecto: planifico el trabajo, llevo el seguimiento y mantengo la documentación al día.',
+          'Monté el modelo operativo de IA del estudio: un playbook común, reglas escritas y skills reutilizables que el asistente de cada persona lee antes de trabajar.',
+          'Diseñé flujos de trabajo con IA que todo el equipo entiende: producto, arte y desarrollo trabajan cada uno con su IA, sobre una única fuente de verdad.',
+          'Uso la IA para explorar ideas, documentar el producto, prototipar y construir, con revisión humana antes de dar nada por bueno.',
+          'Defino la visión de producto, el MVP, el backlog, las historias de usuario y los criterios de aceptación.',
+          'Doy forma a los recorridos de usuario, los flujos de interacción y la dirección visual.',
         ],
       },
     },
